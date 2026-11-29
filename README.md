@@ -41,7 +41,7 @@ setup_var.efi AmiSetupFormSetVar:0x00=1
 推荐在 Linux 克隆源码。不要将 Windows 的 CRLF 工作树直接作为 Linux EDK II 源码树使用。
 
 ```sh
-git clone https://github.com/moeskia/zedk_zh-CN.git
+git clone --branch codex/zh-cn-port https://github.com/moeskia/zedk_zh-CN.git
 cd zedk_zh-CN
 ./build.sh
 ```
