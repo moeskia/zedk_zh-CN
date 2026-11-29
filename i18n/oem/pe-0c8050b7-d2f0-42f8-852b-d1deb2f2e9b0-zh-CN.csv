@@ -1,0 +1,4 @@
+﻿offset,source_text,translation,note
+0x13a0,Wireless Network and BlueTooth Interface,无线网络与蓝牙接口,fixed-size firmware UI string
+0x1400,"If Locked, Wireless Network and BlueTooth will be disabled",若锁定，将禁用无线网络与蓝牙,fixed-size firmware UI string
+0x14f0,"If Locked, LAN and Card Reader Interface will be disabled",若锁定，将禁用 LAN 和读卡器接口,fixed-size firmware UI string

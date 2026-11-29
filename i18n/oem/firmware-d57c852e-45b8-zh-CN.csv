@@ -1,0 +1,13 @@
+﻿module,source_package,target_package,string_id,source_text,translation,note
+d57c852e-809f-45cf-a377-d77bc0cb78ee,0x45b8,0x45b8,1,English,简体中文,
+d57c852e-809f-45cf-a377-d77bc0cb78ee,0x45b8,0x45b8,2,"S.M.A.R.T Status is Bad.Please Backup and Replace the device.
+
+Press any key to continue to Boot...","S.M.A.R.T 状态异常。请备份并更换设备。
+
+按任意键继续启动……",
+d57c852e-809f-45cf-a377-d77bc0cb78ee,0x45b8,0x45b8,3,S.M.A.R.T Test Warning,S.M.A.R.T 测试警告,
+d57c852e-809f-45cf-a377-d77bc0cb78ee,0x45b8,0x45b8,4,Port,端口,
+d57c852e-809f-45cf-a377-d77bc0cb78ee,0x45b8,0x45b8,5,Primary,主,
+d57c852e-809f-45cf-a377-d77bc0cb78ee,0x45b8,0x45b8,6,Secondary,从,
+d57c852e-809f-45cf-a377-d77bc0cb78ee,0x45b8,0x45b8,7,Master,主设备,
+d57c852e-809f-45cf-a377-d77bc0cb78ee,0x45b8,0x45b8,8,Slave,从设备,

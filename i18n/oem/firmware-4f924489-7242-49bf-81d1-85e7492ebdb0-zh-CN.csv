@@ -1,0 +1,39 @@
+﻿module,source_package,target_package,string_id,source_text,translation,note
+4f924489-7242-49bf-81d1-85e7492ebdb0,0x739b8,0x739b8,1,English,中文 (简体),seeded from zh-chs
+4f924489-7242-49bf-81d1-85e7492ebdb0,0x739b8,0x739b8,2,Searching...,搜索中…,seeded from zh-chs
+4f924489-7242-49bf-81d1-85e7492ebdb0,0x739b8,0x739b8,3,Please select internet AP,请选择无线网络接入点,seeded from zh-chs
+4f924489-7242-49bf-81d1-85e7492ebdb0,0x739b8,0x739b8,4,NODE0,节点0,translated
+4f924489-7242-49bf-81d1-85e7492ebdb0,0x739b8,0x739b8,5,NODE1,节点1,translated
+4f924489-7242-49bf-81d1-85e7492ebdb0,0x739b8,0x739b8,6,NODE2,节点2,translated
+4f924489-7242-49bf-81d1-85e7492ebdb0,0x739b8,0x739b8,7,NODE3,节点3,translated
+4f924489-7242-49bf-81d1-85e7492ebdb0,0x739b8,0x739b8,8,NODE4,节点4,translated
+4f924489-7242-49bf-81d1-85e7492ebdb0,0x739b8,0x739b8,9,NODE5,节点5,translated
+4f924489-7242-49bf-81d1-85e7492ebdb0,0x739b8,0x739b8,10,NODE6,节点6,translated
+4f924489-7242-49bf-81d1-85e7492ebdb0,0x739b8,0x739b8,11,NODE7,节点7,translated
+4f924489-7242-49bf-81d1-85e7492ebdb0,0x739b8,0x739b8,12,NODE8,节点8,translated
+4f924489-7242-49bf-81d1-85e7492ebdb0,0x739b8,0x739b8,13,NODE9,节点9,translated
+4f924489-7242-49bf-81d1-85e7492ebdb0,0x739b8,0x739b8,14,NODE10,节点10,translated
+4f924489-7242-49bf-81d1-85e7492ebdb0,0x739b8,0x739b8,15,NODE11,节点11,translated
+4f924489-7242-49bf-81d1-85e7492ebdb0,0x739b8,0x739b8,16,NODE12,节点12,translated
+4f924489-7242-49bf-81d1-85e7492ebdb0,0x739b8,0x739b8,17,NODE13,节点13,translated
+4f924489-7242-49bf-81d1-85e7492ebdb0,0x739b8,0x739b8,18,NODE14,节点14,translated
+4f924489-7242-49bf-81d1-85e7492ebdb0,0x739b8,0x739b8,19,NODE15,节点15,translated
+4f924489-7242-49bf-81d1-85e7492ebdb0,0x739b8,0x739b8,20,NODE16,节点16,translated
+4f924489-7242-49bf-81d1-85e7492ebdb0,0x739b8,0x739b8,21,NODE17,节点17,translated
+4f924489-7242-49bf-81d1-85e7492ebdb0,0x739b8,0x739b8,22,NODE18,节点18,translated
+4f924489-7242-49bf-81d1-85e7492ebdb0,0x739b8,0x739b8,23,NODE19,节点19,translated
+4f924489-7242-49bf-81d1-85e7492ebdb0,0x739b8,0x739b8,24,Only supports the display of SSID with English characters,仅支持显示英文 SSID,seeded from zh-chs
+4f924489-7242-49bf-81d1-85e7492ebdb0,0x739b8,0x739b8,25,Confirm,确定,seeded from zh-chs
+4f924489-7242-49bf-81d1-85e7492ebdb0,0x739b8,0x739b8,26,Cancel [ESC],取消[ESC],seeded from zh-chs
+4f924489-7242-49bf-81d1-85e7492ebdb0,0x739b8,0x739b8,27,Wi-Fi connect authentication,Wi-Fi 连接验证,seeded from zh-chs
+4f924489-7242-49bf-81d1-85e7492ebdb0,0x739b8,0x739b8,28,Please enter password to access network:,请输入密码以访问网络：,seeded from zh-chs
+4f924489-7242-49bf-81d1-85e7492ebdb0,0x739b8,0x739b8,29,SSID,网络名称,translated
+4f924489-7242-49bf-81d1-85e7492ebdb0,0x739b8,0x739b8,30,Account,帐号,seeded from zh-chs
+4f924489-7242-49bf-81d1-85e7492ebdb0,0x739b8,0x739b8,31,Password,密码,seeded from zh-chs
+4f924489-7242-49bf-81d1-85e7492ebdb0,0x739b8,0x739b8,32,Remember me,记住我,seeded from zh-chs
+4f924489-7242-49bf-81d1-85e7492ebdb0,0x739b8,0x739b8,33,Connecting...,正在连接...,seeded from zh-chs
+4f924489-7242-49bf-81d1-85e7492ebdb0,0x739b8,0x739b8,34,Connection Failed!,连接失败！,seeded from zh-chs
+4f924489-7242-49bf-81d1-85e7492ebdb0,0x739b8,0x739b8,35,Try another WLAN AP?,尝试其他无线接入点？,seeded from zh-chs
+4f924489-7242-49bf-81d1-85e7492ebdb0,0x739b8,0x739b8,36,Connection Succeed!,连接成功,seeded from zh-chs
+4f924489-7242-49bf-81d1-85e7492ebdb0,0x739b8,0x739b8,37,Confirm to continue,确定以继续,seeded from zh-chs
+4f924489-7242-49bf-81d1-85e7492ebdb0,0x739b8,0x739b8,38,OK [Enter],确定[Enter],seeded from zh-chs

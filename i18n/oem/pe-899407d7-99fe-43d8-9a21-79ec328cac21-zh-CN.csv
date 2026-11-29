@@ -1,0 +1,15 @@
+﻿offset,source_text,translation,note
+0x14014,Keyboard,键盘,fixed-size firmware UI string
+0x14464,HID Keyboard,HID 键盘,fixed-size firmware UI string
+0x14484,HID Mouse,HID 鼠标,fixed-size firmware UI string
+0x144a4,HID Point,HID 指针,fixed-size firmware UI string
+0x144c4,USB HUB,USB 集线器,fixed-size firmware UI string
+0x144d4,Storage,存储,fixed-size firmware UI string
+0x14514,Switching AHCI/ RAID mode may cause the system to malfunction,切换 AHCI/RAID 模式可能导致系统故障,fixed-size firmware UI string
+0x156ac,UsbHID,USB设备,fixed-size firmware UI string
+0x156ec,UsbMassStorage,USB存储,fixed-size firmware UI string
+0x15a84,Keyboard(0x%x),键盘(0x%x),fixed-size firmware UI string
+0x14f14,"If Locked, LAN and Card Reader Interface will be disabled",若锁定，将禁用 LAN 和读卡器接口,fixed-size firmware UI string
+0x14f94,Wireless Network and BlueTooth Interface,无线网络与蓝牙接口,fixed-size firmware UI string
+0x14ff4,"If Locked, Wireless Network and BlueTooth will be disabled",若锁定，将禁用无线网络与蓝牙,fixed-size firmware UI string
+0x14a9c,Total Memory: %4d MB,总内存：%4d MB,fixed-size firmware UI string

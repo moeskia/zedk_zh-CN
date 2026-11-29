@@ -1,0 +1,5 @@
+﻿offset,source_text,translation,note
+0x4918,VLAN Configuration Driver,VLAN 配置驱动程序,fixed-size firmware UI string
+0x4998,  VLAN ID:,  VLAN ID：,fixed-size firmware UI string
+0x49b8,", Priority:",，优先级：,fixed-size firmware UI string
+0x49d8,VLAN Configuration (MAC:,VLAN 配置（MAC：,fixed-size firmware UI string

@@ -1,0 +1,78 @@
+﻿module,source_package,target_package,string_id,source_text,translation,note
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,1,English,中文 (简体),seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,2,Check System Power Error,检查系统电源错误,seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,3,,,
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,4,Make sure that you have plugged in the AC adapter and that your device has at least 20% remaining battery power.,请确保您已连接电源变压器且您的设备有至少 20% 剩余电量。,seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,5,Please plug in AC adapter.,请连接电源变压器。,seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,6,Please make sure the remaining battery capacity is more than 20%.,请确保剩余电量高于 20%。,seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,7,Confirm,确认,seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,8,Cancel [Esc],取消 [Esc],seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,9,"Computer
+Do not turn off","电脑
+请勿关闭电源",translated
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,10,Updating ASUS Firmware,更新华硕固件,seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,11,0%,0%,translated
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,12,ASUS Firmware Update,华硕固件更新,seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,13,Are you sure you want to update?,您确定想要更新吗？,seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,14,,,
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,15,ASUS Firmware Infomation,华硕固件信息,seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,16,Do you want to use this file?,您确定想要使用此文件吗？,seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,17,,,
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,18,System reset!,系统重置！,seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,19,,,
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,20,Update failed!,更新失败！,seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,21,"ASUS Firmware Update allows you to update your device to the latest version of the ASUS Firmware.
+ASUS Firmware Update will start in 60 seconds.","华硕固件更新将帮助升级您的设备至最新的华硕固件版本。
+华硕固件更新将在 60 秒后启动。",seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,22,No such file or directory!,没有相关文件或目录！,seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,23,No such storage!,没有相关硬盘！,seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,24,"Windows Update will update BIOS after 60 seconds. The update will take a few minutes, please be patient!
+ 
+If BIOS update fails and the system cannot be turned on, you can press the power button to turn on the system and press <Ctrl> + <R> continuously to start BIOS Recovery to repair the system by updating BIOS again.","Windows 将在 60 秒后更新 BIOS。更新需要几分钟，请耐心等待！
+ 
+如果 BIOS 更新失败且系统无法启动，请按电源键开机，然后持续按 <Ctrl> + <R> 启动 BIOS 恢复，通过再次更新 BIOS 修复系统。",translated
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,25,,,
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,26,System will restart and update BIOS automatically after 3 seconds!,系统将在 3 秒后重启并自动更新 BIOS！,seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,27,Reading failed!,读取失败！,seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,28,This file is either damaged or not UEFI firmware. Please select another file.,此文件已损坏或不是 UEFI 固件。请选择其他文件。,seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,29,The selected file is not a valid BIOS file!,已选择的文件不是有效的 BIOS 文件。,seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,30,This version cannot be rolled back.,此版本不可复原。,seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,31,ASUS Firmware Update failed!,华硕固件更新失败！,seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,32,"Updated successfully! System will be restart!
+The next boot may take a few minutes to re-initialize the system.","更新成功！系统将重新启动！
+下一次启动可能需要花费数分钟以重新初始化系统。",seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,33,Do you want to leave ASUS Firmware Update?,您要离开华硕固件更新吗？,seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,34,ASUS Firmware Update,华硕固件更新,seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,35,[ASUS Firmware Update],[华硕固件更新],seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,36,Drive,驱动器,seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,37,Folder,文件夹,seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,38,Storage Device(s),存储设备,seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,39,Date modified,修改日期,seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,40,Type,类型,seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,41,Name,名称,seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,42,File Information,文件信息,seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,43,Current,目前固件,seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,44,Model: ,型号：,seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,45,,,
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,46,,,
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,47,Version: ,版本：,seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,48,,,
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,49,Date: ,日期：,seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,50,,,
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,51,New,新固件,seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,52,,,
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,53,,,
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,54,,,
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,55,Exit,离开,seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,56,File Path: ,文件路径：,translated
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,57,Unselected,未选择,translated
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,58,Hot Keys,快捷键,seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,59,Enter,Enter,translated
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,60,Page Up,向上翻页,translated
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,61,Page Down,向下翻页,translated
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,62,ESC,ESC,translated
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,63,Select,选择,seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,64,Switch Tab,切换标签,seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,65,Select Item,选择项目,seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,66,Switch Page,切换页面,seeded from zh-chs
+183dd908-ae6d-4ebd-950f-25963ee0b388,0x18558,0x18558,67,Exit / Back,离开 / 返回,seeded from zh-chs

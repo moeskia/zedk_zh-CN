@@ -1,0 +1,3 @@
+﻿offset,source_text,translation,note
+0x16890,Unknown Device,未知设备,fixed-size firmware UI string
+0x18080,Intrusion Log status is BAD. Press 'Y' to shutdown the system,入侵日志状态异常。按“Y”键关闭系统,fixed-size firmware UI string

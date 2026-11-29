@@ -1,0 +1,10 @@
+﻿string_id,source_text,translation,note
+24,"Windows Update在60秒后将更新BIOS，
+过程需要花费数分钟，请耐心等待！
+ 
+如BIOS更新失败造成无法开机，
+可在按电源键开机后，同时连按Ctrl+R启动BIOS Recovery再次更新BIOS，以修复系统。","Windows 更新将在 60 秒后更新 BIOS，
+此过程需要数分钟，请耐心等待！
+ 
+如果 BIOS 更新失败导致无法开机，
+请按下电源键开机，然后连续按 Ctrl+R 启动 BIOS 恢复功能，再次更新 BIOS 以修复系统。",Simplified Chinese locale cleanup

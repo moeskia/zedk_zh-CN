@@ -1,0 +1,421 @@
+﻿module,source_package,target_package,string_id,source_text,translation,note
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,1,English,中文 (简体),seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,2,Privacy Policy,隐私声明,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,3,Test History,测试历史,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,4,HDD,HDD,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,5,SSD,SSD,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,6,Power,电源,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,7,Fan,风扇,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,8,Wi-Fi,Wi-Fi,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,9,RAM,RAM,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,10,Display,显示器 ,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,11,USB,USB,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,12,Touchpad,触摸板,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,13,Keyboard,键盘,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,14,Test Item,测试项目,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,15,Total Progress,总进程,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,16,Detection Time,检测时间,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,17,Device Check,设备检查,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,18,Device Name,设备名称,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,19,Do you want to stop testing?,您要停止测试吗？,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,20,There will be no report since the test is not complete!,由于测试未完成，将没有报告。,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,21,Fan Test Report,风扇测试报告,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,22,Fan Test,风扇测试,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,23,00 : 00 : 00,00 : 00 : 00,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,24,0,0,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,25,%,%,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,26,Fan Low Speed Test,风扇低速测试,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,27,0%,0%,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,28,Fan Medium Speed Test,风扇中速测试,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,29,0%,0%,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,30,Fan High Speed Test,风扇高速测试,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,31,0%,0%,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,32,Wi-Fi Test,Wi-Fi 测试,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,33,Device not found,未找到设备,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,34,00 : 00 : 00,00 : 00 : 00,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,35,0,0,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,36,%,%,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,37,0%,0%,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,38,MAC Test,MAC 测试,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,39,0%,0%,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,40,AP Test,接入点测试,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,41,0%,0%,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,42,Signal Level Test,信号等级,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,43,0%,0%,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,44,Tx/Rx Test,Tx/Rx 测试,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,45,0%,0%,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,46,No Wi-Fi connection,没有 Wi-Fi 连接,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,47,Turn on your Wi-Fi to continue.,开启您的 Wi-Fi 以继续。,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,48,Check Wi-Fi driver,检查 Wi-Fi驱动程序,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,49,"If you want to go through the full Wi-Fi diagnosis, please download and install Wi-Fi driver from ASUS official Website.",如需进行完整的 Wi-Fi 诊断，请从 ASUS 官方网站下载并安装 Wi-Fi 驱动程序。,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,50,Wi-Fi Test Report,Wi-Fi 测试报告,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,51,"Cannot detect the Wi-Fi device/driver, please confirm that the device is properly assembled. If the problem persists, please contact our Customer Service directly.",未检测到 Wi-Fi 设备 / 驱动程序，请确认该设备已正确安装。若问题仍然存在，请直接联系华硕客服中心。,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,52,"Cannot detect the Wi-Fi module information, please confirm that the device is properly assembled. This may also be due to a defective motherboard or Wi-Fi module. If the problem persists, please visit an ASUS repair center.",未检测到 Wi-Fi 模块信息，请确认设备已正确安装。这也可能是由于主板或 Wi-Fi 模块故障所致。若问题仍然存在，请直接联系华硕授权服务中心。,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,53,"Cannot detect the Wi-Fi AP, please confirm that the device is properly assembled. This may also be due to a defective motherboard or Wi-Fi module. If the problem persists, please visit an ASUS repair center.",未检测到无线接入点，请确认设备已正确安装。这也可能是由于主板或 Wi-Fi 模块故障所致。若问题仍然存在，请直接联系华硕授权服务中心。,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,54,"Cannot detect the Wi-Fi Signal, please confirm that the device is properly assembled. This may also be due to a defective motherboard or Wi-Fi module. If the problem persists, please visit an ASUS repair center.",未检测到 Wi-Fi 信号，请确认设备已正确安装。这也可能是由于主板或 Wi-Fi 模块故障所致。若问题仍然存在，请直接联系华硕授权服务中心。,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,55,"There are abnormalities with your Wi-Fi driver. If the problem persists, please contact our Customer Service directly.",Wi-Fi 驱动程序异常。如果问题仍然存在，请直接联系客户服务。,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,56,"There was an Error found in the Wi-Fi TRx function, please confirm that the device is properly assembled. This may also be due to a defective motherboard or Wi-Fi module. If the problem persists, please visit an ASUS repair center.",Wi-Fi TRx 功能中发现错误，请确认设备已正确安装。这也可能是由于主板或 Wi-Fi 模块故障所致。若问题仍然存在，请直接联系华硕授权服务中心。,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,57,"You have cancelled the Wi-Fi TRx test, but the other Wi-Fi Tests have been completed. If there are any more problems, please contact our Customer Service directly.",您已取消 WIFI TRx 测试，但其他 Wi-Fi 测试已经完成。若您还有其他问题，请直接联系华硕客服中心。,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,58,RAM Test,RAM 测试,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,59,Quick Test,快速测试,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,60,Test 5 % of memory,测试 5% 内存,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,61,Full Test,全面测试,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,62,Test 100 % of memory,测试 100% 内存,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,63,00:00:00,00:00:00,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,64,0,0,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,65,%,%,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,66,0%,0%,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,67,Read&Write Test,读写测试,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,68,0%,0%,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,69,RAM Test Report,RAM 测试报告,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,70,"Memory is abnormal. Please check the connection, DIMMs, or CPU component.",RAM 异常。请检查您的接头，内存条或 CPU 单元。,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,71,1/7 - Font Test,1/7 - 字体测试,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,72,"Please check if the font is abnormally blurry or shaky, then select Pass/Fail based on the result, or click ""Stop"" to leave the test entirely.",请检查字体是否不清晰或是晃动，然后依据结果选择选项，或点击“停止”以完全退出测试。,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,73,2/7 - Greyscale Test,2/7 - 灰阶测试,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,74,"Please check if the items displayed are abnormally shaky, then select Pass/Fail based on the result, or click ""Stop"" to leave the test entirely.",请检查显示的项目是否晃动，然后依据结果选择选项，或点击“停止”以完全退出测试。,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,75,3/7 - White Screen Test,3/7 - 白屏测试,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,76,"Please check if the display has abnormal dark spots, then select Pass/Fail based on the result, or click ""Stop"" to leave the test entirely.",请检查屏幕上是否有黑点，然后依据结果选择选项，或点击“停止”以完全退出测试。,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,77,4/7 - Black Screen Test,4/7 - 黑屏测试,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,78,"Please check if the display has abnormal bright spots, then select Pass/Fail based on the result, or click ""Stop"" to leave the test entirely.",请检查屏幕上是否有亮点，然后依据结果选择选项，或点击“停止”以完全退出测试。,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,79,5/7 - RGB Screen Test (Red),5/7 - RGB 屏幕测试（红色）,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,80,6/7 - RGB Screen Test (Blue),6/7 - RGB 屏幕测试（蓝色）,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,81,7/7 - RGB Screen Test (Green),7/7 - RGB 屏幕测试（绿色）,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,82,"Please check if the display's color is abnormal, then select Pass/Fail based on the result, or click ""Stop"" to leave the test entirely.",请检查屏幕色彩是否异常，然后依据结果选择选项，或点击“停止”以完全退出测试。,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,83,"Please check if the font is abnormally blurry or shaky
+Please check if the font is abnormally blurry or shaky
+Please check if the font is abnormally blurry or shaky
+","请检查字体是否不清晰或是晃动
+请检查字体是否不清晰或是晃动
+请检查字体是否不清晰或是晃动
+",seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,84,Display Test Report,显示器测试报告,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,85,Font Test,字体测试,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,86,Greyscale Test,灰阶测试,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,87,White Screen Test,白屏测试,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,88,Black Screen Test,黑屏测试,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,89,RGB Screen Test (Red),RGB 屏幕测试（红色）,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,90,RGB Screen Test (Blue),RGB 屏幕测试（蓝色）,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,91,RGB Screen Test (Green),RGB 屏幕测试（绿色）,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,92,Display Font test abnormal,显示器字体测试异常,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,93,Display Greyscale test abnormal,显示器灰度测试异常,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,94,Display White Screen test abnormal,显示器白屏测试异常,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,95,Display Black Screen test abnormal,显示器黑屏测试异常,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,96,Display RGB Screen test(Red) abnormal,显示器 RGB 屏幕测试（红色）异常,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,97,Display RGB Screen test(Blue) abnormal,显示器 RGB 屏幕测试（蓝色）异常,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,98,Display RGB Screen test(Green) abnormal,显示器 RGB 屏幕测试（绿色）异常,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,99,USB Test,USB 测试,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,100,"Please check the pass/fail conditions first, then view
+USB device list and select the option according to the
+result, or click cancel to leave the test entirely.","请先检查通过/失败条件，然后查看
+USB 设备列表，并根据测试结果选择选项，
+也可以点击取消以完全退出测试。",translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,101,"USB Device pass/fail
+conditions","USB 设备通过/失败
+条件",translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,102,Pass Condition,通过条件,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,103,"USB device name, quantity and message
+content are all normal","USB 设备名称、数量和消息
+内容均正常",translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,104,Fail Condition,失败条件,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,105,"USB device name, quantity and message
+content are missing or incorrect","USB 设备名称、数量和消息
+内容缺失或不正确",translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,106,Type,类型,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,107,Max Speed,最高速度,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,108,Current Speed,目前速度,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,109,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,110,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,111,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,112,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,113,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,114,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,115,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,116,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,117,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,118,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,119,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,120,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,121,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,122,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,123,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,124,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,125,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,126,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,127,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,128,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,129,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,130,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,131,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,132,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,133,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,134,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,135,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,136,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,137,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,138,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,139,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,140,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,141,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,142,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,143,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,144,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,145,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,146,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,147,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,148,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,149,USB Test Report,USB 测试报告,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,150,USB device abnormal.,USB 设备异常,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,151,Power Test,电源测试,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,152,00:00:00,00:00:00,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,153,0,0,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,154,%,%,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,155,0%,0%,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,156,Adapter Check,电源适配器检查,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,157,0%,0%,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,158,Battery Test,电池测试,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,159,0%,0%,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,160,Power Test Report,电源测试报告,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,161,Please plug in the adapter for testing.,请插入电源适配器以进行测试。,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,162,"There are abnormalities with your Power hardware. If the problem persists, please visit an ASUS repair center.",您的电源硬件存在异常。若问题仍然存在，请直接联系华硕授权服务中心。,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,163,"Cannot detect the battery, please confirm that the device is properly assembled. If the problem persists, please contact our Customer Service directly.",未检测到电池，请确认已正确安装设备。若问题仍然存在，请直接联系华硕客服中心。,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,164,"Cannot detect the adapter, please confirm that the device is properly assembled. If the problem persists, please contact our Customer Service directly.",未检测到电源适配器，请确认已正确安装设备。若问题仍然存在，请直接联系华硕客服中心。,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,165,Touchpad Test,触摸板测试,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,166,Please use the touchpad to finish the following tests.,请使用触摸板完成下列测试。,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,167,Please finish the test items on the right side to continue,请完成右侧测试项目以继续,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,168,Basic Function Test,基本功能测试,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,169,Line Drawing Test,触摸屏画线测试,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,170,Ghost Touch Test,幽灵触控测试,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,171,0%,0%,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,172,0%,0%,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,173,0%,0%,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,174,Please use the touchpad to move the cursor here,请使用触摸板将光标移动到此处,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,175,Please left click twice,请左击两下,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,176,Please right click twice,请右击两下,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,177,Complete!,完成,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,178,Time Remaining,剩余时间,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,179,20s,20s,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,180,Click and drag to draw a line in the direction of the arrow.,点击并拖曳，依据箭头方向画一条线。,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,181,Please select an option to begin ghost touch testing. Do not touch the touchpad whilst ghost touch testing.,请选择一个选项以开始幽灵触控测试。测试期间请勿触摸触摸板。,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,182,15 seconds,15 秒,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,183,1 minute,1 分,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,184, : 00:00, : 00:00,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,185,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,186,"Times up and no response!
+Do you want to try again?","时间到了，但没有响应！
+您想要重试吗？",seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,187,Line drawn is not connected properly!,画线中断！,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,188,Ghost touch testing failed!,幽灵触控测试失败！,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,189,Retry [Enter],重试 [Enter],seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,190,Fail [Esc],失败 [Esc],seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,191,Touchpad Test Report,触摸板测试报告,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,192,Touchpad function is abnormal.,触摸板功能异常,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,193,Keyboard Test,键盘测试,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,194,Please press the suspected malfunctioning key on the keyboard to test.,请按下键盘上的疑似故障键以进行测试。,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,195,"If the pressed key functions properly, it will be display on the left square. When finished testing, select the result for a full report.",若按键功能正常，其将显示在左侧的正方形上。完成测试后，选择下方结果以获取完整报告。,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,196,"Due to limitations, special keys like [Fn,shortcut/ Hot keys] can't be tested. Please contact customer service directly if necessary.",由于限制，特殊按键如 [Fn，快捷键 / 热键] 无法测试。如有测试需求，请联系客户服务。,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,197,Pass,通过,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,198,Fail,失败,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,199,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,200,Keyboard Test Report,键盘测试报告,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,201,"Keyboard function abnormal. Please check the assembly. Otherwise, the keyboard hardware or FPC might be defective, please change to verify.",键盘功能异常，请检查组装元件。也可能是键盘硬件或 FPC 出现故障，请更换以进行验证。,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,202,Please scan the QR code for customer service.,请扫描二维码以获取客户服务。,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,203,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,204,Privacy status:,隐私权同意状态:,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,205,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,206,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,207,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,208,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,209,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,210,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,211,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,212,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,213,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,214,Passed,通过,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,215,Warning,警告,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,216,Failed,失败,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,217,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,218,"No issue detected. If the problem persists, please contact our Customer Service directly.",未检测到问题。若问题仍然存在，请直接联系华硕客服中心。,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,219,Model Name,型号名称,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,220,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,221,Start Time,开始时间,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,222,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,223,Serial Number,序列号,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,224,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,225,Time Spent,花费的时间,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,226,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,227,Diagnostic Code,诊断代码,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,228,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,229,Tool Version,工具版本,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,230,1.0.0.0,1.0.0.0,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,231,NA,NA,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,232,NA - Fail,不适用 - 失败,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,233,Stop [Esc],停止[Esc],seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,234,OK [Enter],确定[Enter],seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,235,Cancel [Esc],取消[Esc],seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,236,Pass [Space],通过 [Space],seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,237,Fail [Delete],失败 [Delete],seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,238,Back [Esc],返回[Esc],seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,239,Confirm,确定,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,240,Do you wish to exit ADT?,您要退出“ADT” 吗？,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,241,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,242,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,243,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,244,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,245,Current Status of Privacy Notice:,隐私声明的当前状态：,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,246,Privacy Notice,隐私声明,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,247,"To view the terms, select ""View Policy"" to continue.
+Otherwise, select ""Cancel"" to leave this page.","欲查看条款，请选择""查看隐私权保护政策""以继续，
+或选择""取消""离开此页面。",seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,248,Decline,拒绝,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,249,Agree,同意,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,250,View Policy,查看隐私权保护政策,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,251,"Welcome to MyASUS in UEFI.
+Please read the following carefully, if you decline the Privacy Notice, some functions will be restricted.","欢迎来到 MyASUS in UEFI。
+请仔细阅读以下内容，若您拒绝隐私权，部分功能将受到限制。",seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,252,"By clicking the ""Agree"" button below, you consent to allow ASUS to collect and autocomplete request forms with the following information as it pertains to the services.
+
+To protect children’s privacy, we do not knowingly collect the following information from children.
+
+(1) Repair service: To facilitate the RMA process for product repairs, you agree for ASUS to auto-fill your product serial number and model name on the repair web form that is accessed by scanning the QR code that appears when an error occurs. When you submit the repair web form, you agree for ASUS to collect the above data and the error report on your ASUS product.
+(2) Cloud recovery service: You agree for ASUS to collect your product serial number to check your eligibility for this service prior to granting you access.
+
+When you click ""Agree"" below, you also agree to ASUS Privacy Policy and for ASUS to collect the above data when you use these functions in the future.
+
+Click the ""Decline"" button if you do not agree to share the information above. Note that if you choose not to share data, you will be unable to access the repair web form that is accessed with the QR Code that appears when an error occurs. However, you can still access our ASUS customer service website for further assistance.
+Note that cloud recovery service will also not work if you click the ""Decline"" button below, as the data listed in (2) is necessary for ASUS to provide you with such service. We apologize for any inconvenience this may cause.
+
+Note that you can easily change your consent of this Privacy Notice at any times from Privacy Notice > View Privacy Policy.
+
+To learn more about how ASUS protects your privacy, read the ASUS Privacy Policy. (https://www.asus.com/Terms_of_Use_Notice_Privacy_Policy/Privacy_Policy/)","点击下方“同意”按钮，即表示您同意 ASUS 收集信息并自动填写与相关服务有关的申请表。
+
+为保护儿童隐私，我们不会故意收集儿童的以下信息。
+
+(1) 维修服务：为便于产品维修的 RMA 流程，您同意 ASUS 在发生错误时，通过扫描屏幕上显示的二维码打开的维修网页表单中，自动填写您的产品序列号和型号。提交维修表单时，您同意 ASUS 收集上述数据以及 ASUS 产品的错误报告。
+(2) 云端恢复服务：您同意 ASUS 在授予您访问权限前收集产品序列号，以检查您是否符合此服务的使用资格。
+
+点击下方“同意”后，您也同意 ASUS 隐私权政策，并同意 ASUS 在您今后使用这些功能时收集上述数据。
+
+如果您不同意分享上述信息，请点击“拒绝”。请注意，如果您选择不分享数据，将无法使用通过错误发生时显示的二维码访问的维修网页表单；但仍可访问 ASUS 客户服务网站寻求帮助。
+如果点击下方“拒绝”，云端恢复服务也将无法使用，因为 ASUS 必须使用第 (2) 项所列数据来提供该服务。对此造成的不便，我们深表歉意。
+
+您可以随时通过“隐私权声明 > 查看隐私权政策”更改对本声明的同意设置。
+
+如需了解 ASUS 如何保护您的隐私，请阅读 ASUS 隐私权政策。(https://www.asus.com/Terms_of_Use_Notice_Privacy_Policy/Privacy_Policy/)",translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,253,I am above the age of 20 years,我已年满 20 岁,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,254,Agree,同意,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,255,Decline [Esc],拒绝[Esc],seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,256,"Thank you for your feedback.
+
+Please kindly note that you are free to change the setting to decline this Privacy Notice at all times through Privacy Notice-> View Privacy.
+
+If you choose to decline this Privacy Notice, in the next repair web form, we will not assist you to autofill the serial number and model name of this device, and the error status of this device will not be transmitted to ASUS when you submit the above repair web form.","感谢您的反馈。
+
+请注意，您随时可以通过“隐私权声明 -> 查看隐私”更改设置，拒绝此隐私权声明。
+
+如果您拒绝此隐私权声明，在后续维修网页表单中，我们将不会协助自动填写本设备的序列号和型号；提交表单时，本设备的错误状态也不会发送给 ASUS。",translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,257,Understood,了解,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,258,Reminder,提醒您,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,259,"Please kindly note that you are free to change the setting to agree with this Privacy Notice at all times by clicking ""Back to Privacy Notice"" button or visiting Privacy Notice->View Privacy.
+
+If you choose to agree with this Privacy Notice, in the next repair web form, we will assist you to autofill the serial number and model name of this device, and the error status of this device will be transmitted to ASUS when you submit the above repair web form.","在您本次点击“同意”或“拒绝”按钮之后，若您欲调整此设置，请回到主页面并点击[隐私声明]按钮进行调整。
+
+若您选择同意此隐私声明，则在下一个网页版维修表格中，我们将协助您自动填写此设备的序列号和型号名称。并且在您提交上述网页版维修表格时，将此设备的错误状态发送给华硕。",seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,260,View Policy [Enter],查看隐私声明 [Enter],seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,261,Solid-state Drive Test,SSD 测试,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,262,Please select an SSD for testing,请选择一个 SSD 进行测试,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,263,"Quick Test     The disk test may take up
+               to 30 minutes or more.","快速检测     磁盘检测可能需要长达
+               30 分钟或更久。",translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,264,SSD 1 :,固态硬盘 1：,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,265,SSD 2 :,固态硬盘 2：,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,266,SSD 3 :,固态硬盘 3：,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,267,SSD 4 :,固态硬盘 4：,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,268,SSD 5 :,固态硬盘 5：,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,269,SSD Test,SSD 测试,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,270,Name String,名称字符串,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,271,00:00:00,00:00:00,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,272,0,0,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,273,%,%,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,274,"""S.M.A.R.T"" Check",“ S.M.A.R.T” 检查,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,275,0%,0%,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,276,0%,0%,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,277,SSD Test Report,SSD 测试报告,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,278,Quick Read,快速读取,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,279,0%,0%,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,280,"There are abnormalitites with your SSD. If the problem persists, please visit an ASUS repair center.",固态硬盘异常。如果问题仍然存在，请前往 ASUS 维修中心。,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,281,"There are abnormalitites with your SSD. If the problem persists, please visit an ASUS repair center. ※An NVMe SSD is installed, only ""S.M.A.R.T."" is supported.",固态硬盘异常。如果问题仍然存在，请前往 ASUS 维修中心。※检测到 NVMe 固态硬盘，仅支持“S.M.A.R.T.”。,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,282,"Cannot detect SSD, please confirm that the device is properly assembled. If the problem persists, install the undetectable SSD into another device and confirm if the same error occurs, otherwise install another SSD into this device and confirm if the new SSD is detectable.",未检测到 SSD，请确认已正确安装设备。若问题仍然存在，请将此 SSD 安装至其他设备中，然后确认是否发生相同的错误。否则，请将其他 SSD 安装至此设备，并确认是否可以检测到新的 SSD。,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,283,Test History,测试历史,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,284,Component,元件,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,285,Test Report,测试报告,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,286,Test Time,测试时间,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,287,,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,288,There are no component test records in Test History.,测试历史记录中没有元件测试记录。,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,289,Do you want to clear all records?,您要清除所有记录吗？,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,290,#,#,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,291,Clear all records,清除所有记录,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,292,01,01,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,293,02,02,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,294,03,03,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,295,04,04,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,296,05,05,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,297,06,06,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,298,07,07,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,299,08,08,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,300,09,09,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,301,10,10,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,302,Component01,组件01,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,303,Component02,组件02,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,304,Component03,组件03,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,305,Component04,组件04,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,306,Component05,组件05,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,307,Component06,组件06,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,308,Component07,组件07,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,309,Component08,组件08,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,310,Component09,组件09,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,311,Component10,组件10,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,312,Result01,结果01,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,313,Result02,结果02,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,314,Result03,结果03,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,315,Result04,结果04,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,316,Result05,结果05,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,317,Result06,结果06,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,318,Result07,结果07,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,319,Result08,结果08,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,320,Result09,结果09,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,321,Result10,结果10,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,322,0000-00-00 00:00:00,0000-00-00 00:00:00,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,323,0000-00-00 00:00:00,0000-00-00 00:00:00,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,324,0000-00-00 00:00:00,0000-00-00 00:00:00,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,325,0000-00-00 00:00:00,0000-00-00 00:00:00,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,326,0000-00-00 00:00:00,0000-00-00 00:00:00,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,327,0000-00-00 00:00:00,0000-00-00 00:00:00,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,328,0000-00-00 00:00:00,0000-00-00 00:00:00,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,329,0000-00-00 00:00:00,0000-00-00 00:00:00,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,330,0000-00-00 00:00:00,0000-00-00 00:00:00,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,331,0000-00-00 00:00:00,0000-00-00 00:00:00,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,332,Hard-Disk Drive Test,HDD 测试,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,333,Please select an HDD for testing,请选择一个 HDD 进行测试,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,334,HDD 1 :,机械硬盘 1：,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,335,HDD 2 :,机械硬盘 2：,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,336,HDD 3 :,机械硬盘 3：,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,337,HDD 4 :,机械硬盘 4：,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,338,HDD 5 :,机械硬盘 5：,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,339,HDD Test,HDD 测试,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,340,Name String,名称字符串,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,341,00:00:00,00:00:00,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,342,0,0,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,343,%,%,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,344,"""S.M.A.R.T"" Check",“S.M.A.R.T”检测,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,345,0%,0%,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,346,0%,0%,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,347,HDD Test Report,HDD 测试报告,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,348,Quick Read,快速读取,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,349,0%,0%,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,350,"There are abnormalitites with your HDD. If the problem persists, please visit an ASUS repair center.",机械硬盘异常。如果问题仍然存在，请前往 ASUS 维修中心。,translated
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,351,"Cannot detect HDD, please confirm that the device is properly assembled. If the problem persists, install the undetectable HDD into another device and confirm if the same error occurs, otherwise install another HDD into this device and confirm if the new HDD is detectable.",未检测到HDD，请确认已正确安装设备。若问题仍然存在，请将此 HDD 安装至其他设备中，然后确认是否发生相同的错误。否则，请将其他 HDD 安装至此设备，并确认是否可以检测到新的 HDD。,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,352, ,,
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,353,OK,确定,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,354,System Diagnostics,元件测试,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,355,Please select the component to be tested,请选择要测试的元件,seeded from zh-chs
+8886fb0f-40a1-488e-b1ae-19a8945c1dac,0x7c8d8,0x7c8d8,356,Check,开始检查,seeded from zh-chs

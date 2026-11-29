@@ -1,2 +1,8 @@
 /target
 /worktrees
+__pycache__/
+*.pyc
+/inputs/
+/oem-preview.bin
+/ZEDK_PREVIEW
+/ZEDK_OEM_PREVIEW

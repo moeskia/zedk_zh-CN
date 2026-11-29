@@ -1,0 +1,4 @@
+﻿offset,source_text,translation,note
+0x59ac," Error trying to complete TPM request.
+"," 尝试完成 TPM 请求时出错！
+",fixed-size firmware UI string

@@ -1,0 +1,104 @@
+﻿offset,source_text,translation,note
+0x5ffe4,Device Check,设备检查,fixed-size diagnostic PE UI string
+0x60004,Mac Test,MAC 测试,fixed-size diagnostic PE UI string
+0x6001c,AP Test,接入点测试,fixed-size diagnostic PE UI string
+0x6002c,Signal level Test,信号强度测试,fixed-size diagnostic PE UI string
+0x60054,Tx/Rx Test,收发测试,fixed-size diagnostic PE UI string
+0x60174,"No issue detected. If the problem persists, please contact our Customer Service directly.",未发现问题。若问题仍然存在，请直接联系华硕客服中心。,fixed-size diagnostic PE UI string
+0x6022c,USB device abnormal.,USB 设备异常。,fixed-size diagnostic PE UI string
+0x6025c,Basic Function Test,基本功能测试,fixed-size diagnostic PE UI string
+0x60284,Ghost Touch Test,幽灵触控测试,fixed-size diagnostic PE UI string
+0x602ac,Line Drawing Test,画线测试,fixed-size diagnostic PE UI string
+0x6032c,Touchpad function abnormal.,触摸板功能异常。,fixed-size diagnostic PE UI string
+0x60394,"Keyboard function abnormal. Please check the assembly. Otherwise, the keyboard hardware or FPC might be defective, please change to verify.",键盘功能异常。请检查装配；若仍异常，键盘硬件或排线可能损坏，请更换后验证。,fixed-size diagnostic PE UI string
+0x6165c,Wifi Test Report,Wi-Fi 测试报告,fixed-size diagnostic PE UI string
+0x6212c,Unknown Device,未知设备,fixed-size diagnostic PE UI string
+0x621dc,S.M.A.R.T Check,S.M.A.R.T 检查,fixed-size diagnostic PE UI string
+0x61684,RTL8185 IEEE 802.11a/b/g Wireless LAN,RTL8185 IEEE 802.11a/b/g 无线局域网卡,fixed-size diagnostic PE UI string
+0x616d4,RTL8812AE 802.11ac PCIe Wireless Network Adapter,RTL8812AE 802.11ac PCIe 无线网卡,fixed-size diagnostic PE UI string
+0x61744,RTL8813AE 802.11ac PCIe Wireless Network Adapter,RTL8813AE 802.11ac PCIe 无线网卡,fixed-size diagnostic PE UI string
+0x617b4,RTL8821AE 802.11ac PCIe Wireless Network Adapter,RTL8821AE 802.11ac PCIe 无线网卡,fixed-size diagnostic PE UI string
+0x61824,RTL8723BE PCIe Wireless Network Adapter,RTL8723BE PCIe 无线网卡,fixed-size diagnostic PE UI string
+0x61874,RTL8822BE 802.11a/b/g/n/ac WiFi Adapter,RTL8822BE 802.11a/b/g/n/ac 无线网卡,fixed-size diagnostic PE UI string
+0x618c4,RTL8821CE 802.11ac PCIe Wireless Network Adapter,RTL8821CE 802.11ac PCIe 无线网卡,fixed-size diagnostic PE UI string
+0x61934,RTL8822CE 802.11ac PCIe Wireless Network Adapter,RTL8822CE 802.11ac PCIe 无线网卡,fixed-size diagnostic PE UI string
+0x619a4,RTL8723DE 802.11b/g/n PCIe Adapter,RTL8723DE 802.11b/g/n PCIe 网卡,fixed-size diagnostic PE UI string
+0x619f4,Realtek 8851BE Wireless LAN WiFi 6 PCI-E NIC,Realtek 8851BE 无线局域网 Wi-Fi 6 PCI-E 网卡,fixed-size diagnostic PE UI string
+0x61a54,RTL8852AE 802.11ax PCIe Wireless Network Adapter,RTL8852AE 802.11ax PCIe 无线网卡,fixed-size diagnostic PE UI string
+0x61ac4,RTL8852BE 802.11ax PCIe Wireless Network Adapter,RTL8852BE 802.11ax PCIe 无线网卡,fixed-size diagnostic PE UI string
+0x61b34,RTL8852CE 802.11ax PCIe Wireless Network Adapter,RTL8852CE 802.11ax PCIe 无线网卡,fixed-size diagnostic PE UI string
+0x61ba4,MediaTek Wi-Fi 6E MT7902 160MHz Wireless LAN Card,MediaTek Wi-Fi 6E MT7902 160MHz 无线网卡,fixed-size diagnostic PE UI string
+0x61c14,MediaTek Wi-Fi 6 MT7921 160MHz Wireless LAN Card,MediaTek Wi-Fi 6 MT7921 160MHz 无线网卡,fixed-size diagnostic PE UI string
+0x61c84,MediaTek Wi-Fi 6E MT7922 160MHz Wireless LAN Card,MediaTek Wi-Fi 6E MT7922 160MHz 无线网卡,fixed-size diagnostic PE UI string
+0x61cf4,MediaTek Wi-Fi 7 MT7925(RZ717) 160MHz Wireless LAN Card,MediaTek Wi-Fi 7 MT7925(RZ717) 160MHz 无线网卡,fixed-size diagnostic PE UI string
+0x61d64,Qualcomm FastConnect 7800 Wi-Fi 7 DBS Network Adapter,Qualcomm FastConnect 7800 Wi-Fi 7 DBS 网卡,fixed-size diagnostic PE UI string
+0x62284,"Cannot detect SSD, please confirm that the device is properly assembled. If the problem persists, install the undetectable SSD into another device and confirm if the same error occurs, otherwise install another SSD into this device and confirm if the new SSD is detectable.",无法检测到 SSD，请确认设备已正确安装。若问题仍存在，请将该 SSD 安装到其他设备确认是否仍有相同错误；否则请将另一块 SSD 安装到本设备，确认能否检测到新 SSD。,fixed-size diagnostic PE UI string
+0x624b4,"There are abnormalitites with your SSD. If the problem persists, please visit an ASUS repair center. ?翠n NVMe SSD is installed, only S.M.A.R.T. is supported.",SSD 存在异常。若问题持续，请前往华硕维修中心。安装 NVMe SSD 时仅支持 S.M.A.R.T。,fixed-size diagnostic PE UI string
+0x625f4,"There are abnormalitites with your SSD. If the problem persists, please visit an ASUS repair center.",SSD 存在异常。若问题持续，请前往华硕维修中心。,fixed-size diagnostic PE UI string
+0x626c4,SSD Test Report,SSD 测试报告,fixed-size diagnostic PE UI string
+0x6287c,Touchpad Test Report,触摸板测试报告,fixed-size diagnostic PE UI string
+0x62a34,HDD Test Report,HDD 测试报告,fixed-size diagnostic PE UI string
+0x62b6c,SN: No,序列号：否,fixed-size diagnostic PE UI string
+0x62b84,SN: Yes,序列号：是,fixed-size diagnostic PE UI string
+0x62d64,Adapter Check,适配器检查,fixed-size diagnostic PE UI string
+0x62d84,Battery Test,电池测试,fixed-size diagnostic PE UI string
+0x62efc,Power Test Report,电源测试报告,fixed-size diagnostic PE UI string
+0x62f2c,Low Speed Fan Test,低速风扇测试,fixed-size diagnostic PE UI string
+0x62f54,Medium Speed Fan Test,中速风扇测试,fixed-size diagnostic PE UI string
+0x62f84,High Speed Fan Test,高速风扇测试,fixed-size diagnostic PE UI string
+0x63054,"No issue detected. If the problem persists, please contact our Customer Service directly1.",未发现问题。若问题仍然存在，请直接联系华硕客服中心。1.,fixed-size diagnostic PE UI string
+0x63114,"No issue detected. If the problem persists, please contact our Customer Service directly2.",未发现问题。若问题仍然存在，请直接联系华硕客服中心。2.,fixed-size diagnostic PE UI string
+0x631d4,"No issue detected. If the problem persists, please contact our Customer Service directly3.",未发现问题。若问题仍然存在，请直接联系华硕客服中心。3.,fixed-size diagnostic PE UI string
+0x63294,"No issue detected. If the problem persists, please contact our Customer Service directly4.",未发现问题。若问题仍然存在，请直接联系华硕客服中心。4.,fixed-size diagnostic PE UI string
+0x63354,"No issue detected. If the problem persists, please contact our Customer Service directly5.",未发现问题。若问题仍然存在，请直接联系华硕客服中心。5.,fixed-size diagnostic PE UI string
+0x63414,"Memory is abnormal. Please check the connection, DIMMs, or CPU component.",内存异常。请检查连接、内存条或 CPU 组件。,fixed-size diagnostic PE UI string
+0x634ac,Fan Test Report,风扇测试报告,fixed-size diagnostic PE UI string
+0x63624,USB Test Report,USB 测试报告,fixed-size diagnostic PE UI string
+0x63664,Audio device,音频设备,fixed-size diagnostic PE UI string
+0x63684,Communications device,通信设备,fixed-size diagnostic PE UI string
+0x636c4,Physical device,物理设备,fixed-size diagnostic PE UI string
+0x636f4,Printer,打印机,fixed-size diagnostic PE UI string
+0x63714,Storage,存储设备,fixed-size diagnostic PE UI string
+0x63744,Smart Card,智能卡,fixed-size diagnostic PE UI string
+0x63764,Video device,视频设备,fixed-size diagnostic PE UI string
+0x63784,Wireless Controller,无线控制器,fixed-size diagnostic PE UI string
+0x637b4,Manufacturer defined,制造商定义,fixed-size diagnostic PE UI string
+0x637e4,Mass Storage,大容量存储,fixed-size diagnostic PE UI string
+0x63864,Home,主页,fixed-size diagnostic PE UI string
+0x6387c,Page Up,上一页,fixed-size diagnostic PE UI string
+0x63894,Left,左,fixed-size diagnostic PE UI string
+0x638a4,Right,右,fixed-size diagnostic PE UI string
+0x638bc,Down,下,fixed-size diagnostic PE UI string
+0x638cc,Page down,下一页,fixed-size diagnostic PE UI string
+0x638e4,Insert,插入,fixed-size diagnostic PE UI string
+0x638f4,Delete,删除,fixed-size diagnostic PE UI string
+0x6391c,Keyboard Test Report,键盘测试报告,fixed-size diagnostic PE UI string
+0x6394c,Pause,暂停,fixed-size diagnostic PE UI string
+0x6395c,Backspace,退格,fixed-size diagnostic PE UI string
+0x6397c,Enter,回车,fixed-size diagnostic PE UI string
+0x6398c,Space,空格,fixed-size diagnostic PE UI string
+0x6399c,L_Ctrl,左 Ctrl,fixed-size diagnostic PE UI string
+0x639ac,L_Shift,左 Shift,fixed-size diagnostic PE UI string
+0x639bc,L_ALT,左 Alt,fixed-size diagnostic PE UI string
+0x639d4,PrintScreen,截图,fixed-size diagnostic PE UI string
+0x639ec,R_Ctrl,右 Ctrl,fixed-size diagnostic PE UI string
+0x639fc,R_Shift,右 Shift,fixed-size diagnostic PE UI string
+0x63a0c,R_ALT,右 Alt,fixed-size diagnostic PE UI string
+0x63a1c,Menu,菜单,fixed-size diagnostic PE UI string
+0x63c6c,Read&Write Test,读写测试,fixed-size diagnostic PE UI string
+0x63cbc,RAM Test Report,RAM 测试报告,fixed-size diagnostic PE UI string
+0x63d5c,Font Test,字体测试,fixed-size diagnostic PE UI string
+0x63d74,Greyscale Test,灰阶测试,fixed-size diagnostic PE UI string
+0x63d94,White Screen Test,白屏测试,fixed-size diagnostic PE UI string
+0x63dbc,Black Screen Test,黑屏测试,fixed-size diagnostic PE UI string
+0x63de4,RGB Screen Test (Red),RGB 屏幕测试（红色）,fixed-size diagnostic PE UI string
+0x63e14,RGB Screen Test (Blue),RGB 屏幕测试（蓝色）,fixed-size diagnostic PE UI string
+0x63e44,RGB Screen Test (Green),RGB 屏幕测试（绿色）,fixed-size diagnostic PE UI string
+0x63f6c,Display Font test abnormal,显示器字体测试异常,fixed-size diagnostic PE UI string
+0x63fa4,Display Greyscale test abnormal,显示器灰阶测试异常,fixed-size diagnostic PE UI string
+0x63fe4,Display White Screen test abnormal,显示器白屏测试异常,fixed-size diagnostic PE UI string
+0x64034,Display Black Screen test abnormal,显示器黑屏测试异常,fixed-size diagnostic PE UI string
+0x64084,Display RGB Screen test(Red) abnormal,显示器 RGB 屏幕测试（红色）异常,fixed-size diagnostic PE UI string
+0x640d4,Display RGB Screen test(Blue) abnormal,显示器 RGB 屏幕测试（蓝色）异常,fixed-size diagnostic PE UI string
+0x64124,Display RGB Screen test(Green) abnormal,显示器 RGB 屏幕测试（绿色）异常,fixed-size diagnostic PE UI string
+0x64174,Display Test Report,显示器测试报告,fixed-size diagnostic PE UI string

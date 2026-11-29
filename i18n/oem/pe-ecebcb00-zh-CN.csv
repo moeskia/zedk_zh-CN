@@ -1,0 +1,30 @@
+﻿offset,source_text,translation,note
+0x96e8,System is downloading files.,正在下载文件。,fixed-size HTTP boot UI string
+0x9728,Cloud Recovery,云端恢复,fixed-size HTTP boot UI string
+0x9748,Could not retrieve file size from server.,无法从服务器获取文件大小。,fixed-size HTTP boot UI string
+0x97a8,"Could not establish connection with server.
+","无法与服务器建立连接。
+",fixed-size HTTP boot UI string
+0x9808,"Buffer size is smaller than the requested file.
+","缓冲区大小小于请求文件大小。
+",fixed-size HTTP boot UI string
+0x9878,"Could not allocate I/O buffers.
+","无法分配 I/O 缓冲区。
+",fixed-size HTTP boot UI string
+0x98c0,"Network device error.
+","网络设备错误。
+",fixed-size HTTP boot UI string
+0x98f0,"Server response timeout.
+","服务器响应超时。
+",fixed-size HTTP boot UI string
+0x9928,"Remote boot cancelled.
+","远程启动已取消。
+",fixed-size HTTP boot UI string
+0x9958,"Unexpected network error.
+","发生意外网络错误。
+",fixed-size HTTP boot UI string
+0x9990,"Press to continue.
+","按任意键继续。
+",fixed-size HTTP boot UI string
+0x99d8,UEFI HTTP Boot Driver,UEFI HTTP 启动驱动程序,fixed-size HTTP boot UI string
+0x9a08,UEFI Http Boot Controller,UEFI HTTP 启动控制器,fixed-size HTTP boot UI string

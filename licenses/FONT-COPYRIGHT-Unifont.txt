@@ -1,0 +1,14 @@
+GNU Unifont 18.0.01
+
+Copyright (C) 1998-2026 Roman Czyborra, Paul Hardy, Qianqian Fang,
+Andrew Miller, Johnnie Weaver, David Corbett, Ælla Chiana Moskopp,
+Rebecca Bettencourt, Minseo Lee, Ho-Seok Ee, et al.
+
+License: SIL Open Font License version 1.1 and GPLv2+:
+GNU GPL version 2 or later with the GNU Font Embedding Exception.
+See FONT-LICENSE-Unifont.txt for the full license text.
+
+Copyright source: the official unifont-18.0.01.bdf.gz header.
+https://unifoundry.com/pub/unifont/unifont-18.0.01/font-builds/unifont-18.0.01.bdf.gz
+Bitmap source:
+https://unifoundry.com/pub/unifont/unifont-18.0.01/font-builds/unifont-18.0.01.hex.gz

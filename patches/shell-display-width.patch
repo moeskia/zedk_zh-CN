@@ -1,0 +1,730 @@
+--- /dev/null
++++ b/ShellPkg/Include/Library/ZedkTextWidth.h
+@@ -0,0 +1,71 @@
++#ifndef ZEDK_TEXT_WIDTH_H_
++#define ZEDK_TEXT_WIDTH_H_
++
++STATIC inline UINTN
++ZedkTextCharWidth (CHAR16 Character)
++{
++  if ((Character == 0xFFF0) || (Character == 0xFFF1)) {
++    return 0;
++  }
++  if (((Character >= 0x1100) && (Character <= 0x115F)) ||
++      ((Character >= 0x2329) && (Character <= 0x232A)) ||
++      ((Character >= 0x2E80) && (Character <= 0xA4CF) && (Character != 0x303F)) ||
++      ((Character >= 0xAC00) && (Character <= 0xD7A3)) ||
++      ((Character >= 0xF900) && (Character <= 0xFAFF)) ||
++      ((Character >= 0xFE10) && (Character <= 0xFE19)) ||
++      ((Character >= 0xFE30) && (Character <= 0xFE6F)) ||
++      ((Character >= 0xFF00) && (Character <= 0xFF60)) ||
++      ((Character >= 0xFFE0) && (Character <= 0xFFE6))) {
++    return 2;
++  }
++  return 1;
++}
++
++STATIC inline UINTN
++ZedkTextWidth (CONST CHAR16 *Text, UINTN Count)
++{
++  UINTN Width;
++  Width = 0;
++  while ((Count-- != 0) && (*Text != 0)) {
++    Width += ZedkTextCharWidth (*Text++);
++  }
++  return Width;
++}
++
++STATIC inline VOID
++ZedkTextAdvance (CONST CHAR16 *Text, UINTN Count, UINTN Columns, UINTN *Column, UINTN *Row)
++{
++  UINTN Width;
++  while ((Count-- != 0) && (*Text != 0)) {
++    Width = ZedkTextCharWidth (*Text++);
++    if (*Column + Width > Columns) {
++      *Column = 0;
++      (*Row)++;
++    }
++    *Column += Width;
++    if (*Column >= Columns) {
++      *Column = 0;
++      (*Row)++;
++    }
++  }
++}
++
++STATIC inline UINTN
++ZedkTextFit (CONST CHAR16 *Text, UINTN Count, UINTN Columns, UINTN Rows, UINTN Column, UINTN Row)
++{
++  UINTN Index;
++  UINTN NextColumn;
++  UINTN NextRow;
++  for (Index = 0; (Index < Count) && (Text[Index] != 0); Index++) {
++    NextColumn = Column;
++    NextRow = Row;
++    ZedkTextAdvance (Text + Index, 1, Columns, &NextColumn, &NextRow);
++    if (NextRow >= Rows) {
++      break;
++    }
++    Column = NextColumn;
++    Row = NextRow;
++  }
++  return Index;
++}
++#endif
+--- a/ShellPkg/Application/Shell/ConsoleLogger.c
++++ b/ShellPkg/Application/Shell/ConsoleLogger.c
+@@ -8,6 +8,7 @@
+ **/
+ 
+ #include "Shell.h"
++#include <Library/ZedkTextWidth.h>
+ 
+ /**
+   Install our intermediate ConOut into the system table to
+@@ -465,6 +466,7 @@
+   CONST CHAR16  *Walker;
+   UINTN         CopySize;
+   UINTN         PrintIndex;
++  UINTN         CharacterWidth;
+   UINTN         Index;
+ 
+   ASSERT (ConsoleInfo != NULL);
+@@ -554,47 +556,25 @@
+         ConsoleInfo->HistoryMode.CursorColumn = 0;
+         break;
+       default:
+-        //
+-        // Acrtually print characters into the history buffer
+-        //
+-
++        CharacterWidth = ZedkTextCharWidth (*Walker);
++        if (CharacterWidth == 0) {
++          break;
++        }
++        if ((UINTN)ConsoleInfo->HistoryMode.CursorColumn + CharacterWidth > ConsoleInfo->ColsPerScreen) {
++          AppendStringToHistory (L"\r\n", ConsoleInfo);
++        }
+         PrintIndex = ConsoleInfo->HistoryMode.CursorRow * ConsoleInfo->ColsPerScreen + ConsoleInfo->HistoryMode.CursorColumn;
+-
+-        for ( // no initializer needed
+-              ; ConsoleInfo->HistoryMode.CursorColumn < (INT32)ConsoleInfo->ColsPerScreen
+-              ; ConsoleInfo->HistoryMode.CursorColumn++,
+-              PrintIndex++,
+-              Walker++
+-              )
+-        {
+-          if (  (*Walker == CHAR_NULL)
+-             || (*Walker == CHAR_BACKSPACE)
+-             || (*Walker == CHAR_LINEFEED)
+-             || (*Walker == CHAR_CARRIAGE_RETURN)
+-                )
+-          {
+-            Walker--;
+-            break;
+-          }
+-
+-          //
+-          // The buffer is 2*CursorRow more since it has that many \r\n characters at the end of each row.
+-          //
+-
+-          ASSERT (PrintIndex + ConsoleInfo->HistoryMode.CursorRow < ConsoleInfo->BufferSize);
+-          ConsoleInfo->Buffer[PrintIndex + (2*ConsoleInfo->HistoryMode.CursorRow)] = *Walker;
+-          ASSERT (PrintIndex < ConsoleInfo->AttribSize);
+-          ConsoleInfo->Attributes[PrintIndex] = ConsoleInfo->HistoryMode.Attribute;
+-        } // for loop
+-
+-        //
+-        // Add the carriage return and line feed at the end of the lines
+-        //
+-        if (ConsoleInfo->HistoryMode.CursorColumn >= (INT32)ConsoleInfo->ColsPerScreen) {
++        ConsoleInfo->Buffer[PrintIndex + 2 * ConsoleInfo->HistoryMode.CursorRow] = *Walker;
++        ConsoleInfo->Attributes[PrintIndex] = ConsoleInfo->HistoryMode.Attribute;
++        if (CharacterWidth == 2) {
++          // A zero-width continuation occupies the second physical history cell.
++          ConsoleInfo->Buffer[PrintIndex + 1 + 2 * ConsoleInfo->HistoryMode.CursorRow] = 0xFFF0;
++          ConsoleInfo->Attributes[PrintIndex + 1] = ConsoleInfo->HistoryMode.Attribute;
++        }
++        ConsoleInfo->HistoryMode.CursorColumn += (INT32)CharacterWidth;
++        if ((UINTN)ConsoleInfo->HistoryMode.CursorColumn >= ConsoleInfo->ColsPerScreen) {
+           AppendStringToHistory (L"\r\n", ConsoleInfo);
+-          Walker--;
+         }
+-
+         break;
+     } // switch for character
+   } // for loop
+@@ -719,7 +699,9 @@
+   CONST CHAR16  *LineStart;
+   CHAR16        *StringCopy;
+   CHAR16        TempChar;
+-
++  UINTN         Column;
++
++  Column = ConsoleInfo->OurConOut.Mode->CursorColumn;
+   StringCopy = NULL;
+   StringCopy = StrnCatGrow (&StringCopy, NULL, String, 0);
+   if (StringCopy == NULL) {
+@@ -734,8 +716,8 @@
+   {
+     switch (*Walker) {
+       case (CHAR_BACKSPACE):
+-        if (ConsoleInfo->OurConOut.Mode->CursorColumn > 0) {
+-          ConsoleInfo->OurConOut.Mode->CursorColumn--;
++        if (Column > 0) {
++          Column--;
+         }
+ 
+         break;
+@@ -765,24 +747,23 @@
+         // increment row count
+         //
+         ShellInfoObject.ConsoleInfo->RowCounter++;
+-        ConsoleInfo->OurConOut.Mode->CursorRow++;
+ 
+         break;
+       case (CHAR_CARRIAGE_RETURN):
+         //
+         // Move the cursor to the beginning of the current row.
+         //
+-        ConsoleInfo->OurConOut.Mode->CursorColumn = 0;
++        Column = 0;
+         break;
+       default:
+         //
+         // increment column count
+         //
+-        ConsoleInfo->OurConOut.Mode->CursorColumn++;
++        Column += ZedkTextCharWidth (*Walker);
+         //
+         // check if that is the last column
+         //
+-        if ((INTN)ConsoleInfo->ColsPerScreen == ConsoleInfo->OurConOut.Mode->CursorColumn + 1) {
++        if ((UINTN)ConsoleInfo->ColsPerScreen <= Column) {
+           //
+           // output a line similar to the linefeed character.
+           //
+@@ -812,8 +793,7 @@
+           // increment row count and zero the column
+           //
+           ShellInfoObject.ConsoleInfo->RowCounter++;
+-          ConsoleInfo->OurConOut.Mode->CursorRow++;
+-          ConsoleInfo->OurConOut.Mode->CursorColumn = 0;
++            Column = ConsoleInfo->OurConOut.Mode->CursorColumn;
+         } // last column on line
+ 
+         break;
+@@ -822,7 +802,7 @@
+     //
+     // check if that was the last printable row.  If yes handle PageBreak mode
+     //
+-    if ((ConsoleInfo->RowsPerScreen) -1 == ShellInfoObject.ConsoleInfo->RowCounter) {
++    if ((ConsoleInfo->RowsPerScreen) - 1 <= ShellInfoObject.ConsoleInfo->RowCounter) {
+       if (EFI_ERROR (ConsoleLoggerDoPageBreak ())) {
+         //
+         // We got an error which means 'break' and halt the printing
+--- a/ShellPkg/Library/UefiShellDebug1CommandsLib/EditInputBar.c
++++ b/ShellPkg/Library/UefiShellDebug1CommandsLib/EditInputBar.c
+@@ -7,6 +7,7 @@
+ **/
+ 
+ #include "EditInputBar.h"
++#include <Library/ZedkTextWidth.h>
+ #include "UefiShellDebug1CommandsLib.h"
+ 
+ CHAR16                             *mPrompt;       // Input bar mPrompt string.
+@@ -66,30 +67,29 @@
+   UINTN   Index;
+   UINTN   mPromptLen;
+ 
+-  mPromptLen = StrLen (mPrompt);
+-  Limit      = LastColumn - mPromptLen - 1;
++  mPromptLen = ZedkTextWidth (mPrompt, MAX_UINTN);
++  Limit = LastColumn > mPromptLen + 1 ? LastColumn - mPromptLen - 1 : 0;
+   Size       = StrLen (mReturnString);
+ 
+   //
+   // check whether the mPrompt length and input length will
+   // exceed limit
+   //
+-  if (Size <= Limit) {
+-    Buffer = mReturnString;
+-  } else {
+-    Buffer = mReturnString + Size - Limit;
++  Buffer = mReturnString;
++  while ((*Buffer != 0) && (ZedkTextWidth (Buffer, MAX_UINTN) > Limit)) {
++    Buffer++;
+   }
+ 
+   gST->ConOut->EnableCursor (gST->ConOut, FALSE);
+ 
+   ShellPrintEx (((INT32)mPromptLen), ((INT32)LastRow) - 1, L"%s", Buffer);
+-  Size = StrLen (Buffer);
++  Size = ZedkTextWidth (Buffer, MAX_UINTN);
+ 
+   //
+   // print " " after mPrompt
+   //
+   for (Index = Size; Index < Limit; Index++) {
+-    ShellPrintEx ((INT32)(mPromptLen + Size), ((INT32)LastRow) - 1, L" ");
++    ShellPrintEx ((INT32)(mPromptLen + Index), ((INT32)LastRow) - 1, L" ");
+   }
+ 
+   gST->ConOut->EnableCursor (gST->ConOut, TRUE);
+--- a/ShellPkg/Library/UefiShellDebug1CommandsLib/Edit/FileBuffer.c
++++ b/ShellPkg/Library/UefiShellDebug1CommandsLib/Edit/FileBuffer.c
+@@ -7,6 +7,7 @@
+ **/
+ 
+ #include "TextEditor.h"
++#include <Library/ZedkTextWidth.h>
+ #include <Guid/FileSystemInfo.h>
+ #include <Library/FileHandleLib.h>
+ 
+@@ -482,6 +483,9 @@
+   CHAR16  *PrintLine;
+   CHAR16  *PrintLine2;
+   UINTN   BufLen;
++  UINTN   Cells;
++  UINTN   Count;
++  UINTN   Width;
+ 
+   //
+   // print start from correct character
+@@ -496,13 +500,20 @@
+   BufLen    = (MainEditor.ScreenSize.Column + 1) * sizeof (CHAR16);
+   PrintLine = AllocatePool (BufLen);
+   if (PrintLine != NULL) {
+-    StrnCpyS (PrintLine, BufLen/sizeof (CHAR16), Buffer, MIN (Limit, MainEditor.ScreenSize.Column));
+-    if (StrLen (PrintLine) < MainEditor.ScreenSize.Column) {
+-      PadLength = MainEditor.ScreenSize.Column - StrLen (PrintLine);
+-      SetMem16 (&PrintLine[StrLen (PrintLine)], PadLength * sizeof (CHAR16), L' ');
+-    }
+-
+-    PrintLine[MainEditor.ScreenSize.Column] = CHAR_NULL;
++    Cells = 0;
++    Count = 0;
++    while ((Count < Limit) && (Buffer[Count] != 0)) {
++      Width = ZedkTextCharWidth (Buffer[Count]);
++      if (Cells + Width > MainEditor.ScreenSize.Column) {
++        break;
++      }
++      PrintLine[Count] = Buffer[Count];
++      Count++;
++      Cells += Width;
++    }
++    PadLength = MainEditor.ScreenSize.Column - Cells;
++    SetMem16 (PrintLine + Count, PadLength * sizeof (CHAR16), L' ');
++    PrintLine[Count + PadLength] = CHAR_NULL;
+ 
+     PrintLine2 = AllocatePool (BufLen * 2);
+     if (PrintLine2 != NULL) {
+@@ -2682,18 +2693,14 @@
+   )
+ {
+   INTN     RowGap;
+-  INTN     ColGap;
+   UINTN    Abs;
+   BOOLEAN  Above;
+   BOOLEAN  Under;
+-  BOOLEAN  Right;
+-  BOOLEAN  Left;
+ 
+   //
+   // CALCULATE gap between current file position and new file position
+   //
+   RowGap = NewFilePosRow - FileBuffer.FilePosition.Row;
+-  ColGap = NewFilePosCol - FileBuffer.FilePosition.Column;
+ 
+   Under = UnderCurrentScreen (NewFilePosRow);
+   Above = AboveCurrentScreen (NewFilePosRow);
+@@ -2733,50 +2740,19 @@
+ 
+   FileBuffer.LowVisibleRange.Row = FileBuffer.FilePosition.Row - (FileBuffer.DisplayPosition.Row - 2);
+ 
+-  Right = RightCurrentScreen (NewFilePosCol);
+-  Left  = LeftCurrentScreen (NewFilePosCol);
+-
+-  //
+-  // if right to current screen
+-  //
+-  if (Right) {
+-    //
+-    // display column will be changed to end
+-    //
+-    FileBuffer.DisplayPosition.Column = MainEditor.ScreenSize.Column;
+-    FileBuffer.FilePosition.Column    = NewFilePosCol;
+-  } else {
+-    if (Left) {
+-      //
+-      // has enough left characters , so display row unchanged
+-      // not has enough left characters,
+-      // so the first character is at the first display column
+-      //
+-      if (NewFilePosCol < (FileBuffer.DisplayPosition.Column)) {
+-        FileBuffer.DisplayPosition.Column = NewFilePosCol;
+-      }
+-
+-      FileBuffer.FilePosition.Column = NewFilePosCol;
+-    } else {
+-      //
+-      // in current screen
+-      //
+-      FileBuffer.FilePosition.Column = NewFilePosCol;
+-      if (ColGap < 0) {
+-        Abs                                = (UINTN)(-ColGap);
+-        FileBuffer.DisplayPosition.Column -= Abs;
+-      } else {
+-        FileBuffer.DisplayPosition.Column += ColGap;
+-      }
+-    }
+-  }
+-
+-  FileBuffer.LowVisibleRange.Column = FileBuffer.FilePosition.Column - (FileBuffer.DisplayPosition.Column - 1);
+-
+-  //
+-  // let CurrentLine point to correct line;
+-  //
+   FileBuffer.CurrentLine = MoveCurrentLine (RowGap);
++  FileBuffer.FilePosition.Column = NewFilePosCol;
++  if (FileBuffer.LowVisibleRange.Column > NewFilePosCol) {
++    FileBuffer.LowVisibleRange.Column = NewFilePosCol;
++  }
++  while (ZedkTextWidth (FileBuffer.CurrentLine->Buffer + FileBuffer.LowVisibleRange.Column - 1,
++                        NewFilePosCol - FileBuffer.LowVisibleRange.Column) >= MainEditor.ScreenSize.Column) {
++    FileBuffer.LowVisibleRange.Column++;
++  }
++  FileBuffer.DisplayPosition.Column = 1 + ZedkTextWidth (
++    FileBuffer.CurrentLine->Buffer + FileBuffer.LowVisibleRange.Column - 1,
++    NewFilePosCol - FileBuffer.LowVisibleRange.Column);
++
+ }
+ 
+ /**
+--- a/ShellPkg/Application/Shell/FileHandleWrappers.c
++++ b/ShellPkg/Application/Shell/FileHandleWrappers.c
+@@ -10,6 +10,7 @@
+ **/
+ 
+ #include "Shell.h"
++#include <Library/ZedkTextWidth.h>
+ #include "FileHandleInternal.h"
+ 
+ #define MEM_WRITE_REALLOC_OVERHEAD  1024
+@@ -468,13 +469,20 @@
+   UINTN          Row;                 // Row of current cursor
+   UINTN          StartColumn;         // Column at the beginning of the line
+   UINTN          Update;              // Line index for update
+-  UINTN          Delete;              // Num of chars to delete from console after update
+   UINTN          StringLen;           // Total length of the line
+   UINTN          StringCurPos;        // Line index corresponding to the cursor
+   UINTN          MaxStr;              // Maximum possible line length
+   UINTN          TotalColumn;         // Num of columns in the console
+   UINTN          TotalRow;            // Num of rows in the console
+-  UINTN          SkipLength;
++  UINTN          StartRow;
++  UINTN          OldTailRow;
++  UINTN          OldTailColumn;
++  UINTN          NewTailRow;
++  UINTN          NewTailColumn;
++  UINTN          CursorRow;
++  UINTN          CursorColumn;
++  UINTN          ClearCells;
++  UINTN          TailIndex;
+   UINTN          OutputLength;        // Length of the update string
+   UINTN          TailRow;             // Row of end of line
+   UINTN          TailColumn;          // Column of end of line
+@@ -504,7 +512,6 @@
+   StringCurPos    = 0;
+   OutputLength    = 0;
+   Update          = 0;
+-  Delete          = 0;
+   LinePos         = NewPos = (BUFFER_LIST *)(&ShellInfoObject.ViewingSettings.CommandHistory);
+   InScrolling     = FALSE;
+   InTabScrolling  = FALSE;
+@@ -518,7 +525,7 @@
+   // Get the screen setting and the current cursor location
+   //
+   Column = StartColumn = gST->ConOut->Mode->CursorColumn;
+-  Row    = gST->ConOut->Mode->CursorRow;
++  Row = StartRow = gST->ConOut->Mode->CursorRow;
+   gST->ConOut->QueryMode (gST->ConOut, gST->ConOut->Mode->Mode, &TotalColumn, &TotalRow);
+ 
+   //
+@@ -532,6 +539,9 @@
+ 
+   ZeroMem (CurrentString, MaxStr * sizeof (CHAR16));
+   do {
++    OldTailColumn = StartColumn;
++    OldTailRow    = StartRow;
++    ZedkTextAdvance (CurrentString, StringLen, TotalColumn, &OldTailColumn, &OldTailRow);
+     //
+     // Read a key
+     //
+@@ -585,8 +595,9 @@
+         //
+         // All done, print a newline at the end of the string
+         //
+-        TailRow    = Row + (StringLen - StringCurPos + Column) / TotalColumn;
+-        TailColumn = (StringLen - StringCurPos + Column) % TotalColumn;
++        TailRow    = StartRow;
++        TailColumn = StartColumn;
++        ZedkTextAdvance (CurrentString, StringLen, TotalColumn, &TailColumn, &TailRow);
+         ShellPrintEx ((INT32)TailColumn, (INT32)TailRow, L"%N\n");
+         Done = TRUE;
+         break;
+@@ -599,13 +610,12 @@
+           //
+           StringCurPos--;
+           Update = StringCurPos;
+-          Delete = 1;
+           CopyMem (CurrentString + StringCurPos, CurrentString + StringCurPos + 1, sizeof (CHAR16) * (StringLen - StringCurPos));
+ 
+           //
+           // Adjust the current column and row
+           //
+-          MoveCursorBackward (TotalColumn, &Column, &Row);
++
+         }
+ 
+         break;
+@@ -662,6 +672,19 @@
+           // If in insert mode, make space by moving each other character 1
+           // space higher in the array
+           //
++          CursorColumn = StartColumn;
++          CursorRow    = 0;
++          ZedkTextAdvance (CurrentString, StringCurPos, TotalColumn, &CursorColumn, &CursorRow);
++          ZedkTextAdvance (&Key.UnicodeChar, 1, TotalColumn, &CursorColumn, &CursorRow);
++          TailIndex = StringCurPos;
++          if (!ShellInfoObject.ViewingSettings.InsertMode && (TailIndex < StringLen)) {
++            TailIndex++;
++          }
++          ZedkTextAdvance (CurrentString + TailIndex, StringLen - TailIndex, TotalColumn, &CursorColumn, &CursorRow);
++          if (CursorRow >= TotalRow - 1) {
++            break;
++          }
++
+           if (ShellInfoObject.ViewingSettings.InsertMode) {
+             CopyMem (CurrentString + StringCurPos + 1, CurrentString + StringCurPos, (StringLen - StringCurPos)*sizeof (CurrentString[0]));
+           }
+@@ -681,9 +704,8 @@
+             //
+             // Move characters behind current position one character forward
+             //
+-            if (StringLen != 0) {
++            if (StringCurPos < StringLen) {
+               Update = StringCurPos;
+-              Delete = 1;
+               CopyMem (CurrentString + StringCurPos, CurrentString + StringCurPos + 1, sizeof (CHAR16) * (StringLen - StringCurPos));
+             }
+ 
+@@ -717,7 +739,7 @@
+             //
+             if (StringCurPos != 0) {
+               --StringCurPos;
+-              MoveCursorBackward (TotalColumn, &Column, &Row);
++    
+             }
+ 
+             break;
+@@ -728,7 +750,7 @@
+             //
+             if (StringCurPos < StringLen) {
+               ++StringCurPos;
+-              MoveCursorForward (TotalColumn, TotalRow, &Column, &Row);
++
+             }
+ 
+             break;
+@@ -737,8 +759,6 @@
+             //
+             // Move current cursor position to the beginning of the command line
+             //
+-            Row         -= (StringCurPos + StartColumn) / TotalColumn;
+-            Column       = StartColumn;
+             StringCurPos = 0;
+             break;
+ 
+@@ -746,10 +766,6 @@
+             //
+             // Move current cursor position to the end of the command line
+             //
+-            TailRow      = Row + (StringLen - StringCurPos + Column) / TotalColumn;
+-            TailColumn   = (StringLen - StringCurPos + Column) % TotalColumn;
+-            Row          = TailRow;
+-            Column       = TailColumn;
+             StringCurPos = StringLen;
+             break;
+ 
+@@ -759,9 +775,7 @@
+             //
+             CurrentString[0] = 0;
+             Update           = 0;
+-            Delete           = StringLen;
+-            Row             -= (StringCurPos + StartColumn) / TotalColumn;
+-            Column           = StartColumn;
++            StringCurPos     = 0;
+             OutputLength     = 0;
+             break;
+ 
+@@ -802,8 +816,7 @@
+       //
+       // Adjust the column and row to the start of TAB-completion string.
+       //
+-      Column       = (StartColumn + TabUpdatePos) % TotalColumn;
+-      Row         -= (StartColumn + StringCurPos) / TotalColumn - (StartColumn + TabUpdatePos) / TotalColumn;
++
+       OutputLength = StrLen (TabCurrent->FileName);
+       //
+       // if the output string contains  blank space, quotation marks L'\"'
+@@ -819,13 +832,15 @@
+         TabOutputStr[OutputLength] = CHAR_NULL;
+       }
+ 
+-      OutputLength = StrLen (TabOutputStr) < MaxStr - 1 ? StrLen (TabOutputStr) : MaxStr - 1;
++      CursorColumn = StartColumn;
++      CursorRow    = 0;
++      ZedkTextAdvance (CurrentString, TabUpdatePos, TotalColumn, &CursorColumn, &CursorRow);
++      OutputLength = ZedkTextFit (TabOutputStr, MaxStr - 1 - TabUpdatePos, TotalColumn, TotalRow - 1, CursorColumn, CursorRow);
+       CopyMem (CurrentString + TabUpdatePos, TabOutputStr, OutputLength * sizeof (CHAR16));
+       CurrentString[TabUpdatePos + OutputLength] = CHAR_NULL;
+       StringCurPos                               = TabUpdatePos + OutputLength;
+       Update                                     = TabUpdatePos;
+       if (StringLen > TabUpdatePos + OutputLength) {
+-        Delete = StringLen - TabUpdatePos - OutputLength;
+       }
+ 
+       FreePool (TabOutputStr);
+@@ -836,13 +851,12 @@
+     // next command.
+     //
+     if (NewPos != (BUFFER_LIST *)(&ShellInfoObject.ViewingSettings.CommandHistory)) {
+-      Column = StartColumn;
+-      Row   -= (StringCurPos + StartColumn) / TotalColumn;
++
+ 
+       LinePos = NewPos;
+       NewPos  = (BUFFER_LIST *)(&ShellInfoObject.ViewingSettings.CommandHistory);
+ 
+-      OutputLength = StrLen (LinePos->Buffer) < MaxStr - 1 ? StrLen (LinePos->Buffer) : MaxStr - 1;
++      OutputLength = ZedkTextFit (LinePos->Buffer, MaxStr - 1, TotalColumn, TotalRow - 1, StartColumn, 0);
+       CopyMem (CurrentString, LinePos->Buffer, OutputLength * sizeof (CHAR16));
+       CurrentString[OutputLength] = CHAR_NULL;
+ 
+@@ -856,7 +870,6 @@
+         //
+         // If old string was longer, blank its tail
+         //
+-        Delete = StringLen - OutputLength;
+       }
+     }
+ 
+@@ -864,63 +877,36 @@
+     // If we need to update the output do so now
+     //
+     if (Update != (UINTN)-1) {
+-      ShellPrintEx ((INT32)Column, (INT32)Row, L"%s%.*s", CurrentString + Update, Delete, L"");
+       StringLen = StrLen (CurrentString);
+-
+-      if (Delete != 0) {
+-        SetMem (CurrentString + StringLen, Delete * sizeof (CHAR16), CHAR_NULL);
+-      }
+-
+       if (StringCurPos > StringLen) {
+         StringCurPos = StringLen;
+       }
+ 
++      NewTailColumn = StartColumn;
++      NewTailRow    = StartRow;
++      ZedkTextAdvance (CurrentString, StringLen, TotalColumn, &NewTailColumn, &NewTailRow);
++      ClearCells = 0;
++      if ((OldTailRow * TotalColumn + OldTailColumn) > (NewTailRow * TotalColumn + NewTailColumn)) {
++        ClearCells = (OldTailRow - NewTailRow) * TotalColumn + OldTailColumn - NewTailColumn;
++      }
++
++      ShellPrintEx ((INT32)StartColumn, (INT32)StartRow, L"%s", CurrentString);
++      while (ClearCells != 0) {
++        ShellPrintEx (-1, -1, L" ");
++        ClearCells--;
++      }
++
++      TailRow = MAX (OldTailRow, NewTailRow);
++      if (TailRow >= TotalRow) {
++        StartRow = StartRow > TailRow - TotalRow ? StartRow - (TailRow - TotalRow + 1) : 0;
++      }
++
+       Update = (UINTN)-1;
+-
+-      //
+-      // After using print to reflect newly updates, if we're not using
+-      // BACKSPACE and DELETE, we need to move the cursor position forward,
+-      // so adjust row and column here.
+-      //
+-      if ((Key.UnicodeChar != CHAR_BACKSPACE) && !((Key.UnicodeChar == 0) && (Key.ScanCode == SCAN_DELETE))) {
+-        //
+-        // Calculate row and column of the tail of current string
+-        //
+-        TailRow    = Row + (StringLen - StringCurPos + Column + OutputLength) / TotalColumn;
+-        TailColumn = (StringLen - StringCurPos + Column + OutputLength) % TotalColumn;
+-
+-        //
+-        // If the tail of string reaches screen end, screen rolls up, so if
+-        // Row does not equal TailRow, Row should be decremented
+-        //
+-        // (if we are recalling commands using UPPER and DOWN key, and if the
+-        // old command is too long to fit the screen, TailColumn must be 79.
+-        //
+-        if ((TailColumn == 0) && (TailRow >= TotalRow) && (Row != TailRow)) {
+-          Row--;
+-        }
+-
+-        //
+-        // Calculate the cursor position after current operation. If cursor
+-        // reaches line end, update both row and column, otherwise, only
+-        // column will be changed.
+-        //
+-        if (Column + OutputLength >= TotalColumn) {
+-          SkipLength = OutputLength - (TotalColumn - Column);
+-
+-          Row += SkipLength / TotalColumn + 1;
+-          if (Row > TotalRow - 1) {
+-            Row = TotalRow - 1;
+-          }
+-
+-          Column = SkipLength % TotalColumn;
+-        } else {
+-          Column += OutputLength;
+-        }
+-      }
+-
+-      Delete = 0;
+-    }
++    }
++
++    Row    = StartRow;
++    Column = StartColumn;
++    ZedkTextAdvance (CurrentString, StringCurPos, TotalColumn, &Column, &Row);
+ 
+     //
+     // Set the cursor position for this key
+@@ -1491,6 +1477,7 @@
+   UINTN        Index;
+   UINTN        LineNumber;
+   UINTN        LineCount;
++  UINTN        HistoryColumn;
+ 
+   ShellPrintDefaultEx (L"\n");
+   Index      = 0;
+@@ -1504,7 +1491,10 @@
+         )
+   {
+     Index++;
+-    LineCount = ((StrLen (Node->Buffer) + StartColumn + 1) / TotalCols) + 1;
++    LineCount = 0;
++    HistoryColumn = StartColumn + 1;
++    ZedkTextAdvance (Node->Buffer, MAX_UINTN, TotalCols, &HistoryColumn, &LineCount);
++    LineCount++;
+ 
+     if (LineNumber + LineCount >= TotalRows) {
+       ShellPromptForResponseHii (

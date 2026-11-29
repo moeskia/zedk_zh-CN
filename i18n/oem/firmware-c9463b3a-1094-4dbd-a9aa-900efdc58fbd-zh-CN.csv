@@ -1,0 +1,122 @@
+﻿module,source_package,target_package,string_id,source_text,translation,note
+c9463b3a-1094-4dbd-a9aa-900efdc58fbd,0x119f8,0x119f8,1,English,中文 (简体),seeded from zh-chs
+c9463b3a-1094-4dbd-a9aa-900efdc58fbd,0x119f8,0x119f8,2,Cloud Recovery,云端还原,seeded from zh-chs
+c9463b3a-1094-4dbd-a9aa-900efdc58fbd,0x119f8,0x119f8,3,Current Status of Privacy Notice:,隐私声明的当前状态：,seeded from zh-chs
+c9463b3a-1094-4dbd-a9aa-900efdc58fbd,0x119f8,0x119f8,4,Decline,拒绝,seeded from zh-chs
+c9463b3a-1094-4dbd-a9aa-900efdc58fbd,0x119f8,0x119f8,5,Agree,同意,seeded from zh-chs
+c9463b3a-1094-4dbd-a9aa-900efdc58fbd,0x119f8,0x119f8,6,Privacy Notice,隐私声明,seeded from zh-chs
+c9463b3a-1094-4dbd-a9aa-900efdc58fbd,0x119f8,0x119f8,7,"To view the terms, select ""View Policy"" to continue.
+Otherwise, select ""Cancel"" to leave this page.","欲查看条款，请选择""查看隐私权保护政策""以继续，
+或选择""取消""离开此页面。",seeded from zh-chs
+c9463b3a-1094-4dbd-a9aa-900efdc58fbd,0x119f8,0x119f8,8,"Thank you for your feedback.
+Please kindly note that you are free to change the setting to decline this Privacy Notice at all times through Privacy Notice->View Privacy.
+
+If you choose to decline with this Privacy Notice, in the next repair web form, we will not assist you to autofill the serial number and model name of this device, and the error status of this device will not be transmitted to ASUS when you submit the above repair web form.","感谢您的反馈。
+请注意，您随时可以通过“隐私权声明 -> 查看隐私”更改设置，拒绝此隐私权声明。
+
+如果您拒绝此隐私权声明，在后续维修网页表单中，我们将不会协助自动填写本设备的序列号和型号；提交表单时，本设备的错误状态也不会发送给 ASUS。",translated
+c9463b3a-1094-4dbd-a9aa-900efdc58fbd,0x119f8,0x119f8,9,"Please kindly note that you are free to change the setting to agree with this Privacy Notice at all times by clicking ""Back to Privacy Notice"" buttin or visiting Privacy Notice->View Privacy.
+
+If you choose to agree with this Privacy Notice, in the next repair web form, we will assist you to autofill the serial number and model name of this device, and the error status of this device will be transmitted to ASUS when you submit the above repair web form.","请注意，您随时可以点击“返回隐私权声明”按钮，或前往“隐私权声明 -> 查看隐私”，更改设置以同意此隐私权声明。
+
+如果您同意此隐私权声明，在后续维修网页表单中，我们将协助自动填写本设备的序列号和型号；提交表单时，本设备的错误状态也会发送给 ASUS。",translated
+c9463b3a-1094-4dbd-a9aa-900efdc58fbd,0x119f8,0x119f8,10,"Welcome to MyASUS in UEFI.
+Please read the following carefully, if you decline the Privacy Notice, some functions will be restricted.","欢迎来到 MyASUS in UEFI。
+请仔细阅读以下内容，若您拒绝隐私权，部分功能将受到限制。",seeded from zh-chs
+c9463b3a-1094-4dbd-a9aa-900efdc58fbd,0x119f8,0x119f8,11,"By clicking the ""Agree"" button below, you consent to allow ASUS to collect and autocomplete request forms with the following information as it pertains to the services.
+To protect children's privacy, we do not knowingly collect the following information from children.
+(1) Repair service: To facilitate the RMA process for product repairs, you agree for ASUS to auto-fill your product serial number and model name on the repair web form that is accessed by scanning the QR code that appears when an error occurs.
+When you submit the repair web form, you agree for ASUS to collect the above data and the error report on your ASUS product.
+(2) Cloud recovery service: You agree for ASUS to collect your product serial number to check your eligibility for this service prior to granting you access.
+Simultaneously, when clicking at the ""Agree"" button below,  you agree ASUS to collect the above data when you use these functions for next times, and also agree to the ""ASUS Privacy Policy"".
+Click the ""Decline"" button if you do not agree to share the information above.
+Note that if you choose not to share data, you will be unable to access the repair web form that is accessed with the QR Code that appears when an error occurs. However, you can still access our ASUS customer service website for further assistance.
+Please kindly note that you are free to change the setting to agree or decline this Privacy Notice at all times through Privacy Notice->View privacy policy
+To learn more about how ASUS protects your privacy, read the ASUS Privacy Policy.
+(https://www.asus.com/Terms_of_Use_Notice_Privacy_Policy/Privacy_Policy/)
+
+","点击下方“同意”按钮，即表示您同意 ASUS 收集信息并自动填写与相关服务有关的申请表。
+为保护儿童隐私，我们不会故意收集儿童的以下信息。
+(1) 维修服务：为便于产品维修的 RMA 流程，您同意 ASUS 在发生错误时，通过扫描屏幕上显示的二维码打开的维修网页表单中，自动填写您的产品序列号和型号。
+提交维修表单时，您同意 ASUS 收集上述数据以及 ASUS 产品的错误报告。
+(2) 云端恢复服务：您同意 ASUS 在授予您访问权限前收集产品序列号，以检查您是否符合此服务的使用资格。
+同时，点击下方“同意”按钮即表示您同意 ASUS 在今后使用这些功能时收集上述数据，并同意《ASUS 隐私权政策》。
+如果您不同意分享上述信息，请点击“拒绝”按钮。
+请注意，如果您选择不分享数据，将无法使用通过错误发生时显示的二维码访问的维修网页表单；但仍可访问 ASUS 客户服务网站寻求帮助。
+请注意，您随时可以通过“隐私权声明 -> 查看隐私权政策”更改设置，以同意或拒绝此隐私权声明。
+如需了解 ASUS 如何保护您的隐私，请阅读《ASUS 隐私权政策》。
+(https://www.asus.com/Terms_of_Use_Notice_Privacy_Policy/Privacy_Policy/)
+
+",translated
+c9463b3a-1094-4dbd-a9aa-900efdc58fbd,0x119f8,0x119f8,12,I am above the age of 20 years.,我已年满 20岁,seeded from zh-chs
+c9463b3a-1094-4dbd-a9aa-900efdc58fbd,0x119f8,0x119f8,13,Check network information,检查网络信息,seeded from zh-chs
+c9463b3a-1094-4dbd-a9aa-900efdc58fbd,0x119f8,0x119f8,14,Connect to server to check device information,连接至服务器以查看设备信息,seeded from zh-chs
+c9463b3a-1094-4dbd-a9aa-900efdc58fbd,0x119f8,0x119f8,15,"No support network in UEFI.
+Please check related setting.","未安装网络堆棧的 UEFI 不支持网络连接。
+请先确保 UEFI 网络堆棧已安装。",seeded from zh-chs
+c9463b3a-1094-4dbd-a9aa-900efdc58fbd,0x119f8,0x119f8,16,"Can not connect network.
+Press next to connect Wifi.","无法连接至网络。
+请点击下一步使用 Wi-Fi 连接。",seeded from zh-chs
+c9463b3a-1094-4dbd-a9aa-900efdc58fbd,0x119f8,0x119f8,17,"Can not connect network.
+Please plug in wired LAN cable.","无法连接至网络。
+请尝试通过乙太网络线连接。",seeded from zh-chs
+c9463b3a-1094-4dbd-a9aa-900efdc58fbd,0x119f8,0x119f8,18,"To protect your computer's security,
+enable secure boot by going to Advanced
+Settings > Security > Secure Boot >
+Secure Boot Control.","为保护计算机安全，
+请前往“高级设置”
+依次选择：安全性 > 安全启动 >
+安全启动控制。",translated
+c9463b3a-1094-4dbd-a9aa-900efdc58fbd,0x119f8,0x119f8,19,"Select ""Next"" to connect to a China-based server
+or ""Cancel"" to leave Cloud Recovery.","选择""下一步""以连接中国大陆服务器，
+或选择""取消""以离开云端还原。",seeded from zh-chs
+c9463b3a-1094-4dbd-a9aa-900efdc58fbd,0x119f8,0x119f8,20,"File is ready for download.
+Press ""Next"" to continue.","文件已准备就绪，可以开始下载。
+点击“下一步”以继续。",seeded from zh-chs
+c9463b3a-1094-4dbd-a9aa-900efdc58fbd,0x119f8,0x119f8,21,"We suggest the following conditions for your device for a better overall experience.
+
+1. At least 20% battery power left or plugged into a power outlet.
+
+2. Connected to a stable Wi-Fi network.
+
+3. Enough available storage space.
+","我们建议您设置设备为以下条件，以获取更好的整体体验。
+
+1. 请确保剩余电量高于 20% 或连接至电源。
+
+2. 请确保已连接至稳定的 Wi-Fi 网络。
+
+3. 请确保有足够的储存空间。
+",seeded from zh-chs
+c9463b3a-1094-4dbd-a9aa-900efdc58fbd,0x119f8,0x119f8,22,Next [Enter],下一步 [Enter],seeded from zh-chs
+c9463b3a-1094-4dbd-a9aa-900efdc58fbd,0x119f8,0x119f8,23,View Policy,查看隐私权保护政策,seeded from zh-chs
+c9463b3a-1094-4dbd-a9aa-900efdc58fbd,0x119f8,0x119f8,24,Understood,理解,seeded from zh-chs
+c9463b3a-1094-4dbd-a9aa-900efdc58fbd,0x119f8,0x119f8,25,Cancel [ESC],取消 [ESC],seeded from zh-chs
+c9463b3a-1094-4dbd-a9aa-900efdc58fbd,0x119f8,0x119f8,26,Agree,同意,seeded from zh-chs
+c9463b3a-1094-4dbd-a9aa-900efdc58fbd,0x119f8,0x119f8,27,Decline [ESC],拒绝 [ESC],seeded from zh-chs
+c9463b3a-1094-4dbd-a9aa-900efdc58fbd,0x119f8,0x119f8,28,Back,返回,seeded from zh-chs
+c9463b3a-1094-4dbd-a9aa-900efdc58fbd,0x119f8,0x119f8,29,Still Decline [ESC],仍然拒绝 [ESC],seeded from zh-chs
+c9463b3a-1094-4dbd-a9aa-900efdc58fbd,0x119f8,0x119f8,30,"Server is busy.
+Please try again.","服务器忙碌。
+请重试。",seeded from zh-chs
+c9463b3a-1094-4dbd-a9aa-900efdc58fbd,0x119f8,0x119f8,31,This model is not in support model list.,该型号不支持,seeded from zh-chs
+c9463b3a-1094-4dbd-a9aa-900efdc58fbd,0x119f8,0x119f8,32,"This device does not support Cloud Recovery.
+If you need further assist,
+please contact customer service.","此设备不支持云端恢复。
+如需进一步帮助，
+请联系客户服务。",translated
+c9463b3a-1094-4dbd-a9aa-900efdc58fbd,0x119f8,0x119f8,33,"Your device does not support this function.
+Please contact customer service!","您的设备目前不支持此功能，
+请联系客户服务！",seeded from zh-chs
+c9463b3a-1094-4dbd-a9aa-900efdc58fbd,0x119f8,0x119f8,34,"Cloud recovery service is expired.
+If you need further assistance,
+please contact local ASUS service support.","云端还原服务已过期。
+如您需要更多帮助，
+请联系您当地的华硕服务中心。",seeded from zh-chs
+c9463b3a-1094-4dbd-a9aa-900efdc58fbd,0x119f8,0x119f8,35,"Something went wrong.
+If you need further assist,
+please contact customer service.","发生错误。
+如需进一步帮助，
+请联系客户服务。",translated
+c9463b3a-1094-4dbd-a9aa-900efdc58fbd,0x119f8,0x119f8,36,Server authentication failed,服务器授权出错,seeded from zh-chs
+c9463b3a-1094-4dbd-a9aa-900efdc58fbd,0x119f8,0x119f8,37,Url,网址,translated

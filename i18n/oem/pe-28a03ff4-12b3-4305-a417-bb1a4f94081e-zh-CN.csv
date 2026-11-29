@@ -1,0 +1,6 @@
+﻿offset,source_text,translation,note
+0x6660,Press ENTER to continue ...,按 Enter 键继续……,fixed-size firmware UI string
+0x6698,Not enough memory to get the file information!,内存不足，无法获取文件信息！,fixed-size firmware UI string
+0x66f8,Not enough memory to create the RAM disk!,内存不足，无法创建 RAM 磁盘！,fixed-size firmware UI string
+0x6750,File content read error!,文件内容读取错误！,fixed-size firmware UI string
+0x6788,Fail to register the newly created RAM disk!,无法注册新建的 RAM 磁盘！,fixed-size firmware UI string

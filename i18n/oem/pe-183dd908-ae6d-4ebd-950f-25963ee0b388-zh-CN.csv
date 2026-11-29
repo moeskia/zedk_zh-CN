@@ -1,0 +1,4 @@
+﻿offset,source_text,translation,note
+0x16d44,Crash Free failed! Recommend version of recovery BIOS:%aAS.%x,Crash Free 失败！建议恢复 BIOS 版本：%aAS.%x,fixed-size firmware UI string
+0x16dc4,Crash Free failed! Recommand version of recovery BIOS:%a.%x,Crash Free 失败！建议恢复 BIOS 版本：%a.%x,fixed-size firmware UI string
+0x16c84,Updating failed!,更新失败！,fixed-size firmware UI string

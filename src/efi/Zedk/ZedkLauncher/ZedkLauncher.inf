@@ -1,0 +1,35 @@
+[Defines]
+  INF_VERSION = 0x00010005
+  BASE_NAME = ZedkLauncher
+  FILE_GUID = 3f0f6bc9-c538-4427-b6f8-223f8bce4917
+  MODULE_TYPE = UEFI_APPLICATION
+  VERSION_STRING = 1.0
+  ENTRY_POINT = UefiMain
+
+[Sources]
+  ZedkLauncher.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+  MdeModulePkg/MdeModulePkg.dec
+  Zedk/Zedk.dec
+
+[LibraryClasses]
+  BaseLib
+  UefiApplicationEntryPoint
+  UefiLib
+  UefiBootServicesTableLib
+  UefiRuntimeServicesTableLib
+  DevicePathLib
+  MemoryAllocationLib
+  ZedkLocalizationLib
+
+[Protocols]
+  gZedkSessionProtocolGuid
+  gEfiLoadedImageProtocolGuid
+  gEfiSimpleFileSystemProtocolGuid
+  gEfiFormBrowser2ProtocolGuid
+  gEdkiiFormBrowserExProtocolGuid
+  gEdkiiFormBrowserEx2ProtocolGuid
+  gEfiHiiPopupProtocolGuid
+  gEdkiiFormDisplayEngineProtocolGuid

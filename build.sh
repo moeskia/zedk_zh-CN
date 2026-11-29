@@ -1,4 +1,5 @@
 #!/bin/sh
 
-cd $(dirname $0)
-./scripts/build-container.sh $@
+set -eu
+cd "$(dirname "$0")"
+exec ./scripts/build-container.sh "$@"

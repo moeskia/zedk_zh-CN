@@ -1,0 +1,1403 @@
+﻿module,source_package,target_package,string_id,source_text,translation,note
+Setup,0x1f67a,0x1f67a,1,English,简体中文,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,2,,,
+Setup,0x1f67a,0x1f67a,3,Enabled,已启用,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,4,Disabled,已禁用,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,5,Auto,自动,
+Setup,0x1f67a,0x1f67a,6,Setup,设置,
+Setup,0x1f67a,0x1f67a,7,Setup,设置,
+Setup,0x1f67a,0x1f67a,8,Main,主菜单,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,9,Choose the system default language,选择系统默认语言,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,10,Language,语言,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,11,BIOS Information,BIOS 信息,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,12,BIOS Vendor,BIOS 厂商,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,13,N/A,无,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,14,Core Version,核心版本,
+Setup,0x1f67a,0x1f67a,15,N/A,无,
+Setup,0x1f67a,0x1f67a,16,Compliancy,合规性,
+Setup,0x1f67a,0x1f67a,17,N/A,无,
+Setup,0x1f67a,0x1f67a,18,BIOS Version,BIOS 版本,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,19,N/A,无,
+Setup,0x1f67a,0x1f67a,20,Build Date and Time,构建日期和时间,
+Setup,0x1f67a,0x1f67a,21,N/A,无,
+Setup,0x1f67a,0x1f67a,22,System Date,系统日期,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,23,"Set the Date. Use Tab to switch between Date elements.
+Default Ranges: 
+Year: 1998-9999 
+Months: 1-12 
+Days: Dependent on month
+Range of Years may vary.","设置日期。使用 Tab 键可在日期之间切换。
+默认范围：
+年：1998-9999
+月：1-12
+日：取决于月份
+年的范围可能会有所不同。",seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,24,System Time,系统时间,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,25,Set the Time. Use Tab to switch between Time elements.,设置时间。使用 Tab 键可在时间之间切换。,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,26,Access Level,访问等级,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,27,User,用户,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,28,Administrator,管理员,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,29,Advanced,高级,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,30,Chipset,芯片组,
+Setup,0x1f67a,0x1f67a,31,Boot,启动,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,32,Quiet Boot,开机图案显示,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,33,Enables or disables Quiet Boot option,启用或禁用静默启动。,
+Setup,0x1f67a,0x1f67a,34,Fast Boot,快速启动,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,35,Enables or disables boot with initialization of a minimal set of devices required to launch active boot option. Has no effect for BBS boot options.,启用或禁用快速启动。启用后，只初始化启动当前活动启动项所需的最少设备；此选项不影响 BBS 启动项。,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,36,Boot Configuration,启动配置,
+Setup,0x1f67a,0x1f67a,37,Setup Prompt Timeout,设置提示等待时间,
+Setup,0x1f67a,0x1f67a,38,Number of seconds to wait for setup activation key. 65535(0xFFFF) means indefinite waiting.,等待设置程序激活按键的秒数。65535（0xFFFF）表示无限等待。,
+Setup,0x1f67a,0x1f67a,39,Bootup NumLock State,启动时 NumLock 键状态,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,40,Select the keyboard NumLock state,选择键盘上 NumLock 键的状态,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,41,On,开启,
+Setup,0x1f67a,0x1f67a,42,Off,关闭,
+Setup,0x1f67a,0x1f67a,43,Boot Option Priorities,启动选项优先级,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,44,Boot Option #%d,启动选项 #%d,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,45,Boot Option #%d,启动选项 #%d,
+Setup,0x1f67a,0x1f67a,46,Sets the system boot order,设置系统启动顺序,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,47,Add New Boot Option,新增启动选项,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,48,Add a new EFI boot option to the boot order,在启动顺序中新增 EFI 启动选项,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,49,Delete Boot Option,删除启动选项,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,50,Remove an EFI boot option from the boot order,从启动顺序中删除一个 EFI 启动选项,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,51,Select one to Delete,选择一个以删除,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,52,Set the order of the legacy devices in this group,设置此组中传统设备的顺序。,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,53,Add boot option,新增启动选项,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,54,Specify name for new boot option,设定新启动选项名称,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,55,Path for boot option,启动选项路径,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,56,Enter the path to the boot option in the format fsx:\path\filename.efi,输入启动选项路径，格式如下：fsx:\path\filename.efi,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,57,Create,创建,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,58,Security,安全性,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,59,Password Description,密码说明,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,60,"If ONLY the Administrator's password is set,",若仅设置了管理员密码，,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,61,then this only limits access to Setup and is,则只会限制对设置程序的访问权限，,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,62,only asked for when entering Setup.,仅在进入设置程序时询问。,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,63,"If ONLY the User's password is set, then this",若仅设置了用户密码，,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,64,is a power on password and must be entered to,则此为开机密码，必须在,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,65,boot or enter Setup. In Setup the User will,启动或进入设置程序时输入。在设置程序中用户将,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,66,have Administrator rights.,拥有管理员权限。,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,67,The password length must be,密码长度需在,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,68,in the following range:,下列范围内：,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,69,Minimum length,最小长度,
+Setup,0x1f67a,0x1f67a,70,N/A,无,
+Setup,0x1f67a,0x1f67a,71,Maximum length,最大长度,
+Setup,0x1f67a,0x1f67a,72,N/A,无,
+Setup,0x1f67a,0x1f67a,73,Administrator Password,管理员密码,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,74,Set Administrator Password,设置管理员密码,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,75,User Password,用户密码,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,76,Set User Password,设置用户密码,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,77,Save & Exit,保存与退出,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,78,Save Changes and Exit,保存更改并退出,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,79,Exit system setup after saving the changes.,保存更改后退出系统设置。,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,80,Discard Changes and Exit,放弃更改并退出,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,81,Exit system setup without saving any changes.,退出系统设置程序，不保存任何更改。,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,82,Save Changes and Reset,保存更改并重置,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,83,Reset the system after saving the changes.,保存更改后重置系统。,
+Setup,0x1f67a,0x1f67a,84,Discard Changes and Reset,放弃更改并重置,
+Setup,0x1f67a,0x1f67a,85,Reset system setup without saving any changes.,不保存任何更改并重置系统。,
+Setup,0x1f67a,0x1f67a,86,Save Options,保存选项,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,87,Save Changes,保存更改,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,88,Save Changes done so far to any of the setup options.,保存当前对所有选项所做的更改。,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,89,Discard Changes,放弃更改,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,90,Discard Changes done so far to any of the setup options.,放弃当前对所有选项所做的更改。,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,91,Default Options,默认选项,
+Setup,0x1f67a,0x1f67a,92,Restore Defaults,恢复默认值,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,93,Restore/Load Default values for all the setup options.,恢复/加载所有选项的默认值。,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,94,Save as User Defaults,保存为用户默认值,
+Setup,0x1f67a,0x1f67a,95,Save the changes done so far as User Defaults.,将目前所做的更改保存为用户默认值。,
+Setup,0x1f67a,0x1f67a,96,Restore User Defaults,恢复用户默认值,
+Setup,0x1f67a,0x1f67a,97,Restore the User Defaults to all the setup options.,将所有设置选项恢复为用户默认值。,
+Setup,0x1f67a,0x1f67a,98,Boot Override,启动覆盖,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,99,Launch EFI Shell from filesystem device,从文件系统设备启动 EFI Shell,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,100,Attempts to Launch EFI Shell application (Shell.efi) from one of the available filesystem devices,尝试从一个可用的文件系统设备启动 EFI Shell 应用程序（Shell.efi）,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,101,Attempts to Launch EFI Shell application (Shellx64.efi) from one of the available filesystem devices,尝试从可用文件系统设备之一启动 EFI Shell 应用程序（Shellx64.efi）。,
+Setup,0x1f67a,0x1f67a,102,Attempts to Launch EFI Shell application (ShellIA64.efi) from one of the available filesystem devices,尝试从可用文件系统设备之一启动 EFI Shell 应用程序（ShellIA64.efi）。,
+Setup,0x1f67a,0x1f67a,103,Driver Health,驱动程序健康状态,
+Setup,0x1f67a,0x1f67a,104,Provides Health Status for the Drivers/Controllers,查看驱动程序/控制器的健康状态。,
+Setup,0x1f67a,0x1f67a,105,CPU Configuration,CPU 配置,
+Setup,0x1f67a,0x1f67a,106,CPU Configuration Parameters,CPU 配置参数,
+Setup,0x1f67a,0x1f67a,107,Enabled,已启用,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,108,Node 0 Information,节点 0 信息,
+Setup,0x1f67a,0x1f67a,109,View Memory Information related to Node 0,查看节点 0 相关的内存信息。,
+Setup,0x1f67a,0x1f67a,110,,,
+Setup,0x1f67a,0x1f67a,111,,,
+Setup,0x1f67a,0x1f67a,112,,,
+Setup,0x1f67a,0x1f67a,113,,,
+Setup,0x1f67a,0x1f67a,114,,,
+Setup,0x1f67a,0x1f67a,115,,,
+Setup,0x1f67a,0x1f67a,116,,,
+Setup,0x1f67a,0x1f67a,117,,,
+Setup,0x1f67a,0x1f67a,118,,,
+Setup,0x1f67a,0x1f67a,119,,,
+Setup,0x1f67a,0x1f67a,120,,,
+Setup,0x1f67a,0x1f67a,121,,,
+Setup,0x1f67a,0x1f67a,122,,,
+Setup,0x1f67a,0x1f67a,123,,,
+Setup,0x1f67a,0x1f67a,124,,,
+Setup,0x1f67a,0x1f67a,125,,,
+Setup,0x1f67a,0x1f67a,126,,,
+Setup,0x1f67a,0x1f67a,127,,,
+Setup,0x1f67a,0x1f67a,128,,,
+Setup,0x1f67a,0x1f67a,129,,,
+Setup,0x1f67a,0x1f67a,130,,,
+Setup,0x1f67a,0x1f67a,131,,,
+Setup,0x1f67a,0x1f67a,132,--------- Cache per core ---------,--------- 每核心缓存 ---------,
+Setup,0x1f67a,0x1f67a,133,--------- Cache information ---------,--------- 缓存信息 ---------,
+Setup,0x1f67a,0x1f67a,134,,,
+Setup,0x1f67a,0x1f67a,135,,,
+Setup,0x1f67a,0x1f67a,136,,,
+Setup,0x1f67a,0x1f67a,137,,,
+Setup,0x1f67a,0x1f67a,138,,,
+Setup,0x1f67a,0x1f67a,139,,,
+Setup,0x1f67a,0x1f67a,140,,,
+Setup,0x1f67a,0x1f67a,141,,,
+Setup,0x1f67a,0x1f67a,142,,,
+Setup,0x1f67a,0x1f67a,143,,,
+Setup,0x1f67a,0x1f67a,144,,,
+Setup,0x1f67a,0x1f67a,145,,,
+Setup,0x1f67a,0x1f67a,146,,,
+Setup,0x1f67a,0x1f67a,147,,,
+Setup,0x1f67a,0x1f67a,148,,,
+Setup,0x1f67a,0x1f67a,149,,,
+Setup,0x1f67a,0x1f67a,150,,,
+Setup,0x1f67a,0x1f67a,151,,,
+Setup,0x1f67a,0x1f67a,152,Microcode Not loaded,微码未加载,
+Setup,0x1f67a,0x1f67a,153,Microcode Not loaded,微码未加载,
+Setup,0x1f67a,0x1f67a,154,Microcode Not loaded,微码未加载,
+Setup,0x1f67a,0x1f67a,155,Microcode Not loaded,微码未加载,
+Setup,0x1f67a,0x1f67a,156,PSS Support,PSS 支持,
+Setup,0x1f67a,0x1f67a,157,"Enable/disable the generation of ACPI _PPC, _PSS, and _PCT objects.",启用或禁用 ACPI _PPC、_PSS 和 _PCT 对象的生成。,
+Setup,0x1f67a,0x1f67a,158,PPC Adjustment,PPC 调整,
+Setup,0x1f67a,0x1f67a,159,Provide to adjust _PPC object.,调整 _PPC 对象。,
+Setup,0x1f67a,0x1f67a,160,PState 0,P 状态 0,
+Setup,0x1f67a,0x1f67a,161,PState 1,P 状态 1,
+Setup,0x1f67a,0x1f67a,162,PState 2,P 状态 2,
+Setup,0x1f67a,0x1f67a,163,PState 3,P 状态 3,
+Setup,0x1f67a,0x1f67a,164,PState 4,P 状态 4,
+Setup,0x1f67a,0x1f67a,165,PState 5,P 状态 5,
+Setup,0x1f67a,0x1f67a,166,PState 6,P 状态 6,
+Setup,0x1f67a,0x1f67a,167,PState 7,P 状态 7,
+Setup,0x1f67a,0x1f67a,168,NX Mode,NX 模式,
+Setup,0x1f67a,0x1f67a,169,Enable/disable No-execute page protection Function,启用或禁用禁止执行页保护功能。,
+Setup,0x1f67a,0x1f67a,170,SVM Mode,SVM 模式,
+Setup,0x1f67a,0x1f67a,171,Enable/disable CPU Virtualization,启用或禁用 CPU 虚拟化。,
+Setup,0x1f67a,0x1f67a,172,GFX Configuration,图形配置,
+Setup,0x1f67a,0x1f67a,173,Disabled,已禁用,
+Setup,0x1f67a,0x1f67a,174,Enabled,已启用,
+Setup,0x1f67a,0x1f67a,175,Default,默认,
+Setup,0x1f67a,0x1f67a,176,Manually,手动,
+Setup,0x1f67a,0x1f67a,177,CRT,CRT,
+Setup,0x1f67a,0x1f67a,178,LCD,LCD,
+Setup,0x1f67a,0x1f67a,179,CRT2,CRT2,
+Setup,0x1f67a,0x1f67a,180,DFP1,DFP1,
+Setup,0x1f67a,0x1f67a,181,DFP2,DFP2,
+Setup,0x1f67a,0x1f67a,182,DFP3,DFP3,
+Setup,0x1f67a,0x1f67a,183,DFP4,DFP4,
+Setup,0x1f67a,0x1f67a,184,DFP5,DFP5,
+Setup,0x1f67a,0x1f67a,185,DFP6,DFP6,
+Setup,0x1f67a,0x1f67a,186,DFP7,DFP7,
+Setup,0x1f67a,0x1f67a,187,IGD - AmdGop Output Priority,IGD - AmdGop 输出优先级,
+Setup,0x1f67a,0x1f67a,188,Sample Code,示例代码,
+Setup,0x1f67a,0x1f67a,189,  Priority1,  优先级 1,
+Setup,0x1f67a,0x1f67a,190,  Priority2,  优先级 2,
+Setup,0x1f67a,0x1f67a,191,  Priority3,  优先级 3,
+Setup,0x1f67a,0x1f67a,192,  Priority4,  优先级 4,
+Setup,0x1f67a,0x1f67a,193,  Priority5,  优先级 5,
+Setup,0x1f67a,0x1f67a,194,  Priority6,  优先级 6,
+Setup,0x1f67a,0x1f67a,195,For Multi Connector Display Priority,多接口显示优先级,
+Setup,0x1f67a,0x1f67a,196,IGD - AmdGop Bootup Brightness Level,IGD - AmdGop 启动亮度级别,
+Setup,0x1f67a,0x1f67a,197,"Lcd Only, Range 0 - 255",仅 LCD，范围 0–255,
+Setup,0x1f67a,0x1f67a,198,North Bridge,北桥,
+Setup,0x1f67a,0x1f67a,199,North Bridge Parameters,北桥参数,
+Setup,0x1f67a,0x1f67a,200,North Bridge Configuration,北桥配置,
+Setup,0x1f67a,0x1f67a,201,Socket 0 Information,插槽 0 信息,
+Setup,0x1f67a,0x1f67a,202,View Information related to Socket 0,查看插槽 0 相关信息。,
+Setup,0x1f67a,0x1f67a,203,Memory Information,内存信息,
+Setup,0x1f67a,0x1f67a,204,Total Memory,总内存： ,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,205,N/A,无,
+Setup,0x1f67a,0x1f67a,206,Total Memory in the System.,系统中的总内存。,
+Setup,0x1f67a,0x1f67a,207,  Starting Address: Unknown,  起始地址：未知,
+Setup,0x1f67a,0x1f67a,208,    Ending Address: Unknown,    结束地址：未知,
+Setup,0x1f67a,0x1f67a,209,Dimm0: Not Present,DIMM0：未安装,
+Setup,0x1f67a,0x1f67a,210,Dimm1: Not Present,DIMM1：未安装,
+Setup,0x1f67a,0x1f67a,211,Dimm2: Not Present,DIMM2：未安装,
+Setup,0x1f67a,0x1f67a,212,Dimm3: Not Present,DIMM3：未安装,
+Setup,0x1f67a,0x1f67a,213,Disabled,已禁用,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,214,South Bridge,南桥,
+Setup,0x1f67a,0x1f67a,215,South Bridge Parameters,南桥参数,
+Setup,0x1f67a,0x1f67a,216,Enabled All Of USB Devices,启用所有 USB 设备,
+Setup,0x1f67a,0x1f67a,217,Enabled/Disabled All Of USB Devices,启用/禁用所有 USB 设备,
+Setup,0x1f67a,0x1f67a,218,IDE Configuration,IDE 配置,
+Setup,0x1f67a,0x1f67a,219,SB USB Configuration,南桥 USB 配置,
+Setup,0x1f67a,0x1f67a,220,Options For SB USB Configuration,南桥 USB 配置选项,
+Setup,0x1f67a,0x1f67a,221,USB0 Ports,USB0 端口,
+Setup,0x1f67a,0x1f67a,222,USB1 Ports,USB1 端口,
+Setup,0x1f67a,0x1f67a,223,USB2 Ports,USB2 端口,
+Setup,0x1f67a,0x1f67a,224,XHCI0 Port 0 ,XHCI0 端口 0 ,
+Setup,0x1f67a,0x1f67a,225,Enabled/Disabled XHCI0 Port 0,启用/禁用 XHCI0 端口 0,
+Setup,0x1f67a,0x1f67a,226,Enabled/Disabled XHCI0 Port 1,启用/禁用 XHCI0 端口 1,
+Setup,0x1f67a,0x1f67a,227,XHCI0 Port 1 ,XHCI0 端口 1 ,
+Setup,0x1f67a,0x1f67a,228,Enabled/Disabled XHCI0 2.0 Port 0,启用/禁用 XHCI0 2.0 端口 0,
+Setup,0x1f67a,0x1f67a,229,XHCI0 2.0 Port 0 ,XHCI0 2.0 端口 0 ,
+Setup,0x1f67a,0x1f67a,230,Enabled/Disabled XHCI0 2.0 Port 1,启用/禁用 XHCI0 2.0 端口 1,
+Setup,0x1f67a,0x1f67a,231,XHCI0 2.0 Port 1 ,XHCI0 2.0 端口 1 ,
+Setup,0x1f67a,0x1f67a,232,Enabled/Disabled XHCI0 2.0 Port 2,启用/禁用 XHCI0 2.0 端口 2,
+Setup,0x1f67a,0x1f67a,233,XHCI0 2.0 Port 2 ,XHCI0 2.0 端口 2 ,
+Setup,0x1f67a,0x1f67a,234,Enabled/Disabled XHCI0 2.0 Port 3,启用/禁用 XHCI0 2.0 端口 3,
+Setup,0x1f67a,0x1f67a,235,XHCI0 2.0 Port 3 ,XHCI0 2.0 端口 3 ,
+Setup,0x1f67a,0x1f67a,236,XHCI1 Port 0 ,XHCI1 端口 0 ,
+Setup,0x1f67a,0x1f67a,237,Enabled/Disabled XHCI1 Port 0,启用/禁用 XHCI1 端口 0,
+Setup,0x1f67a,0x1f67a,238,XHCI1 Port 1 ,XHCI1 端口 1 ,
+Setup,0x1f67a,0x1f67a,239,Enabled/Disabled XHCI1 Port 1,启用/禁用 XHCI1 端口 1,
+Setup,0x1f67a,0x1f67a,240,Enabled/Disabled XHCI1 2.0 Port 0,启用/禁用 XHCI1 2.0 端口 0,
+Setup,0x1f67a,0x1f67a,241,XHCI1 2.0 Port 0 ,XHCI1 2.0 端口 0 ,
+Setup,0x1f67a,0x1f67a,242,Enabled/Disabled XHCI1 2.0 Port 1,启用/禁用 XHCI1 2.0 端口 1,
+Setup,0x1f67a,0x1f67a,243,XHCI1 2.0 Port 1 ,XHCI1 2.0 端口 1 ,
+Setup,0x1f67a,0x1f67a,244,Enabled/Disabled XHCI1 2.0 Port 2,启用/禁用 XHCI1 2.0 端口 2,
+Setup,0x1f67a,0x1f67a,245,XHCI1 2.0 Port 2 ,XHCI1 2.0 端口 2 ,
+Setup,0x1f67a,0x1f67a,246,Enabled/Disabled XHCI2 2.0 Port 0,启用/禁用 XHCI2 2.0 端口 0,
+Setup,0x1f67a,0x1f67a,247,XHCI2 2.0 Port 0 ,XHCI2 2.0 端口 0 ,
+Setup,0x1f67a,0x1f67a,248,XHCI3 Port 0 ,XHCI3 端口 0 ,
+Setup,0x1f67a,0x1f67a,249,Enabled/Disabled XHCI3 Port 0,启用/禁用 XHCI3 端口 0,
+Setup,0x1f67a,0x1f67a,250,Enabled/Disabled XHCI3 2.0 Port 0,启用/禁用 XHCI3 2.0 端口 0,
+Setup,0x1f67a,0x1f67a,251,XHCI3 2.0 Port 0 ,XHCI3 2.0 端口 0 ,
+Setup,0x1f67a,0x1f67a,252,XHCI4 Port 0 ,XHCI4 端口 0 ,
+Setup,0x1f67a,0x1f67a,253,Enabled/Disabled XHCI4 Port 0,启用/禁用 XHCI4 端口 0,
+Setup,0x1f67a,0x1f67a,254,Enabled/Disabled XHCI4 2.0 Port 0,启用/禁用 XHCI4 2.0 端口 0,
+Setup,0x1f67a,0x1f67a,255,XHCI4 2.0 Port 0 ,XHCI4 2.0 端口 0 ,
+Setup,0x1f67a,0x1f67a,256,USB3 Ports,USB 3 端口,
+Setup,0x1f67a,0x1f67a,257,USB4 Ports,USB 4 端口,
+Setup,0x1f67a,0x1f67a,258,UEFI Variables Protection,UEFI 变量保护,
+Setup,0x1f67a,0x1f67a,259,NVRAM Runtime Variable Protection Settings,NVRAM 运行时变量保护设置,
+Setup,0x1f67a,0x1f67a,260,Enable,启用,
+Setup,0x1f67a,0x1f67a,261,Disable,禁用,
+Setup,0x1f67a,0x1f67a,262,Password protection of Runtime Variables,运行时变量密码保护,
+Setup,0x1f67a,0x1f67a,263,Control the NVRAM Runtime Variable protection through System Admin Password,通过系统管理员密码控制 NVRAM 运行时变量保护。,
+Setup,0x1f67a,0x1f67a,264,Boot option File Path,启动选项文件路径,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,265,File path for newly created boot option,新建启动选项的文件路径,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,266,Creates the newly formed boot option,创建新建的启动选项,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,267,Driver Option Priorities,驱动程序选项优先级,
+Setup,0x1f67a,0x1f67a,268,Driver Option #%d,驱动程序选项 #%d,
+Setup,0x1f67a,0x1f67a,269,Sets the system driver order,设置系统驱动程序顺序,
+Setup,0x1f67a,0x1f67a,270,Add New Driver Option,添加新驱动程序选项,
+Setup,0x1f67a,0x1f67a,271,Add a new EFI Driver option to the driver order,向驱动程序顺序中添加 EFI 驱动程序选项。,
+Setup,0x1f67a,0x1f67a,272,Delete Driver Option,删除驱动程序选项,
+Setup,0x1f67a,0x1f67a,273,Remove an EFI Driver option from the driver order,从驱动程序顺序中移除 EFI 驱动程序选项。,
+Setup,0x1f67a,0x1f67a,274,Add driver option,添加驱动程序选项,
+Setup,0x1f67a,0x1f67a,275,Specify name for new driver option,指定新驱动程序选项的名称,
+Setup,0x1f67a,0x1f67a,276,Path for driver option,驱动程序选项路径,
+Setup,0x1f67a,0x1f67a,277,Enter the path to the driver option in the format fsx:\path\filename.efi,输入驱动程序选项路径，格式为 fsx:\path\filename.efi,
+Setup,0x1f67a,0x1f67a,278,Driver option File Path,驱动程序选项文件路径,
+Setup,0x1f67a,0x1f67a,279,File path for newly created driver,新建驱动程序的文件路径,
+Setup,0x1f67a,0x1f67a,280,Creates the newly formed driver option,创建新驱动程序选项,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,281,ACPI Settings,ACPI 设置,
+Setup,0x1f67a,0x1f67a,282,System ACPI Parameters.,系统 ACPI 参数。,
+Setup,0x1f67a,0x1f67a,283,ACPI Sleep State,ACPI 睡眠状态,
+Setup,0x1f67a,0x1f67a,284,Select the highest ACPI sleep state the system will enter when the SUSPEND button is pressed.,按下挂起按钮时，选择系统将进入的最高 ACPI 睡眠状态。,
+Setup,0x1f67a,0x1f67a,285,S1 (CPU Stop Clock),S1（CPU 时钟停止）,
+Setup,0x1f67a,0x1f67a,286,S3 (Suspend to RAM),S3（挂起至内存）,
+Setup,0x1f67a,0x1f67a,287,Suspend Disabled,禁用挂起,
+Setup,0x1f67a,0x1f67a,288,Enable Hibernation,启用休眠,
+Setup,0x1f67a,0x1f67a,289,Enables or Disables System ability to Hibernate (OS/S4 Sleep State). This option may not be effective with some operating systems.,启用或禁用系统休眠功能（OS/S4 睡眠状态）。此选项可能不适用于某些操作系统。,
+Setup,0x1f67a,0x1f67a,290,Lock Legacy Resources,锁定传统资源,
+Setup,0x1f67a,0x1f67a,291,Enables or Disables Lock of Legacy Resources,启用或禁用传统资源锁定。,
+Setup,0x1f67a,0x1f67a,292,Enable ACPI Auto Configuration,启用 ACPI 自动配置,
+Setup,0x1f67a,0x1f67a,293,Enables or Disables BIOS ACPI Auto Configuration.,启用或禁用 BIOS ACPI 自动配置。,
+Setup,0x1f67a,0x1f67a,294,S3 Video Repost,S3 视频重新初始化,
+Setup,0x1f67a,0x1f67a,295,Enable or Disable S3 Video Repost,启用或禁用 S3 视频重新初始化。,
+Setup,0x1f67a,0x1f67a,296,Disabled,已禁用,
+Setup,0x1f67a,0x1f67a,297,Enabled,已启用,
+Setup,0x1f67a,0x1f67a,298,,,
+Setup,0x1f67a,0x1f67a,299,AMI Graphic Output Protocol Policy,AMI 图形输出协议策略,
+Setup,0x1f67a,0x1f67a,300,User Select Monitor Output by Graphic Output Protocol,用户可通过图形输出协议选择显示器输出。,
+Setup,0x1f67a,0x1f67a,301,Output Select,输出选择,
+Setup,0x1f67a,0x1f67a,302,Output Interface,输出接口,
+Setup,0x1f67a,0x1f67a,303,Unknown Device,未知设备,
+Setup,0x1f67a,0x1f67a,304,Unknown Device,未知设备,
+Setup,0x1f67a,0x1f67a,305,Unknown Device,未知设备,
+Setup,0x1f67a,0x1f67a,306,Unknown Device,未知设备,
+Setup,0x1f67a,0x1f67a,307,Unknown Driver,未知驱动程序,
+Setup,0x1f67a,0x1f67a,308,Unknown Driver,未知驱动程序,
+Setup,0x1f67a,0x1f67a,309,Unknown Driver,未知驱动程序,
+Setup,0x1f67a,0x1f67a,310,Unknown Driver,未知驱动程序,
+Setup,0x1f67a,0x1f67a,311,Unknown Device,未知设备,
+Setup,0x1f67a,0x1f67a,312,Unknown Device,未知设备,
+Setup,0x1f67a,0x1f67a,313,Unknown Device,未知设备,
+Setup,0x1f67a,0x1f67a,314,Unknown Device,未知设备,
+Setup,0x1f67a,0x1f67a,315,Unknown Device,未知设备,
+Setup,0x1f67a,0x1f67a,316,Unknown Device,未知设备,
+Setup,0x1f67a,0x1f67a,317,Unknown Device,未知设备,
+Setup,0x1f67a,0x1f67a,318,Unknown Device,未知设备,
+Setup,0x1f67a,0x1f67a,319,,,
+Setup,0x1f67a,0x1f67a,320,Debug Port Table Configuration,调试端口表配置,
+Setup,0x1f67a,0x1f67a,321,Enable or Disable DBGP and DBG2 Tables,启用或禁用 DBGP 和 DBG2 表。,
+Setup,0x1f67a,0x1f67a,322,Debug Port Table,调试端口表,
+Setup,0x1f67a,0x1f67a,323,Debug Port Table,调试端口表,
+Setup,0x1f67a,0x1f67a,324,Debug Port Table 2,调试端口表 2,
+Setup,0x1f67a,0x1f67a,325,Debug Port Table 2,调试端口表 2,
+Setup,0x1f67a,0x1f67a,326, SATA Support, SATA 支持,
+Setup,0x1f67a,0x1f67a,327,"If Last Boot SATA Devices Only, Only last boot SATA device will be available in Post. If All SATA Devices, all SATA devices will be available in OS and Post.",若选择“仅上次启动的 SATA 设备”，POST 阶段仅启用上次启动时使用的 SATA 设备；若选择“所有 SATA 设备”，则在操作系统和 POST 中启用所有 SATA 设备。,
+Setup,0x1f67a,0x1f67a,328, USB Support, USB 支持,
+Setup,0x1f67a,0x1f67a,329,"If Disabled, all USB devices will NOT be available until after OS boot. If Partial Initial, USB Mass Storage and specific USB port/device will NOT be available before OS boot. If Enabled, all USB devices will be available in OS and Post.",若禁用，所有 USB 设备将在操作系统启动后才可用。若选择“部分初始化”，USB 大容量存储设备以及指定 USB 端口/设备将在操作系统启动前不可用。若启用，所有 USB 设备在操作系统和 POST 阶段均可用。,
+Setup,0x1f67a,0x1f67a,330, PS2 Devices Support, PS/2 设备支持,
+Setup,0x1f67a,0x1f67a,331,"If Disabled, PS2 devices will be skipped.",若禁用，将跳过 PS/2 设备。,
+Setup,0x1f67a,0x1f67a,332, I2C Devices Support, I2C 设备支持,
+Setup,0x1f67a,0x1f67a,333,"If Disabled, I2c devices will be skipped.",若禁用，将跳过 I2C 设备。,
+Setup,0x1f67a,0x1f67a,334, VGA Support, VGA 支持,
+Setup,0x1f67a,0x1f67a,335,"If Auto, only install Legacy OpRom with Legacy OS and logo would NOT be shown during post. Efi driver will still be installed with EFI OS.",选择“自动”时，仅在传统操作系统启动时安装传统选件 ROM，POST 期间不显示徽标；EFI 操作系统仍会安装 EFI 驱动程序。,
+Setup,0x1f67a,0x1f67a,336, Network Stack Driver Support, 网络堆栈驱动程序支持,
+Setup,0x1f67a,0x1f67a,337,"If Disabled, NetWork Stack Driver will be skipped.",若禁用，将跳过网络堆栈驱动程序。,
+Setup,0x1f67a,0x1f67a,338, NVMe Support, NVMe 支持,
+Setup,0x1f67a,0x1f67a,339,"If Disabled, NVMe device will be skipped.",若禁用，将跳过 NVMe 设备。,
+Setup,0x1f67a,0x1f67a,340, UFS Support, UFS 支持,
+Setup,0x1f67a,0x1f67a,341,"If Disabled, UFS device will be skipped.",若禁用，将跳过 UFS 设备。,
+Setup,0x1f67a,0x1f67a,342,Full Initial,完全初始化,
+Setup,0x1f67a,0x1f67a,343,Partial Initial,部分初始化,
+Setup,0x1f67a,0x1f67a,344,EFI Driver,EFI 驱动程序,
+Setup,0x1f67a,0x1f67a,345,HDD Only,仅 HDD,
+Setup,0x1f67a,0x1f67a,346,All SATA Devices,所有 SATA 设备,
+Setup,0x1f67a,0x1f67a,347,Last Boot SATA Devices Only,仅上次启动时使用的 SATA 设备,
+Setup,0x1f67a,0x1f67a,348,Redirection Support,重定向支持,
+Setup,0x1f67a,0x1f67a,349,"If disable, Redirection function will be disabled.",若禁用，将关闭重定向功能。,
+Setup,0x1f67a,0x1f67a,350, Hotkey Check Delay(ms)., 热键检测延迟（毫秒）。,
+Setup,0x1f67a,0x1f67a,351,"Number of milliseconds delay to wait for HID device installed if needed (default is 0, max is 10000ms ).",如有需要，等待 HID 设备安装的延迟毫秒数（默认值为 0，最大值为 10000 毫秒）。,
+Setup,0x1f67a,0x1f67a,352,Option ROM Dispatch Policy,选件 ROM 调度策略,
+Setup,0x1f67a,0x1f67a,353,PCI Subsystem Settings,PCI 子系统设置,
+Setup,0x1f67a,0x1f67a,354,USB Configuration,USB 配置,
+Setup,0x1f67a,0x1f67a,355,USB Configuration Parameters,USB 配置参数,
+Setup,0x1f67a,0x1f67a,356,USB Support,USB 支持,
+Setup,0x1f67a,0x1f67a,357,USB Support Parameters,USB 支持参数,
+Setup,0x1f67a,0x1f67a,358,XHCI Legacy Support,XHCI 传统兼容支持,
+Setup,0x1f67a,0x1f67a,359,Enable/Disable XHCI Controller Legacy support.,启用或禁用 XHCI 控制器的传统兼容支持。,
+Setup,0x1f67a,0x1f67a,360,Enabled,开启,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,361,Disabled,关闭,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,362,Auto,自动,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,363,USB Controllers:,USB 控制器：,
+Setup,0x1f67a,0x1f67a,364,N/A,无,
+Setup,0x1f67a,0x1f67a,365,USB Devices:,USB 设备：,
+Setup,0x1f67a,0x1f67a,366,N/A,无,
+Setup,0x1f67a,0x1f67a,367,Legacy USB Support,传统 USB 支持,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,368,Enables Legacy USB support. AUTO option disables legacy support if no USB devices are connected. DISABLE option will keep USB devices available only for EFI applications.,启用传统 USB 支持。若未连接 USB 设备，自动选项将禁用传统支持；禁用选项会使 USB 设备仅供 EFI 应用程序使用。,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,369,Enables Legacy USB support. AUTO option disables legacy support if no USB devices are connected.,启用传统 USB 支持。若未连接 USB 设备，自动选项将禁用传统 USB 支持。,
+Setup,0x1f67a,0x1f67a,370,XHCI Hand-off,XHCI 接管,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,371,This is a workaround for OSes without XHCI hand-off support. The XHCI ownership change should be claimed by XHCI driver.,为不支持 XHCI 接管的操作系统提供变通方案；XHCI 控制权应由 XHCI 驱动程序接管。,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,372,EHCI Hand-off,EHCI 接管,
+Setup,0x1f67a,0x1f67a,373,This is a workaround for OSes without EHCI hand-off support. The EHCI ownership change should be claimed by EHCI driver.,为不支持 EHCI 接管的操作系统提供变通方案。EHCI 所有权应由 EHCI 驱动程序接管。,
+Setup,0x1f67a,0x1f67a,374,OHCI Hand-off,OHCI 接管,
+Setup,0x1f67a,0x1f67a,375,This is a workaround for OSes without OHCI hand-off support. The OHCI ownership change should be claimed by OHCI driver.,为不支持 OHCI 接管的操作系统提供变通方案。OHCI 所有权应由 OHCI 驱动程序接管。,
+Setup,0x1f67a,0x1f67a,376,Hotplug USB FDD,热插拔 USB 软盘驱动器,
+Setup,0x1f67a,0x1f67a,377,A dummy FDD device is created that will be associated with the hot-plugged FDD later. AUTO option creates this dummy device only if there is no USB FDD present.,创建一个虚拟软盘驱动器，供之后热插拔的软盘驱动器使用。仅当未检测到 USB 软盘驱动器时，自动选项才会创建此虚拟设备。,
+Setup,0x1f67a,0x1f67a,378,Hotplug USB HDD,热插拔 USB 硬盘,
+Setup,0x1f67a,0x1f67a,379,A dummy HDD device is created that will be associated with the hot-plugged HDD later. AUTO option creates this dummy device only if there is no USB HDD present.,创建一个虚拟硬盘，供之后热插拔的硬盘使用。仅当未检测到 USB 硬盘时，自动选项才会创建此虚拟设备。,
+Setup,0x1f67a,0x1f67a,380,Hotplug USB CD-ROM,热插拔 USB 光盘驱动器,
+Setup,0x1f67a,0x1f67a,381,A dummy CDROM device is created that will be associated with the hot-plugged CDROM later. AUTO option creates this dummy device only if there is no USB CDROM present.,创建一个虚拟 CD-ROM，供之后热插拔的 CD-ROM 使用。仅当未检测到 USB CD-ROM 时，自动选项才会创建此虚拟设备。,
+Setup,0x1f67a,0x1f67a,382,USB hardware delays and time-outs:,USB 硬件延迟和超时设置：,
+Setup,0x1f67a,0x1f67a,383,Device reset time-out,设备重置超时,
+Setup,0x1f67a,0x1f67a,384,USB mass storage device Start Unit command time-out.,USB 大容量存储设备 Start Unit 命令的超时时间。,
+Setup,0x1f67a,0x1f67a,385,USB transfer time-out,USB 传输超时,
+Setup,0x1f67a,0x1f67a,386,"The time-out value for Control, Bulk, and Interrupt transfers.",控制、批量和中断传输的超时时间。,
+Setup,0x1f67a,0x1f67a,387,Device power-up delay,设备上电延迟,
+Setup,0x1f67a,0x1f67a,388,"Maximum time the device will take before it properly reports itself to the Host Controller. 'Auto' uses default value: for a Root port it is 100 ms, for a Hub port the delay is taken from Hub descriptor.",设备向主机控制器正确报告自身状态前可能需要的最长时间。选择“自动”时使用默认值：根端口为 100 ms；集线器端口延迟取自集线器描述符。,
+Setup,0x1f67a,0x1f67a,389,Manual,手动,
+Setup,0x1f67a,0x1f67a,390,Device power-up delay in seconds,设备上电延迟（秒）,
+Setup,0x1f67a,0x1f67a,391,"Delay range is 1..40 seconds, in one second increments",延迟范围为 1–40 秒，按 1 秒递增。,
+Setup,0x1f67a,0x1f67a,392,1 sec,1 秒,
+Setup,0x1f67a,0x1f67a,393,5 sec,5 秒,
+Setup,0x1f67a,0x1f67a,394,10 sec,10 秒,
+Setup,0x1f67a,0x1f67a,395,20 sec,20 秒,
+Setup,0x1f67a,0x1f67a,396,30 sec,30 秒,
+Setup,0x1f67a,0x1f67a,397,40 sec,40 秒,
+Setup,0x1f67a,0x1f67a,398,Port 60/64 Emulation,端口 60/64 仿真,
+Setup,0x1f67a,0x1f67a,399,Enables I/O port 60h/64h emulation support. This should be enabled for the complete USB keyboard legacy support for non-USB aware OSes.,启用 I/O 端口 60h/64h 仿真支持。对于不支持 USB 的操作系统，要完整支持传统 USB 键盘，必须启用此项。,
+Setup,0x1f67a,0x1f67a,400,USB 2.0 Controller Mode,USB 2.0 控制器模式,
+Setup,0x1f67a,0x1f67a,401,Configures the USB 2.0 controller in HiSpeed (480Mbps) or FullSpeed (12Mbps).,将 USB 2.0 控制器配置为高速（480 Mbps）或全速（12 Mbps）。,
+Setup,0x1f67a,0x1f67a,402,HiSpeed,高速,
+Setup,0x1f67a,0x1f67a,403,FullSpeed,全速,
+Setup,0x1f67a,0x1f67a,404,USB Mass Storage Driver Support,USB 大容量存储驱动支持,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,405,Enable/Disable USB Mass Storage Driver Support.,开启或关闭 USB 大容量存储驱动支持。,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,406,00.00,00.00,
+Setup,0x1f67a,0x1f67a,407,USB Module Version,USB 模块版本,
+Setup,0x1f67a,0x1f67a,408,USB S5 Wakeup Support,USB S5 唤醒支持,
+Setup,0x1f67a,0x1f67a,409,Enable/Disable USB S5 Wakeup Support.,启用或禁用 USB S5 唤醒支持。,
+Setup,0x1f67a,0x1f67a,410,USB Camera,USB 摄像头,
+Setup,0x1f67a,0x1f67a,411,USB Video Class (UVC) compliant camera settings,符合 USB 视频类（UVC）标准的摄像头设置,
+Setup,0x1f67a,0x1f67a,412,N/A,无,
+Setup,0x1f67a,0x1f67a,413,N/A,无,
+Setup,0x1f67a,0x1f67a,414,N/A,无,
+Setup,0x1f67a,0x1f67a,415,N/A,无,
+Setup,0x1f67a,0x1f67a,416,N/A,无,
+Setup,0x1f67a,0x1f67a,417,N/A,无,
+Setup,0x1f67a,0x1f67a,418,N/A,无,
+Setup,0x1f67a,0x1f67a,419,N/A,无,
+Setup,0x1f67a,0x1f67a,420,N/A,无,
+Setup,0x1f67a,0x1f67a,421,N/A,无,
+Setup,0x1f67a,0x1f67a,422,N/A,无,
+Setup,0x1f67a,0x1f67a,423,N/A,无,
+Setup,0x1f67a,0x1f67a,424,N/A,无,
+Setup,0x1f67a,0x1f67a,425,N/A,无,
+Setup,0x1f67a,0x1f67a,426,N/A,无,
+Setup,0x1f67a,0x1f67a,427,N/A,无,
+Setup,0x1f67a,0x1f67a,428,N/A,无,
+Setup,0x1f67a,0x1f67a,429,N/A,无,
+Setup,0x1f67a,0x1f67a,430,N/A,无,
+Setup,0x1f67a,0x1f67a,431,N/A,无,
+Setup,0x1f67a,0x1f67a,432,N/A,无,
+Setup,0x1f67a,0x1f67a,433,N/A,无,
+Setup,0x1f67a,0x1f67a,434,N/A,无,
+Setup,0x1f67a,0x1f67a,435,N/A,无,
+Setup,0x1f67a,0x1f67a,436,N/A,无,
+Setup,0x1f67a,0x1f67a,437,N/A,无,
+Setup,0x1f67a,0x1f67a,438,N/A,无,
+Setup,0x1f67a,0x1f67a,439,N/A,无,
+Setup,0x1f67a,0x1f67a,440,N/A,无,
+Setup,0x1f67a,0x1f67a,441,N/A,无,
+Setup,0x1f67a,0x1f67a,442,N/A,无,
+Setup,0x1f67a,0x1f67a,443,N/A,无,
+Setup,0x1f67a,0x1f67a,444,Mass Storage Devices:,大容量存储设备：,
+Setup,0x1f67a,0x1f67a,445,Floppy,软盘,
+Setup,0x1f67a,0x1f67a,446,Forced FDD,强制软盘仿真,
+Setup,0x1f67a,0x1f67a,447,Hard Disk,硬盘,
+Setup,0x1f67a,0x1f67a,448,CD-ROM,CD-ROM,
+Setup,0x1f67a,0x1f67a,449,Mass storage device emulation type. 'AUTO' enumerates devices less than 530MB as floppies. Forced FDD option can be used to force HDD formatted drive to boot as FDD (e.g. ZIP drive).,大容量存储设备仿真类型。“自动”会将小于 530 MB 的设备枚举为软盘。可使用“强制软盘”选项，将按硬盘格式化的驱动器强制作为软盘启动（例如 ZIP 驱动器）。,
+Setup,0x1f67a,0x1f67a,450,"Mass storage device emulation type. 'AUTO' enumerates devices according to their media format. Optical drives are emulated as 'CDROM', drives with no media will be emulated according to a drive type.",大容量存储设备仿真类型。“自动”会根据介质格式枚举设备。光驱仿真为“CDROM”；无介质的驱动器则按驱动器类型仿真。,
+Setup,0x1f67a,0x1f67a,451,Network Stack,网络堆栈,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,452,Enable/Disable UEFI Network Stack,启用或禁用 UEFI 网络堆栈。,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,453,Network Stack Configuration,网络堆栈配置,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,454,Network Stack Settings,网络堆栈设置,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,455,IPv4 PXE Support,IPv4 PXE 支持,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,456,"Enable/Disable IPv4 PXE boot support. If disabled, IPv4 PXE boot support will not be available.",开启或关闭 IPv4 PXE 启动支持。若关闭，IPv4 PXE 启动支持将不可用。,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,457,IPv6 PXE Support,IPv6 PXE 支持,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,458,"Enable/Disable IPv6 PXE boot support. If disabled, IPv6 PXE boot support will not be available.",开启或关闭 IPv6 PXE 启动支持。若关闭，IPv6 PXE 启动支持将不可用。,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,459,IPSEC Certificate,IPsec 证书,
+Setup,0x1f67a,0x1f67a,460,Support to Enable/Disable IPSEC certificate for Ikev.,支持启用或禁用 IKEv 的 IPsec 证书。,
+Setup,0x1f67a,0x1f67a,461,PXE boot wait time,PXE 启动等待时间,
+Setup,0x1f67a,0x1f67a,462,Wait time in seconds to press ESC key to abort the PXE boot. Use either +/- or numeric keys to set the value.,按秒设置 PXE 启动等待时间；等待期间可按 ESC 取消启动。使用 +/− 键或数字键设置数值。,
+Setup,0x1f67a,0x1f67a,463,Media detect count,介质检测次数,
+Setup,0x1f67a,0x1f67a,464,Number of times the presence of media will be checked. Use either +/- or numeric keys to set the value.,检查介质是否存在的次数。使用 +/− 键或数字键设置数值。,
+Setup,0x1f67a,0x1f67a,465,IPv4 HTTP Support,IPv4 HTTP 支持,
+Setup,0x1f67a,0x1f67a,466,"Enable/Disable IPv4 HTTP boot support. If disabled, IPv4 HTTP boot support will not be available.",启用或禁用 IPv4 HTTP 启动支持。禁用后将无法使用 IPv4 HTTP 启动。,
+Setup,0x1f67a,0x1f67a,467,IPv6 HTTP Support,IPv6 HTTP 支持,
+Setup,0x1f67a,0x1f67a,468,"Enable/Disable IPv6 HTTP boot support. If disabled, IPv6 HTTP boot support will not be available.",启用或禁用 IPv6 HTTP 启动支持。禁用后将无法使用 IPv6 HTTP 启动。,
+Setup,0x1f67a,0x1f67a,469,SMART Settings,SMART 设置,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,470,System SMART Settings,系统 SMART 设置,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,471,SMART Self Test,SMART 自检,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,472,Run SMART Self Test on all HDDs during POST.,在开机自检过程中在所有硬盘上运行 SMART 自检。,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,473,NVMe Configuration,NVMe 设置,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,474,NVMe Device Options Settings,NVMe 设备选项设置,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,475,NVMe controller and Drive information,NVMe 控制器与硬盘信息,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,476,NVMe controller and Drive information.,NVMe 控制器和硬盘信息。,
+Setup,0x1f67a,0x1f67a,477,Nvme Size,NVMe 容量,
+Setup,0x1f67a,0x1f67a,478,Controller 0,控制器 0,
+Setup,0x1f67a,0x1f67a,479,Empty,空,
+Setup,0x1f67a,0x1f67a,480,Empty,空,
+Setup,0x1f67a,0x1f67a,481,Controller 1,控制器 1,
+Setup,0x1f67a,0x1f67a,482,Empty,空,
+Setup,0x1f67a,0x1f67a,483,Empty,空,
+Setup,0x1f67a,0x1f67a,484,Controller 2,控制器 2,
+Setup,0x1f67a,0x1f67a,485,Empty,空,
+Setup,0x1f67a,0x1f67a,486,Empty,空,
+Setup,0x1f67a,0x1f67a,487,Controller 3,控制器 3,
+Setup,0x1f67a,0x1f67a,488,Empty,空,
+Setup,0x1f67a,0x1f67a,489,Empty,空,
+Setup,0x1f67a,0x1f67a,490,No NVME Device Found,未检测到 NVMe 设备,
+Setup,0x1f67a,0x1f67a,491,Secure Boot,安全启动,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,492,Secure Boot configuration,安全启动设置,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,493,System Mode,系统模式,
+Setup,0x1f67a,0x1f67a,494,User,用户,
+Setup,0x1f67a,0x1f67a,495,Audit,审计,
+Setup,0x1f67a,0x1f67a,496,Deployed,已部署,
+Setup,0x1f67a,0x1f67a,497,Vendor Keys,厂商密钥,
+Setup,0x1f67a,0x1f67a,498,Valid,有效,
+Setup,0x1f67a,0x1f67a,499,Modified,已修改,
+Setup,0x1f67a,0x1f67a,500,Secure Boot,安全启动,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,501,"Secure Boot feature is Active if Secure Boot is Enabled,
+Platform Key(PK) is enrolled and the System is in User mode.
+The mode change requires platform reset","仅当安全启动已启用，
+平台密钥（PK）已注册且系统处于用户模式时，安全启动功能才处于活动状态。
+切换模式需要重置平台。",seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,502,Active,开启,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,503,Not Active,未开启,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,504,Secure Boot Mode,安全启动模式,
+Setup,0x1f67a,0x1f67a,505,"Secure Boot mode options:
+Standard or Custom.
+In Custom mode, Secure Boot Policy variables can be configured by a physically present user without full authentication","安全启动模式选项：
+标准或自定义。
+在自定义模式下，现场操作的用户无需完整身份验证即可配置安全启动策略变量。",
+Setup,0x1f67a,0x1f67a,506,Standard,标准,
+Setup,0x1f67a,0x1f67a,507,Custom,自定义,
+Setup,0x1f67a,0x1f67a,508,Enter Audit Mode,进入审计模式,
+Setup,0x1f67a,0x1f67a,509,"Enter Audit Mode workflow.
+Transitions from User to Audit
+Mode will result in erasing of PK variable","进入审计模式流程。
+从用户模式切换到审计模式
+将导致删除 PK 变量。",
+Setup,0x1f67a,0x1f67a,510,Enter Deployed Mode,进入部署模式,
+Setup,0x1f67a,0x1f67a,511,Exit Deployed Mode,退出部署模式,
+Setup,0x1f67a,0x1f67a,512,"Transition between Deployment
+and User Modes","在部署模式与用户模式
+之间切换",
+Setup,0x1f67a,0x1f67a,513,Reset To Setup Mode,恢复为设置模式,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,514,Delete all Secure Boot key databases from NVRAM,从 NVRAM 删除所有安全启动密钥数据库。,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,515,Restore Factory Keys,恢复出厂密钥,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,516,"Force System to User Mode.
+Install factory default Secure Boot key databases","强制系统进入用户模式。
+安装出厂默认安全启动密钥数据库。",seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,517,Image Execution Policy,映像执行策略,
+Setup,0x1f67a,0x1f67a,518,Manage Image Execution Policy on Security Violation,管理发生安全违规时的映像执行策略,
+Setup,0x1f67a,0x1f67a,519,Always Execute,始终允许执行,
+Setup,0x1f67a,0x1f67a,520,Always Deny,始终拒绝执行,
+Setup,0x1f67a,0x1f67a,521,Allow Execute,允许执行,
+Setup,0x1f67a,0x1f67a,522,Defer Execute,延后执行,
+Setup,0x1f67a,0x1f67a,523,Deny Execute,拒绝执行,
+Setup,0x1f67a,0x1f67a,524,Query User,询问用户,
+Setup,0x1f67a,0x1f67a,525,Image Execution Policy on Security Violation per Device Path,按设备路径设置发生安全违规时的映像执行策略,
+Setup,0x1f67a,0x1f67a,526,Internal FV,内部固件卷,
+Setup,0x1f67a,0x1f67a,527,Option ROM,选件 ROM,
+Setup,0x1f67a,0x1f67a,528,Removable Media,可移动介质,
+Setup,0x1f67a,0x1f67a,529,Fixed Media,固定介质,
+Setup,0x1f67a,0x1f67a,530,Key Management,密钥管理,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,531,"Enables expert users to modify
+Secure Boot Policy variables
+without full authentication","允许专业级用户在没有完全
+授权的情况下修改安全
+启动策略参数。",seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,532,Factory Key Provision,工厂密钥预配,
+Setup,0x1f67a,0x1f67a,533,Install factory default Secure Boot keys after the platform reset and while the System is in Setup mode,平台重置后且系统处于设置模式时，安装工厂默认安全启动密钥。,
+Setup,0x1f67a,0x1f67a,534,Device Guard Ready,设备防护已就绪,
+Setup,0x1f67a,0x1f67a,535,Remove 'UEFI CA' from DB,从 DB 中移除“UEFI CA”,
+Setup,0x1f67a,0x1f67a,536,Device Guard ready system must not list 'Microsoft UEFI CA' Certificate in Authorized Signature database (db),启用设备防护的系统，不得在授权签名数据库（db）中列出“Microsoft UEFI CA”证书。,
+Setup,0x1f67a,0x1f67a,537,Restore DB defaults,恢复 DB 默认值,
+Setup,0x1f67a,0x1f67a,538,Restore DB variable to factory defaults,将 DB 变量恢复为工厂默认值,
+Setup,0x1f67a,0x1f67a,539,No Keys,无密钥,
+Setup,0x1f67a,0x1f67a,540,External,外部,
+Setup,0x1f67a,0x1f67a,541,Factory,工厂,
+Setup,0x1f67a,0x1f67a,542,Mixed,混合,
+Setup,0x1f67a,0x1f67a,543,Test(AMI),测试（AMI）,
+Setup,0x1f67a,0x1f67a,544,Export Secure Boot variables,导出安全启动变量,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,545,Copy NVRAM content of Secure Boot variables to files in a root folder on a file system device,将安全启动变量的 NVRAM 内容复制到文件系统设备上根文件夹中的文件中。,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,546,Enroll Efi Image,注册 EFI 映像,
+Setup,0x1f67a,0x1f67a,547,"Allow the image to run in Secure Boot mode.
+Enroll SHA256 Hash certificate of a PE image into Authorized Signature Database (db)","允许映像在安全启动模式下运行。
+将 PE 映像的 SHA256 哈希证书注册到授权签名数据库（db）中。",
+Setup,0x1f67a,0x1f67a,548,Select a File system,选择一个文件系统,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,549,Select File,选择文件,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,550,Details,详细信息,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,551,Export ,导出,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,552,Update ,更新,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,553,Append ,附加,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,554,Delete ,删除,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,555,"Enroll Factory Defaults or load certificates from a file:
+ 1.Public Key Certificate:
+  a)EFI_SIGNATURE_LIST
+  b)EFI_CERT_X509 (DER)
+  c)EFI_CERT_RSA2048 (bin)
+  d)EFI_CERT_SHAXXX
+ 2.Authenticated UEFI Variable
+ 3.EFI PE/COFF Image(SHA256)
+Key Source:
+ Factory,External,Mixed","注册工厂默认值或从文件加载证书：
+ 1. 公钥证书：
+  a) EFI_SIGNATURE_LIST
+  b) EFI_CERT_X509（DER）
+  c) EFI_CERT_RSA2048（bin）
+  d) EFI_CERT_SHAXXX
+ 2. 已认证的 UEFI 变量
+ 3. EFI PE/COFF 映像（SHA256）
+密钥来源：
+工厂、外部、混合",seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,556,Secure Boot variable | Size| Keys| Key Source,安全启动变量 | 大小| 密钥| 密钥来源,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,557, , ,
+Setup,0x1f67a,0x1f67a,558,Platform Key(PK)     ,平台密钥（PK）,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,559, , ,
+Setup,0x1f67a,0x1f67a,560,Key Exchange Keys    ,密钥交换密钥,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,561, , ,
+Setup,0x1f67a,0x1f67a,562,Authorized Signatures,授权签名,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,563, , ,
+Setup,0x1f67a,0x1f67a,564,Forbidden  Signatures,禁止签名,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,565, , ,
+Setup,0x1f67a,0x1f67a,566,Authorized TimeStamps,授权时间戳,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,567, , ,
+Setup,0x1f67a,0x1f67a,568,OsRecovery Signatures,OS 恢复签名,
+Setup,0x1f67a,0x1f67a,569,Input File Format,输入文件格式,
+Setup,0x1f67a,0x1f67a,570,Public Key Certificate,公钥证书,
+Setup,0x1f67a,0x1f67a,571,Authenticated Variable,已认证变量,
+Setup,0x1f67a,0x1f67a,572,EFI PE/COFF Image,EFI PE/COFF 映像,
+Setup,0x1f67a,0x1f67a,573,Select a Signature List to be removed from a key database,选择要从密钥数据库中移除的签名列表,
+Setup,0x1f67a,0x1f67a,574,List| Sig.Type|Count| Size| Owner GUID  | Certificate Legend,列表| 签名类型|数量| 大小| 所有者 GUID  | 证书说明,
+Setup,0x1f67a,0x1f67a,575,  X.509  ,  X.509  ,
+Setup,0x1f67a,0x1f67a,576, SHA256  , SHA256  ,
+Setup,0x1f67a,0x1f67a,577, RSA2048 , RSA2048 ,
+Setup,0x1f67a,0x1f67a,578,X509_SHAx,X509_SHAx,
+Setup,0x1f67a,0x1f67a,579,Press 'Yes' to proceed 'No' to cancel,"按下""是""继续，按下""否""取消。",seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,580,System in Setup Mode!,系统处于设置模式！,
+Setup,0x1f67a,0x1f67a,581,Secure Boot can be enabled when System in User Mode. Repeat operation after enrolling Platform Key(PK),系统处于用户模式且已注册平台密钥（PK）后，才能启用安全启动。请完成注册后重试。,
+Setup,0x1f67a,0x1f67a,582,WARNING: CSM is Loaded!,警告：CSM 已加载！,
+Setup,0x1f67a,0x1f67a,583,Disable the CSM in Setup. Repeat operation after Reboot to ensure UEFI Video (GOP) driver is operational,请在设置程序中禁用 CSM。重启后重试，以确保 UEFI 视频（GOP）驱动程序正常运行。,
+Setup,0x1f67a,0x1f67a,584,"Deleting all variables will reset the
+System to Setup Mode
+Do you want to proceed?","删除所有变量会将系统重置为
+设置模式。
+是否继续？",seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,585,Install factory defaults,安装出厂默认值,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,586,Secure Variable Update is locked down,安全变量更新已锁定,
+Setup,0x1f67a,0x1f67a,587,Try again after System reboot,请在系统重启后重试。,
+Setup,0x1f67a,0x1f67a,588,"Press 'Yes' to load factory default '%s'
+ or 'No' to load it from a
+ file on external media","按下“是”载入出厂默认值 '%s'
+ 或按下“否”从外接媒体中的
+文件载入",seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,589,Press 'Yes' to update '%s' with content from %s,按“是”将“%s”更新为来自 %s 的内容。,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,590,Failed,失败,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,591,Success,成功,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,592,Error While Writing to a File,写入文件时出错,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,593,Save Security Key/Database,保存安全密钥/数据库,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,594,%d variable(s) saved to disk,已将 %d 个变量保存到磁盘。,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,595,Delete Security Key/Database,删除安全密钥/数据库,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,596,"Press 'Yes' to delete the variable, or 'No' to chose a certificate to be deleted from the key database",按“是”删除该变量；按“否”选择要从密钥数据库中删除的证书。,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,597,WARNING: Removing 'PK' will reset the System to Setup/Audit Mode,警告：移除“PK”将使系统重置为设置/审计模式。,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,598,Confirm deletion of '%s' variable from NVRAM,确认从 NVRAM 中删除“%s”变量。,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,599,Confirm certificate removal from '%s' database,确认从“%s”数据库中移除证书,
+Setup,0x1f67a,0x1f67a,600,File System,文件系统,
+Setup,0x1f67a,0x1f67a,601,No Valid File System Available,没有可用的有效文件系统,
+Setup,0x1f67a,0x1f67a,602,File List,文件列表,
+Setup,0x1f67a,0x1f67a,603,No Valid File Available in the Selected File System,所选文件系统中没有可用的有效文件,
+Setup,0x1f67a,0x1f67a,604,Enter Certificate Owner GUID,输入证书所有者 GUID,
+Setup,0x1f67a,0x1f67a,605,GUID,GUID,
+Setup,0x1f67a,0x1f67a,606,Trusted Computing,可信计算,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,607,Trusted Computing Settings,可信计算设置,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,608,  TPM State,  TPM 状态,
+Setup,0x1f67a,0x1f67a,609,  TCM State,  TCM 状态,
+Setup,0x1f67a,0x1f67a,610,  Security Device Support,  安全设备支持,
+Setup,0x1f67a,0x1f67a,611,  Security Device Support,  安全设备支持,
+Setup,0x1f67a,0x1f67a,612,  Pwd Authentication,  密码验证,
+Setup,0x1f67a,0x1f67a,613,Enable/Disable Security Device. NOTE: Your Computer will reboot during restart in order to change State of the Device.,启用或禁用安全设备。注意：更改设备状态需要重启计算机。,
+Setup,0x1f67a,0x1f67a,614,TPM Clear,清除 TPM,
+Setup,0x1f67a,0x1f67a,615,TCM Clear,清除 TCM,
+Setup,0x1f67a,0x1f67a,616,None,无,
+Setup,0x1f67a,0x1f67a,617,Enable,启用,
+Setup,0x1f67a,0x1f67a,618,Disable,禁用,
+Setup,0x1f67a,0x1f67a,619,Enabled,已启用,
+Setup,0x1f67a,0x1f67a,620,Disabled,已禁用,
+Setup,0x1f67a,0x1f67a,621,Pending operation,待处理操作,
+Setup,0x1f67a,0x1f67a,622,  Pending operation,  待处理操作,
+Setup,0x1f67a,0x1f67a,623,Configuration,设置,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,624,Error reported while executing a setup request,执行设置请求时报告错误。,
+Setup,0x1f67a,0x1f67a,625,Current Status Information,当前状态信息,
+Setup,0x1f67a,0x1f67a,626,  TPM Enabled Status:,  TPM 启用状态：,
+Setup,0x1f67a,0x1f67a,627,  TCM Enabled Status:,  TCM 启用状态：,
+Setup,0x1f67a,0x1f67a,628,  TPM Active Status:,  TPM 激活状态：,
+Setup,0x1f67a,0x1f67a,629,  TCM Active Status:,  TCM 激活状态：,
+Setup,0x1f67a,0x1f67a,630,"N/A, reset required",不适用，需要重置,
+Setup,0x1f67a,0x1f67a,631,"N/A, reset required",不适用，需要重置,
+Setup,0x1f67a,0x1f67a,632,"N/A, reset required",不适用，需要重置,
+Setup,0x1f67a,0x1f67a,633,Provides the current Capability state of the security device,显示安全设备当前的功能状态。,
+Setup,0x1f67a,0x1f67a,634,Disabled,已禁用,
+Setup,0x1f67a,0x1f67a,635,Activated,已激活,
+Setup,0x1f67a,0x1f67a,636,Deactivated,已停用,
+Setup,0x1f67a,0x1f67a,637,Enabled,已启用,
+Setup,0x1f67a,0x1f67a,638,  TPM Owner Status:,  TPM 所有者状态：,
+Setup,0x1f67a,0x1f67a,639,  TCM Owner Status:,  TCM 所有者状态：,
+Setup,0x1f67a,0x1f67a,640,Provides current Ownership state. ie: Owned or Unowned,显示当前所有权状态，即已拥有或未拥有。,
+Setup,0x1f67a,0x1f67a,641,Owned,已拥有,
+Setup,0x1f67a,0x1f67a,642,Unowned,未拥有,
+Setup,0x1f67a,0x1f67a,643,Schedule an Operation for the Security Device. NOTE: Your Computer will reboot during restart in order to change State of Security Device.,为安全设备安排操作。注意：更改安全设备状态需要重启计算机。,
+Setup,0x1f67a,0x1f67a,644,"Disables BIOS support for security device will cause:
+1: Windows BitLocker function will be invalid.
+2: Win11 installation will be blocked.
+If you want to use win11 with fTPM disabled you should disable fTPM after win11 installation completed.","禁用安全设备支持会导致：
+1：Windows BitLocker 功能失效。
+2：无法安装 Windows 11。
+如果要在禁用 fTPM 的情况下使用 Windows 11，请在 Windows 11 安装完成后再禁用 fTPM。",seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,645,  NO Security Device Found,未找到安全设备,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,646,Determines whether state change of security device requires Password Authentication,设置安全设备的状态更改是否需要密码验证。,
+Setup,0x1f67a,0x1f67a,647,Force TPM Enable,强制启用 TPM,
+Setup,0x1f67a,0x1f67a,648,  TPM 2.0 UEFI Spec Version,  TPM 2.0 UEFI 规范版本,
+Setup,0x1f67a,0x1f67a,649,"Select the TCG2 Spec Version Support,
+
+TCG_1_2: the Compatible mode for Win8/Win10,
+
+TCG_2: Support new TCG2 protocol and event format for Win10 or later","选择支持的 TCG2 规范版本：
+
+TCG_1_2：与 Windows 8/Windows 10 兼容的模式；
+
+TCG_2：支持新的 TCG2 协议和事件格式，适用于 Windows 10 或更高版本。",
+Setup,0x1f67a,0x1f67a,650,TCG_1_2,TCG_1_2,
+Setup,0x1f67a,0x1f67a,651,TCG_2,TCG 2.0,
+Setup,0x1f67a,0x1f67a,652,  TPM 2.0 Device Found,找到 TPM 2.0 设备,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,653,  Platform Hierarchy,平台层级,
+Setup,0x1f67a,0x1f67a,654,Enable or Disable Platform Hierarchy,启用或禁用平台层级,
+Setup,0x1f67a,0x1f67a,655,  Storage Hierarchy,存储层级,
+Setup,0x1f67a,0x1f67a,656,Enable or Disable Storage Hierarchy,启用或禁用存储层级,
+Setup,0x1f67a,0x1f67a,657,  Endorsement Hierarchy,背书层级,
+Setup,0x1f67a,0x1f67a,658,Enable or Disable Endorsement Hierarchy,启用或禁用背书层级,
+Setup,0x1f67a,0x1f67a,659,  TPM 2.0 InterfaceType,TPM 2.0 接口类型,
+Setup,0x1f67a,0x1f67a,660,  Select the Communication Interface to TPM 20 Device.,选择与 TPM 2.0 设备通信的接口。,
+Setup,0x1f67a,0x1f67a,661,  PH Randomization,平台层级随机化,
+Setup,0x1f67a,0x1f67a,662,Enables or Disables Platform Hierarchy randomization. DO NOT ENABLE THIS QUESTION IN PRODUCTION PLATFORMS. THIS IS FOR DEVELOPMENT TESTING. OVERRIDE ChangePlatformAuth ELINK for production platforms supporting TXT.,启用或禁用平台层级随机化。请勿在生产平台上启用此选项；此选项仅用于开发测试。对于支持 TXT 的生产平台，请覆盖 ChangePlatformAuth ELINK。,
+Setup,0x1f67a,0x1f67a,663,  Reset TPM Lock out,重置 TPM 锁定状态,
+Setup,0x1f67a,0x1f67a,664,Allows BIOS to reset the TPM lockout via the TPM Clear command. NOTE: This will clear your TPM. You will use Keys and other secrets stored in the TPM. ,允许 BIOS 通过 TPM Clear 命令重置 TPM 锁定状态。注意：此操作会清除 TPM，并删除其中存储的密钥和其他机密信息。,
+Setup,0x1f67a,0x1f67a,665,CRB,CRB（命令响应缓冲区）,
+Setup,0x1f67a,0x1f67a,666,TIS,TIS（TPM 接口规范）,
+Setup,0x1f67a,0x1f67a,667,  Device Select,设备选择,
+Setup,0x1f67a,0x1f67a,668,TPM 1.2,TPM 1.2,
+Setup,0x1f67a,0x1f67a,669,TPM 2.0,TPM 2.0,
+Setup,0x1f67a,0x1f67a,670,Auto,自动,
+Setup,0x1f67a,0x1f67a,671,"TPM 1.2 will restrict support to TPM 1.2 devices, TPM 2.0 will restrict support to TPM 2.0 devices, Auto will support both with the default set to TPM 2.0 devices if not found, TPM 1.2 devices will be enumerated ",TPM 1.2 模式仅支持 TPM 1.2 设备；TPM 2.0 模式仅支持 TPM 2.0 设备。自动模式同时支持两者，默认优先使用 TPM 2.0 设备；未找到 TPM 2.0 设备时，将枚举 TPM 1.2 设备。,
+Setup,0x1f67a,0x1f67a,672,  Active PCR banks,主动 PCR 库,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,673,,,
+Setup,0x1f67a,0x1f67a,674,"N/A, reset required",无，需要重置,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,675,  Available PCR banks,可用的 PCR 库,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,676,,,
+Setup,0x1f67a,0x1f67a,677,"N/A, reset required",无，需要重置,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,678,  SHA-1 PCR Bank,SHA-1 PCR 组,
+Setup,0x1f67a,0x1f67a,679,Enable or Disable SHA-1 PCR Bank,启用或禁用 SHA-1 PCR 组,
+Setup,0x1f67a,0x1f67a,680,  SHA256 PCR Bank,SHA-256 PCR 组,
+Setup,0x1f67a,0x1f67a,681,Enable or Disable SHA256 PCR Bank,启用或禁用 SHA-256 PCR 组,
+Setup,0x1f67a,0x1f67a,682,  SHA384 PCR Bank,SHA-384 PCR 组,
+Setup,0x1f67a,0x1f67a,683,Enable or Disable SHA384 PCR Bank,启用或禁用 SHA-384 PCR 组,
+Setup,0x1f67a,0x1f67a,684,  SHA512 PCR Bank,SHA-512 PCR 组,
+Setup,0x1f67a,0x1f67a,685,Enable or Disable SHA512 PCR Bank,启用或禁用 SHA-512 PCR 组,
+Setup,0x1f67a,0x1f67a,686,  SM3_256 PCR Bank,SM3_256 PCR 组,
+Setup,0x1f67a,0x1f67a,687,Enable or Disable SM3_256 PCR Bank,启用或禁用 SM3_256 PCR 组,
+Setup,0x1f67a,0x1f67a,688,  Physical Presence Spec Version,物理存在规范版本,
+Setup,0x1f67a,0x1f67a,689,  Select to Tell O.S. to support PPI Spec Version 1.2 or 1.3. Note some HCK tests might not support 1.3.,选择要告知操作系统支持的 PPI 规范版本：1.2 或 1.3。请注意，部分 HCK 测试可能不支持 1.3。,
+Setup,0x1f67a,0x1f67a,690,1.2,1.2,
+Setup,0x1f67a,0x1f67a,691,1.3,1.3,
+Setup,0x1f67a,0x1f67a,692,,,
+Setup,0x1f67a,0x1f67a,693,,,
+Setup,0x1f67a,0x1f67a,694,  Firmware Version:,固件版本：,
+Setup,0x1f67a,0x1f67a,695,  Vendor:,供应商：,
+Setup,0x1f67a,0x1f67a,696,  Disable Block Sid,禁用 Block SID,
+Setup,0x1f67a,0x1f67a,697,  Override to allow SID authentication in TCG Storage device,覆盖默认设置，以允许 TCG 存储设备进行 SID 身份验证,
+Setup,0x1f67a,0x1f67a,698,AMD fTPM configuration,AMD fTPM 配置,
+Setup,0x1f67a,0x1f67a,699,AMD fTPM Settings,AMD fTPM 设置,
+Setup,0x1f67a,0x1f67a,700,AMD fTPM switch,AMD fTPM 切换,
+Setup,0x1f67a,0x1f67a,701,To select.0:AMD CPU fTPM. 1:AMD CPU fTPM Disabled.,选择：0：AMD CPU fTPM；1：禁用 AMD CPU fTPM。,
+Setup,0x1f67a,0x1f67a,702,AMD CPU fTPM Disabled,AMD CPU fTPM 已禁用,
+Setup,0x1f67a,0x1f67a,703,AMD CPU fTPM,AMD CPU fTPM,
+Setup,0x1f67a,0x1f67a,704,AMD CPU HSP,AMD CPU HSP,
+Setup,0x1f67a,0x1f67a,705,Erase fTPM NV for factory reset,恢复出厂设置时擦除 fTPM 非易失性存储,
+Setup,0x1f67a,0x1f67a,706,"When New CPU is installed, Select ""Enabled"" to reset fTPM, if you have BitLocker or encryption-enabled system, the system will not boot without a recovery key. Select ""Disabled"" to keep previous fTPM record and continue system boot, fTPM will NOT be enabled with new CPU unless fTPM is reset (reinitialized), you could swap back to the old CPU to recover TPM related keys and data.",安装新 CPU 后，选择“启用”以重置 fTPM。如果系统启用了 BitLocker 或其他加密功能，没有恢复密钥将无法启动。选择“禁用”可保留以前的 fTPM 记录并继续启动；除非重置（重新初始化）fTPM，否则新 CPU 不会启用 fTPM。你可以换回旧 CPU，以恢复与 TPM 相关的密钥和数据。,
+Setup,0x1f67a,0x1f67a,707,Disabled,已禁用,
+Setup,0x1f67a,0x1f67a,708,Enabled,已启用,
+Setup,0x1f67a,0x1f67a,709,Demo Board,演示板,
+Setup,0x1f67a,0x1f67a,710,Demo Board Parameters,演示板参数,
+Setup,0x1f67a,0x1f67a,711,PCI-E Port,PCIe 端口,
+Setup,0x1f67a,0x1f67a,712,PCI-E Port Parameters,PCIe 端口参数,
+Setup,0x1f67a,0x1f67a,713,PCR7 WA Support,PCR7 WA 支持,
+Setup,0x1f67a,0x1f67a,714,Set PcdAmdPspDmaProtectionStatusTpmMeasurement and PcdAmdPspTsmeStatusTpmMeasurement to false,将 PcdAmdPspDmaProtectionStatusTpmMeasurement 和 PcdAmdPspTsmeStatusTpmMeasurement 设置为 false,
+Setup,0x1f67a,0x1f67a,715,Enable Dual Vga Controllers,启用双显卡控制器,
+Setup,0x1f67a,0x1f67a,716,Enable/Disable Dual Vga Controllers,启用或禁用双显卡控制器,
+Setup,0x1f67a,0x1f67a,717,Onboard PCIE LAN PXE ROM,板载 PCIe LAN PXE ROM,
+Setup,0x1f67a,0x1f67a,718,The Onboard PCIE LAN PXE ROM ,板载 PCIe LAN PXE ROM,
+Setup,0x1f67a,0x1f67a,719,NB Root Port ASPM Mode Control,NB 根端口 ASPM 模式控制,
+Setup,0x1f67a,0x1f67a,720,L0s Entry,进入 L0s,
+Setup,0x1f67a,0x1f67a,721,L1 Entry,进入 L1,
+Setup,0x1f67a,0x1f67a,722,L0s And L1 Entry,进入 L0s 和 L1,
+Setup,0x1f67a,0x1f67a,723,  Hotplug Mode Control,热插拔模式控制,
+Setup,0x1f67a,0x1f67a,724,NB Root Port Hotplug Mode Control,NB 根端口热插拔模式控制,
+Setup,0x1f67a,0x1f67a,725,Hotplug Basic,基本热插拔,
+Setup,0x1f67a,0x1f67a,726,Hotplug Server,服务器热插拔,
+Setup,0x1f67a,0x1f67a,727,Hotplug Enhanced,增强型热插拔,
+Setup,0x1f67a,0x1f67a,728,Hotplug Inboard,板载热插拔,
+Setup,0x1f67a,0x1f67a,729, Pcie Port Control,PCIe 端口控制,
+Setup,0x1f67a,0x1f67a,730,"Disabled: Skip this page setup item, and use the default CRB setting",禁用：跳过此设置项，并使用默认 CRB 设置。,
+Setup,0x1f67a,0x1f67a,731,To select.0:Auto(Depend on Tcg modudle). 1:Disabled fTPM. 2:OnBoard SPI TPM2.0,请选择：0：自动（取决于 TCG 模块）；1：禁用 fTPM；2：板载 SPI TPM 2.0。,
+Setup,0x1f67a,0x1f67a,732,Route to SPI TPM,路由到 SPI TPM,
+Setup,0x1f67a,0x1f67a,733,Device0,设备 0,
+Setup,0x1f67a,0x1f67a,734,"Enable/Disable/Auto, Auto used board default setting",启用/禁用/自动；自动时使用主板默认设置。,
+Setup,0x1f67a,0x1f67a,735,Device1,设备 1,
+Setup,0x1f67a,0x1f67a,736,Device2,设备 2,
+Setup,0x1f67a,0x1f67a,737,Device3,设备 3,
+Setup,0x1f67a,0x1f67a,738,Device4,设备 4,
+Setup,0x1f67a,0x1f67a,739,Device5,设备 5,
+Setup,0x1f67a,0x1f67a,740,Device6,设备 6,
+Setup,0x1f67a,0x1f67a,741,Device7,设备 7,
+Setup,0x1f67a,0x1f67a,742,  ASPM Mode Control(Device0),设备 0 ASPM 模式控制,
+Setup,0x1f67a,0x1f67a,743,  ASPM Mode Control(Device1),设备 1 ASPM 模式控制,
+Setup,0x1f67a,0x1f67a,744,  ASPM Mode Control(Device2),设备 2 ASPM 模式控制,
+Setup,0x1f67a,0x1f67a,745,  ASPM Mode Control(Device3),设备 3 ASPM 模式控制,
+Setup,0x1f67a,0x1f67a,746,  ASPM Mode Control(Device4),设备 4 ASPM 模式控制,
+Setup,0x1f67a,0x1f67a,747,  ASPM Mode Control(Device5),设备 5 ASPM 模式控制,
+Setup,0x1f67a,0x1f67a,748,  ASPM Mode Control(Device6),设备 6 ASPM 模式控制,
+Setup,0x1f67a,0x1f67a,749,  ASPM Mode Control(Device7),设备 7 ASPM 模式控制,
+Setup,0x1f67a,0x1f67a,750,  Hotplug Mode Control(Device0),设备 0 热插拔模式控制,
+Setup,0x1f67a,0x1f67a,751,  Hotplug Mode Control(Device1),设备 1 热插拔模式控制,
+Setup,0x1f67a,0x1f67a,752,  Hotplug Mode Control(Device2),设备 2 热插拔模式控制,
+Setup,0x1f67a,0x1f67a,753,  Hotplug Mode Control(Device3),设备 3 热插拔模式控制,
+Setup,0x1f67a,0x1f67a,754,  Hotplug Mode Control(Device4),设备 4 热插拔模式控制,
+Setup,0x1f67a,0x1f67a,755,  Hotplug Mode Control(Device5),设备 5 热插拔模式控制,
+Setup,0x1f67a,0x1f67a,756,  Hotplug Mode Control(Device6),设备 6 热插拔模式控制,
+Setup,0x1f67a,0x1f67a,757,  Hotplug Mode Control(Device7),设备 7 热插拔模式控制,
+Setup,0x1f67a,0x1f67a,758,Secure Devices ACPI Table,安全设备 ACPI 表,
+Setup,0x1f67a,0x1f67a,759,SDEV ACPI,SDEV ACPI,
+Setup,0x1f67a,0x1f67a,760,Enable SDEV ACPI,启用 SDEV ACPI,
+Setup,0x1f67a,0x1f67a,761,SATA Configuration,SATA 设置,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,762,SATA Devices Configuration,SATA 设备设置,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,763,Graphics Configuration,图形显示选项,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,764,Config Graphics Settings.,图形显示选项设置,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,765,Intel(R) Thunderbolt Configuration,Intel(R) Thunderbolt 设置,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,766,SATA Mode Selection,SATA 模式选择,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,767,"Determines how SATA controller(s) operate.
+ 
+[1;31;m[Warning] [;;mSwitching AHCI/ RAID mode may cause the system to malfunction.","用于设置 SATA 控制器的工作方式。
+ 
+[1;31;m[警告] [;;m切换 AHCI/RAID 模式可能导致系统运行异常。",seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,768,AHCI,AHCI 模式,
+Setup,0x1f67a,0x1f67a,769,RAID,RAID 模式,
+Setup,0x1f67a,0x1f67a,770,Serial ATA Port 0,Serial ATA 接口 1,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,771,Empty,空,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,772,Empty,空,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,773,Serial ATA Port 1,Serial ATA 接口 2,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,774,Empty,空,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,775,Empty,空,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,776,Serial ATA Port 2,Serial ATA 接口 3,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,777,Empty,空,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,778,Empty,空,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,779,Serial ATA Port 3,Serial ATA 接口 4,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,780,Empty,空,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,781,Empty,空,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,782,Serial ATA Port 4,Serial ATA 接口 5,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,783,Empty,空,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,784,Empty,空,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,785,Serial ATA Port 5,Serial ATA 接口 6,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,786,Empty,空,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,787,Empty,空,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,788,Empty,空,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,789,Empty,空,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,790,Empty,空,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,791,Empty,空,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,792,Empty,空,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,793,Empty,空,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,794,Serial ATA Port 6,Serial ATA 接口 7,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,795,Empty,空,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,796,Serial ATA Port 7,Serial ATA 接口 8,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,797,Empty,空,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,798,Auto-install app service mechanism,自动安装应用程序服务,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,799,"When disabled, stop system to auto install MyASUS in Windows.",当关闭时，阻止系统自动安装电脑端 MyASUS。,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,800,Toggle On,开启,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,801,Toggle Off,关闭,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,802,Internal Pointing Device,内置指向设备,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,803,Enable/Disable internal touch pad.,开启/关闭内置触摸板。,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,804,Wake On Lid Open,开盖唤醒,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,805,Enable/Disable wake on lid open.,开启 / 关闭开盖唤醒功能。,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,806,Power Off Energy Saving,关机时节能,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,807,"When enabled, the system power consumption can be reduced at power off state.
+The wake up capability might be not workable.","启用后，可在关机状态下降低系统功耗
+唤醒功能可能无法正常运行。",seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,808,Fn Lock Option,Fn 锁定选项,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,809,"If enabled, lets the hot key combination <Fn>+<Esc> toggle the primary behavior of F1-F12, between their standard and secondary functions. If disabled, you cannot dynamically toggle the primary behavior of these keys.",若开启，可通过热键组合 <Fn> + <Esc>，在 F1 - F12 的标准功能与次要功能间切换。若关闭，则您无法动态切换这些键的功能。,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,810,ASUS EZ Flash 3 Utility,华硕 EZ Flash 3 应用程序,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,811,ASUS Firmware Update,华硕固件更新,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,812,"[1;30;mThe option is used to update BIOS. The update will take a few minutes. Please do not turn off your computer during the process to avoid serious problem that system cannot be turned on.
+(Caution! Active updates are possible during the Windows Update process!)
+ 
+If BIOS update fails and the system cannot be turned on, you can press the power button to turn on the system and then press <Ctrl> + <R> continuously to start BIOS Recovery to repair the system by updating BIOS again.","[1;30;m此选项将进行 BIOS 更新，更新需要花费数分钟，过程中请勿关闭电源，避免造成无法开机的严重问题。
+（注意，Windows Update 有可能会进行主动更新！）
+ 
+如 BIOS 更新失败造成无法开机，可在按电源键开机后，同时连按 Ctrl+R 启动 BIOS Recovery 再次更新 BIOS，已修复系统。",seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,813,VBIOS Version,VBIOS 版本,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,814,N/A,不适用,
+Setup,0x1f67a,0x1f67a,815,EC Version,EC 版本,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,816,N/A,不适用,
+Setup,0x1f67a,0x1f67a,817,Version,版本,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,818,System Manufacturer,系统制造商,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,819,N/A,不适用,
+Setup,0x1f67a,0x1f67a,820,Processor Information,处理器信息,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,821,,,
+Setup,0x1f67a,0x1f67a,822,,,
+Setup,0x1f67a,0x1f67a,823,Administrator Password Status,管理员密码状态,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,824,User Password Status,用户密码状态,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,825,INSTALLED,已安装,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,826,NOT INSTALLED,未安装,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,827,Platform Mode,平台模式,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,828,Secure Boot Control,安全启动控制,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,829,Secure Boot Lock Control.,安全启动锁定控制,
+Setup,0x1f67a,0x1f67a,830,"If Secure Boot Lock enable, then ASUS tool can't disable Secure Boot.",若启用安全启动锁定，ASUS 工具将无法禁用安全启动。,
+Setup,0x1f67a,0x1f67a,831,Memory Information,内存信息,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,832,Total Memory,总内存,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,833,N/A,不适用,
+Setup,0x1f67a,0x1f67a,834,System Information,系统信息,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,835,Serial Number,序列号,
+Setup,0x1f67a,0x1f67a,836,N/A,不适用,
+Setup,0x1f67a,0x1f67a,837,MAC Address,MAC 地址,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,838,N/A,无,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,839,Asset Tag,资产标签,
+Setup,0x1f67a,0x1f67a,840,N/A,无,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,841,Launch PXE OpROM policy,启动 PXE 选件 ROM 策略,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,842,Controls the execution of Legacy PXE OpROM,控制传统 PXE 选件 ROM 的执行。,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,843,Empty,空,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,844,Empty,空,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,845,Empty,空,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,846,Empty,空,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,847,HDD Password Status  :,硬盘密码状态,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,848,INSTALLED,已安装,
+Setup,0x1f67a,0x1f67a,849,NOT INSTALLED,未安装,
+Setup,0x1f67a,0x1f67a,850,"Set HDD Master Password. 
+*** Advisable to Power Cycle System after Setting Hard Disk Passwords ***
+Must type with character:
+A-Z, a-z, 0-9","设置硬盘主密码。
+*** 建议设置硬盘密码后彻底断电再重新开机 ***
+密码只能包含以下字符：
+A–Z、a–z、0–9",
+Setup,0x1f67a,0x1f67a,851,"Set HDD User Password. 
+*** Advisable to Power Cycle System after Setting Hard Disk Passwords ***
+Must type with character:
+A-Z, a-z, 0-9","设置硬盘用户密码。
+*** 建议设置硬盘密码后彻底断电再重新开机 ***
+密码只能包含以下字符：
+A–Z、a–z、0–9",
+Setup,0x1f67a,0x1f67a,852,"If ONLY the Administrator's password is set, then this only",若仅设置管理员密码，则此密码仅,
+Setup,0x1f67a,0x1f67a,853,limits access to Setup and is only asked for when entering Setup.,限制对设置程序的访问，并且仅在进入设置程序时询问。,
+Setup,0x1f67a,0x1f67a,854,"If ONLY the User's password is set, then this is a power on",若仅设置用户密码，则该密码为开机密码，,
+Setup,0x1f67a,0x1f67a,855,password and must be entered to boot or enter Setup.,启动系统或进入设置程序时都必须输入该密码。,
+Setup,0x1f67a,0x1f67a,856,In Setup the User will have Administrator rights.,在设置程序中，用户将拥有管理员权限。,
+Setup,0x1f67a,0x1f67a,857,"If ONLY the Administrator's password is set, then this only limits access to Setup and is only asked for when entering Setup.",若仅设置了管理员密码，则仅限制进入设置程序，并且仅在进入设置程序时询问。,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,858,"If ONLY the User's password is set, then this is a power on password and must be entered to boot or enter Setup. 
+In Setup the User will have Administrator rights.","若仅设置了用户密码，则此为开机密码，并且需在启动或进入设置程序时输入此密码。
+在设置程序中，用户将拥有管理员权限。",seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,859,Setup Utility Password,设置应用程序密码,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,860,RST Controlled Disk,由 RST 控制的磁盘,
+Setup,0x1f67a,0x1f67a,861,RST Controlled Disk,由 RST 控制的磁盘,
+Setup,0x1f67a,0x1f67a,862,RST Controlled Disk,由 RST 控制的磁盘,
+Setup,0x1f67a,0x1f67a,863,RST Controlled Disk,由 RST 控制的磁盘,
+Setup,0x1f67a,0x1f67a,864,Empty,空,
+Setup,0x1f67a,0x1f67a,865,Empty,空,
+Setup,0x1f67a,0x1f67a,866,Empty,空,
+Setup,0x1f67a,0x1f67a,867,Empty,空,
+Setup,0x1f67a,0x1f67a,868,Empty,空,
+Setup,0x1f67a,0x1f67a,869,Empty,空,
+Setup,0x1f67a,0x1f67a,870,Empty,空,
+Setup,0x1f67a,0x1f67a,871,Empty,空,
+Setup,0x1f67a,0x1f67a,872,,,
+Setup,0x1f67a,0x1f67a,873,,,
+Setup,0x1f67a,0x1f67a,874,,,
+Setup,0x1f67a,0x1f67a,875,,,
+Setup,0x1f67a,0x1f67a,876,,,
+Setup,0x1f67a,0x1f67a,877,,,
+Setup,0x1f67a,0x1f67a,878,,,
+Setup,0x1f67a,0x1f67a,879,,,
+Setup,0x1f67a,0x1f67a,880,,,
+Setup,0x1f67a,0x1f67a,881,,,
+Setup,0x1f67a,0x1f67a,882,,,
+Setup,0x1f67a,0x1f67a,883,,,
+Setup,0x1f67a,0x1f67a,884,Integrated thunderbolt port 0,集成式 Thunderbolt 端口 0,
+Setup,0x1f67a,0x1f67a,885,Integrated thunderbolt port 1,集成式 Thunderbolt 端口 1,
+Setup,0x1f67a,0x1f67a,886,Integrated thunderbolt port 2,集成式 Thunderbolt 端口 2,
+Setup,0x1f67a,0x1f67a,887,Integrated thunderbolt port 3,集成式 Thunderbolt 端口 3,
+Setup,0x1f67a,0x1f67a,888,Security Level  : ,安全级别：,
+Setup,0x1f67a,0x1f67a,889,Security Level  : ,安全级别：,
+Setup,0x1f67a,0x1f67a,890,Security Level  : ,安全级别：,
+Setup,0x1f67a,0x1f67a,891,Security Level  : ,安全级别：,
+Setup,0x1f67a,0x1f67a,892,N/A,不适用,
+Setup,0x1f67a,0x1f67a,893,N/A,不适用,
+Setup,0x1f67a,0x1f67a,894,N/A,不适用,
+Setup,0x1f67a,0x1f67a,895,N/A,不适用,
+Setup,0x1f67a,0x1f67a,896,Discrete thunderbolt port 0,独立 Thunderbolt 端口 0,
+Setup,0x1f67a,0x1f67a,897,Discrete thunderbolt port 1,独立 Thunderbolt 端口 1,
+Setup,0x1f67a,0x1f67a,898,Discrete thunderbolt port 2,独立 Thunderbolt 端口 2,
+Setup,0x1f67a,0x1f67a,899,Security Level  : ,安全级别：,
+Setup,0x1f67a,0x1f67a,900,Security Level  : ,安全级别：,
+Setup,0x1f67a,0x1f67a,901,Security Level  : ,安全级别：,
+Setup,0x1f67a,0x1f67a,902,N/A,不适用,
+Setup,0x1f67a,0x1f67a,903,N/A,不适用,
+Setup,0x1f67a,0x1f67a,904,N/A,不适用,
+Setup,0x1f67a,0x1f67a,905,GOP Version,GOP 版本,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,906,Serial Number,序列号,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,907,Licenses,授权书,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,908,Licenses for third party resources,第三方软件资源授权书,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,909,License of BIOS Text Fonts,BIOS 文字字体授权书,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,910,Apache License Version 2.0,Apache License 2.0,
+Setup,0x1f67a,0x1f67a,911,Apache License Version 2.0,Apache License 2.0,
+Setup,0x1f67a,0x1f67a,912,Apache License Version 2.0,Apache License 2.0,
+Setup,0x1f67a,0x1f67a,913,"Copyright (C) 2020 The Android Open Source Project 
+ 
+Licensed under the Apache License, Version 2.0 (the ""License""); you may not use this file except in compliance with the License. You may obtain a copy of the License at 
+
+ http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an ""AS IS"" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.
+","版权所有 (C) 2020 Android 开源项目。
+
+本文件依据 Apache License 2.0（“许可证”）授权。除遵守许可证外，不得使用本文件。可通过以下网址获取许可证副本：
+
+http://www.apache.org/licenses/LICENSE-2.0
+
+除非适用法律要求或书面同意，否则依据许可证分发的软件均按“现状”提供，不附带任何明示或默示的担保或条件。有关许可证对该软件使用的具体权限和限制，请参阅许可证。
+",
+Setup,0x1f67a,0x1f67a,914,Network Boot,网络启动,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,915,Enable/Disable UEFI Network Boot,开启/关闭 UEFI 网络启动,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,916,WARNING,警告,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,917,Disabling Hyper-Threading Technology may cause the system to not wake from hibernation. Continue anyway?,关闭超线程技术将可能导致系统无法从休眠中唤醒。是否仍然继续？,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,918,"Disabling Security Device Support will cause the following:
+ 1: Windows BitLocker feature to become invalid.
+2: Win11 installation to be blocked.
+ If you want to use win11 with fTPM disabled, you should disable fTPM after win11 installation is complete.","关闭安全设备支持将会造成以下问题：
+ 1：Windows BitLocker 功能失效。
+ 2：Win11 安装被锁定。
+ 如您想要在 fTPM 关闭状态下使用 Win11，请在 Win11 安装完成后再关闭 fTPM。",seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,919,Make sure that your system's BitLocker is unlocked before disabling Secure Boot Control to prevent the system from locking.,请确保在关闭安全启动控制之前已解锁系统 BitLocker，以防止系统被锁定。,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,920,Please ensure that your BitLocker in OS is unlocked before changing Key Management settings to prevent the system from locking.,请确保在变更密钥管理设置之前已解锁系统 BitLocker，以防止系统被锁定。,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,921,Switch Test Layout,开关测试布局,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,922,Switch Test Layout help,开关测试布局帮助,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,926,I/O Interface Security,I/O 接口安全性,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,927,Disable Input/Output Interfaces to make sure the security,关闭输入/输出接口以确保安全性,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,928,Lock,锁定,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,929,UnLock,解锁,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,930,LAN Network Interface,局域网接口,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,931,"If Locked, LAN Network will be disabled",若锁定，局域网将被禁用,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,932,Wireless Network Interface,无线网络接口,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,933,"If Locked, Wireless Network will be disabled",若锁定，无线网络将被禁用,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,934,BlueTooth,蓝牙,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,935,"If Locked, USB Bluetooth will be disabled",若锁定，USB 蓝牙将被禁用,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,936,HD Audio Interface,HD 音频接口,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,937,"If Locked, HD AUDIO will be disabled",若锁定，HD 音频将会被禁用,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,938,USB Interface Security,USB 接口安全性,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,939,Disable USB Interfaces to make sure the security,关闭 USB 接口以确保安全性,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,940,Card Reader,读卡器,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,941,Card Reader Interface,读卡器接口,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,942,CMOS Camera,CMOS 摄像头,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,943,External Ports,外接接口,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,944,Finger Print,指纹识别,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,945,I/O Interface Security,I/O 接口安全,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,946,"If Locked, all USB device will be disabled",若锁定，所有 USB 设备将被关闭,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,947,"If Locked, Card Reader will be disabled",若锁定，读卡器将被关闭,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,948,"If Locked, LTE will be disabled",若锁定，LTE 将被关闭,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,949,"If Locked, SATA ODD will be disabled",若锁定，SATA ODD 将被关闭,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,950,"If Locked, USB Card Reader will be disabled",若锁定，USB 读卡器将被关闭,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,951,"If Locked, USB CMOS Camera will be disabled",若锁定，USB CMOS 摄像头将被关闭,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,952,"If Locked, USB External Ports will be disabled",若锁定，USB 外接接口将被关闭,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,953,"If Locked, USB Finger Print will be disabled",若锁定，USB 指纹识别将被关闭,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,954,"If Locked, USB Smart Card Reader will be disabled",若锁定，USB 智能读卡器将被关闭,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,955,,若锁定，无线网络和蓝牙将被关闭,IFR 引用；从固件原有 zh-chs 包恢复，en-US 包中无字符串块
+Setup,0x1f67a,0x1f67a,956,LTE,LTE,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,957,SATA ODD Interface,SATA ODD 接口,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,958,Smart Card Reader,智能读卡器,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,961,USB Interface,USB 接口,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,962,USB Interface Security,USB 接口安全,seeded from firmware zh-chs package
+Setup,0x1f67a,0x1f67a,963,,无线网络和蓝牙接口,IFR 引用；从固件原有 zh-chs 包恢复，en-US 包中无字符串块
+Setup,0x1f67a,0x1f67a,964,LAN and Card Reader Interface,LAN 和读卡器接口,
+Setup,0x1f67a,0x1f67a,965,"If Locked, LAN and Card Reader Interface will be disabled",若处于锁定状态，LAN 和读卡器接口将被禁用。,
+Setup,0x1f67a,0x1f67a,966, ,,
+Setup,0x1f67a,0x1f67a,967,Realtek Wifi,Realtek Wi-Fi,
+Setup,0x1f67a,0x1f67a,968,Realtek Wifi,Realtek Wi-Fi,
+Setup,0x1f67a,0x1f67a,969,Realtek WRDS Package,Realtek WRDS 程序包,
+Setup,0x1f67a,0x1f67a,970, WiFi SAR,Wi-Fi SAR,
+Setup,0x1f67a,0x1f67a,971, Enable/Disable WiFi SAR Tx Power Limit; DISABLE - Device ignores WiFi SAR Configuration Table; ENABLE - Device uses WiFi SAR Configuration Table,启用或禁用 Wi-Fi SAR 发射功率限制；禁用时，设备忽略 Wi-Fi SAR 配置表；启用时，设备使用 Wi-Fi SAR 配置表。,
+Setup,0x1f67a,0x1f67a,972, WiFi SAR Tuning,Wi-Fi SAR 调整,
+Setup,0x1f67a,0x1f67a,973,Use the TX Power Limit values below in BIOS setup when Enabled or the values will be ignored when Disabled,启用时，请在 BIOS 设置中使用下方的发射功率限制值；禁用时，这些值将被忽略。,
+Setup,0x1f67a,0x1f67a,974, Defines the WiFi SAR Tx Power Limit - 8bit unsigned with 5bit integer and 3bit fractional. 0x00 = 0b00000000 = 0.125dB; 0xFF = 0b11111111 = 31.875dB. Each step is equivalent to 0.125dB,定义 Wi-Fi SAR 发射功率限制值：8 位无符号数，其中整数部分为 5 位、小数部分为 3 位。0x00 = 0b00000000 = 0.125 dB；0xFF = 0b11111111 = 31.875 dB。每级步进为 0.125 dB。,
+Setup,0x1f67a,0x1f67a,975, SAR 2400 MHz Chain A,SAR 2400 MHz A 链,
+Setup,0x1f67a,0x1f67a,976, SAR 5150-5350 MHz Chain A,SAR 5150–5350 MHz A 链,
+Setup,0x1f67a,0x1f67a,977, SAR 5350-5470 MHz Chain A,SAR 5350–5470 MHz A 链,
+Setup,0x1f67a,0x1f67a,978, SAR 5470-5725 MHz Chain A,SAR 5470–5725 MHz A 链,
+Setup,0x1f67a,0x1f67a,979, SAR 5725-5950 MHz Chain A,SAR 5725–5950 MHz A 链,
+Setup,0x1f67a,0x1f67a,980, SAR 2400 MHz Chain B,SAR 2400 MHz B 链,
+Setup,0x1f67a,0x1f67a,981, SAR 5150-5350 MHz Chain B,SAR 5150–5350 MHz B 链,
+Setup,0x1f67a,0x1f67a,982, SAR 5350-5470 MHz Chain B,SAR 5350–5470 MHz B 链,
+Setup,0x1f67a,0x1f67a,983, SAR 5470-5725 MHz Chain B,SAR 5470–5725 MHz B 链,
+Setup,0x1f67a,0x1f67a,984, SAR 5725-5950 MHz Chain B,SAR 5725–5950 MHz B 链,
+Setup,0x1f67a,0x1f67a,985, SAR 2400 MHz Set2 Chain A,SAR 2400 MHz 第 2 组 A 链,
+Setup,0x1f67a,0x1f67a,986, SAR 5150-5350 MHz Set2 Chain A,SAR 5150–5350 MHz 第 2 组 A 链,
+Setup,0x1f67a,0x1f67a,987, SAR 5350-5470 MHz Set2 Chain A,SAR 5350–5470 MHz 第 2 组 A 链,
+Setup,0x1f67a,0x1f67a,988, SAR 5470-5725 MHz Set2 Chain A,SAR 5470–5725 MHz 第 2 组 A 链,
+Setup,0x1f67a,0x1f67a,989, SAR 5725-5950 MHz Set2 Chain A,SAR 5725–5950 MHz 第 2 组 A 链,
+Setup,0x1f67a,0x1f67a,990, SAR 2400 MHz Set2 Chain B,SAR 2400 MHz 第 2 组 B 链,
+Setup,0x1f67a,0x1f67a,991, SAR 5150-5350 MHz Set2 Chain B,SAR 5150–5350 MHz 第 2 组 B 链,
+Setup,0x1f67a,0x1f67a,992, SAR 5350-5470 MHz Set2 Chain B,SAR 5350–5470 MHz 第 2 组 B 链,
+Setup,0x1f67a,0x1f67a,993, SAR 5470-5725 MHz Set2 Chain B,SAR 5470–5725 MHz 第 2 组 B 链,
+Setup,0x1f67a,0x1f67a,994, SAR 5725-5950 MHz Set2 Chain B,SAR 5725–5950 MHz 第 2 组 B 链,
+Setup,0x1f67a,0x1f67a,995, SAR 2400 MHz Set3 Chain A,SAR 2400 MHz 第 3 组 A 链,
+Setup,0x1f67a,0x1f67a,996, SAR 5150-5350 MHz Set3 Chain A,SAR 5150–5350 MHz 第 3 组 A 链,
+Setup,0x1f67a,0x1f67a,997, SAR 5350-5470 MHz Set3 Chain A,SAR 5350–5470 MHz 第 3 组 A 链,
+Setup,0x1f67a,0x1f67a,998, SAR 5470-5725 MHz Set3 Chain A,SAR 5470–5725 MHz 第 3 组 A 链,
+Setup,0x1f67a,0x1f67a,999, SAR 5725-5950 MHz Set3 Chain A,SAR 5725–5950 MHz 第 3 组 A 链,
+Setup,0x1f67a,0x1f67a,1000, SAR 2400 MHz Set3 Chain B,SAR 2400 MHz 第 3 组 B 链,
+Setup,0x1f67a,0x1f67a,1001, SAR 5150-5350 MHz Set3 Chain B,SAR 5150–5350 MHz 第 3 组 B 链,
+Setup,0x1f67a,0x1f67a,1002, SAR 5350-5470 MHz Set3 Chain B,SAR 5350–5470 MHz 第 3 组 B 链,
+Setup,0x1f67a,0x1f67a,1003, SAR 5470-5725 MHz Set3 Chain B,SAR 5470–5725 MHz 第 3 组 B 链,
+Setup,0x1f67a,0x1f67a,1004, SAR 5725-5950 MHz Set3 Chain B,SAR 5725–5950 MHz 第 3 组 B 链,
+Setup,0x1f67a,0x1f67a,1005, SAR 2400 MHz Set4 Chain A,SAR 2400 MHz 第 4 组 A 链,
+Setup,0x1f67a,0x1f67a,1006, SAR 5150-5350 MHz Set4 Chain A,SAR 5150–5350 MHz 第 4 组 A 链,
+Setup,0x1f67a,0x1f67a,1007, SAR 5350-5470 MHz Set4 Chain A,SAR 5350–5470 MHz 第 4 组 A 链,
+Setup,0x1f67a,0x1f67a,1008, SAR 5470-5725 MHz Set4 Chain A,SAR 5470–5725 MHz 第 4 组 A 链,
+Setup,0x1f67a,0x1f67a,1009, SAR 5725-5950 MHz Set4 Chain A,SAR 5725–5950 MHz 第 4 组 A 链,
+Setup,0x1f67a,0x1f67a,1010, SAR 2400 MHz Set4 Chain B,SAR 2400 MHz 第 4 组 B 链,
+Setup,0x1f67a,0x1f67a,1011, SAR 5150-5350 MHz Set4 Chain B,SAR 5150–5350 MHz 第 4 组 B 链,
+Setup,0x1f67a,0x1f67a,1012, SAR 5350-5470 MHz Set4 Chain B,SAR 5350–5470 MHz 第 4 组 B 链,
+Setup,0x1f67a,0x1f67a,1013, SAR 5470-5725 MHz Set4 Chain B,SAR 5470–5725 MHz 第 4 组 B 链,
+Setup,0x1f67a,0x1f67a,1014, SAR 5725-5950 MHz Set4 Chain B,SAR 5725–5950 MHz 第 4 组 B 链,
+Setup,0x1f67a,0x1f67a,1015,Realtek RWGS Package,Realtek RWGS 程序包,
+Setup,0x1f67a,0x1f67a,1016, WiFi Geo-SAR,Wi-Fi Geo-SAR,
+Setup,0x1f67a,0x1f67a,1017, Enable/Disable WiFi Geo-SAR Tx Power Limit; DISABLE - Device ignores WiFi Geograhpic SAR Configuration Table; ENABLE - Device uses WiFi Geograhpic SAR Configuration Table,启用或禁用 Wi-Fi Geo-SAR 发射功率限制；禁用时，设备忽略 Wi-Fi 地理区域 SAR 配置表；启用时，设备使用该配置表。,
+Setup,0x1f67a,0x1f67a,1018, Defines the WiFi SAR Tx Power Limit according to current regulation determined by location information.,根据位置信息确定的当前法规，定义 Wi-Fi SAR 发射功率限制。,
+Setup,0x1f67a,0x1f67a,1019, Defines the WiFi SAR Tx Power Limit Delta Value according to current regulation determined by location information.,根据位置信息确定的当前法规，定义 Wi-Fi SAR 发射功率限制偏移值。,
+Setup,0x1f67a,0x1f67a,1020, 2400 MHz Max SAR Tx Power Limit(FCC),2400 MHz FCC 最大 SAR 发射功率限制,
+Setup,0x1f67a,0x1f67a,1021, 2400 MHz SAR Tx Power Limit Delta Value(FCC),2400 MHz FCC SAR 发射功率限制偏移值,
+Setup,0x1f67a,0x1f67a,1022, 5000 MHz Max SAR Tx Power Limit(FCC),5000 MHz FCC 最大 SAR 发射功率限制,
+Setup,0x1f67a,0x1f67a,1023, 5000 MHz SAR Tx Power Limit Delta Value(FCC),5000 MHz FCC SAR 发射功率限制偏移值,
+Setup,0x1f67a,0x1f67a,1024, 2400 MHz Max SAR Tx Power Limit(CE),2400 MHz CE 最大 SAR 发射功率限制,
+Setup,0x1f67a,0x1f67a,1025, 2400 MHz SAR Tx Power Limit Delta Value(CE),2400 MHz CE SAR 发射功率限制偏移值,
+Setup,0x1f67a,0x1f67a,1026, 5000 MHz Max SAR Tx Power Limit(CE),5000 MHz CE 最大 SAR 发射功率限制,
+Setup,0x1f67a,0x1f67a,1027, 5000 MHz SAR Tx Power Limit Delta Value(CE),5000 MHz CE SAR 发射功率限制偏移值,
+Setup,0x1f67a,0x1f67a,1028, 2400 MHz Max SAR Tx Power Limit(MKK),2400 MHz MKK 最大 SAR 发射功率限制,
+Setup,0x1f67a,0x1f67a,1029, 2400 MHz SAR Tx Power Limit Delta Value(MKK),2400 MHz MKK SAR 发射功率限制偏移值,
+Setup,0x1f67a,0x1f67a,1030, 5000 MHz Max SAR Tx Power Limit(MKK),5000 MHz MKK 最大 SAR 发射功率限制,
+Setup,0x1f67a,0x1f67a,1031, 5000 MHz SAR Tx Power Limit Delta Value(MKK),5000 MHz MKK SAR 发射功率限制偏移值,
+Setup,0x1f67a,0x1f67a,1032, 2400 MHz Max SAR Tx Power Limit(IC),2400 MHz IC 最大 SAR 发射功率限制,
+Setup,0x1f67a,0x1f67a,1033, 2400 MHz SAR Tx Power Limit Delta Value(IC),2400 MHz IC SAR 发射功率限制偏移值,
+Setup,0x1f67a,0x1f67a,1034, 5000 MHz Max SAR Tx Power Limit(IC),5000 MHz IC 最大 SAR 发射功率限制,
+Setup,0x1f67a,0x1f67a,1035, 5000 MHz SAR Tx Power Limit Delta Value(IC),5000 MHz IC SAR 发射功率限制偏移值,
+Setup,0x1f67a,0x1f67a,1036, 2400 MHz Max SAR Tx Power Limit(KCC),2400 MHz KCC 最大 SAR 发射功率限制,
+Setup,0x1f67a,0x1f67a,1037, 2400 MHz SAR Tx Power Limit Delta Value(KCC),2400 MHz KCC SAR 发射功率限制偏移值,
+Setup,0x1f67a,0x1f67a,1038, 5000 MHz Max SAR Tx Power Limit(KCC),5000 MHz KCC 最大 SAR 发射功率限制,
+Setup,0x1f67a,0x1f67a,1039, 5000 MHz SAR Tx Power Limit Delta Value(KCC),5000 MHz KCC SAR 发射功率限制偏移值,
+Setup,0x1f67a,0x1f67a,1040, 2400 MHz Max SAR Tx Power Limit(WW),2400 MHz WW 最大 SAR 发射功率限制,
+Setup,0x1f67a,0x1f67a,1041, 2400 MHz SAR Tx Power Limit Delta Value(WW),2400 MHz WW SAR 发射功率限制偏移值,
+Setup,0x1f67a,0x1f67a,1042, 5000 MHz Max SAR Tx Power Limit(WW),5000 MHz WW 最大 SAR 发射功率限制,
+Setup,0x1f67a,0x1f67a,1043, 5000 MHz SAR Tx Power Limit Delta Value(WW),5000 MHz WW SAR 发射功率限制偏移值,
+Setup,0x1f67a,0x1f67a,1044,Intel Wlan SAR Configuration,Intel WLAN SAR 配置,
+Setup,0x1f67a,0x1f67a,1045,Intel Wlan Configuration Setting,Intel WLAN 配置设置,
+Setup,0x1f67a,0x1f67a,1046,WRDS Package,WRDS 程序包,
+Setup,0x1f67a,0x1f67a,1047, WiFi SAR,Wi-Fi SAR,
+Setup,0x1f67a,0x1f67a,1048,Enable/Disable WiFi SAR Tx Power Limit; DISABLE - Device ignores WiFi SAR Configuration Table; ENABLE - Device uses WiFi SAR Configuration Table,启用或禁用 Wi-Fi SAR 发射功率限制；禁用时，设备忽略 Wi-Fi SAR 配置表；启用时，设备使用 Wi-Fi SAR 配置表。,
+Setup,0x1f67a,0x1f67a,1049,Intel WiFi SAR Tuning,Intel Wi-Fi SAR 调整,
+Setup,0x1f67a,0x1f67a,1050,Use the TX Power Limit values below in BIOS setup when Enabled or the values will be ignored when Disabled,启用时，请在 BIOS 设置中使用下方的发射功率限制值；禁用时，这些值将被忽略。,
+Setup,0x1f67a,0x1f67a,1051, SAR 2400 MHz Set1 Chain A,SAR 2400 MHz 第 1 组 A 链,
+Setup,0x1f67a,0x1f67a,1052, SAR 5150-5350 MHz Set1 Chain A,SAR 5150–5350 MHz 第 1 组 A 链,
+Setup,0x1f67a,0x1f67a,1053, SAR 5350-5470 MHz Set1 Chain A,SAR 5350–5470 MHz 第 1 组 A 链,
+Setup,0x1f67a,0x1f67a,1054, SAR 5470-5725 MHz Set1 Chain A,SAR 5470–5725 MHz 第 1 组 A 链,
+Setup,0x1f67a,0x1f67a,1055, SAR 5725-5950 MHz Set1 Chain A,SAR 5725–5950 MHz 第 1 组 A 链,
+Setup,0x1f67a,0x1f67a,1056, SAR 2400 MHz Set1 Chain B,SAR 2400 MHz 第 1 组 B 链,
+Setup,0x1f67a,0x1f67a,1057, SAR 5150-5350 MHz Set1 Chain B,SAR 5150–5350 MHz 第 1 组 B 链,
+Setup,0x1f67a,0x1f67a,1058, SAR 5350-5470 MHz Set1 Chain B,SAR 5350–5470 MHz 第 1 组 B 链,
+Setup,0x1f67a,0x1f67a,1059, SAR 5470-5725 MHz Set1 Chain B,SAR 5470–5725 MHz 第 1 组 B 链,
+Setup,0x1f67a,0x1f67a,1060, SAR 5725-5950 MHz Set1 Chain B,SAR 5725–5950 MHz 第 1 组 B 链,
+Setup,0x1f67a,0x1f67a,1061,Defines the WiFi SAR Tx Power Limit - 8bit unsigned with 5bit integer and 3bit fractional. 0x00 = 0b00000000 = 0.125dB; 0xFF = 0b11111111 = 31.875dB. Each step is equivalent to 0.125dB,定义 Wi-Fi SAR 发射功率限制值：8 位无符号数，其中整数部分为 5 位、小数部分为 3 位。0x00 = 0b00000000 = 0.125 dB；0xFF = 0b11111111 = 31.875 dB。每级步进为 0.125 dB。,
+Setup,0x1f67a,0x1f67a,1062,EWRD Package,EWRD 程序包,
+Setup,0x1f67a,0x1f67a,1063, WiFi Dynamic SAR,Wi-Fi 动态 SAR,
+Setup,0x1f67a,0x1f67a,1064,Enable/Disable WiFi Dynamic SAR Tx Power Limit which shell be set dynamically accorting to the Proximity Sensor,启用或禁用 Wi-Fi 动态 SAR 发射功率限制；该限制将根据距离传感器数据动态设置。,
+Setup,0x1f67a,0x1f67a,1065,Extended SAR Range Sets,扩展 SAR 范围组,
+Setup,0x1f67a,0x1f67a,1066,"Defines the WiFi SAR Sets that can be used to set the power limts dynamically based on the Proximity Sensor,Set 1 is always present if Wifi SAR enabled and Set 2-3 are additinoal sets",定义可根据距离传感器动态设置功率限制时使用的 Wi-Fi SAR 组。启用 Wi-Fi SAR 时始终包含第 1 组；第 2 至第 4 组为附加组。,
+Setup,0x1f67a,0x1f67a,1067,No Additional sets,无附加组,
+Setup,0x1f67a,0x1f67a,1068,Set 1,第 1 组,
+Setup,0x1f67a,0x1f67a,1069,Set 2,第 2 组,
+Setup,0x1f67a,0x1f67a,1070,Set 3,第 3 组,
+Setup,0x1f67a,0x1f67a,1071,Set 4,第 4 组,
+Setup,0x1f67a,0x1f67a,1072,Default OTP table,默认 OTP 表,
+Setup,0x1f67a,0x1f67a,1073,Antenna A Current Set,天线 A 当前组,
+Setup,0x1f67a,0x1f67a,1074,Antenna B Current Set,天线 B 当前组,
+Setup,0x1f67a,0x1f67a,1075,Current Set to be used 0 :Default OTP table 1-3 SAR Sets ,要使用的当前组：0 表示默认 OTP 表；1–3 表示 SAR 组。,
+Setup,0x1f67a,0x1f67a,1076, SAR 2400 MHz Set2 Chain A,SAR 2400 MHz 第 2 组 A 链,
+Setup,0x1f67a,0x1f67a,1077, SAR 5150-5350 MHz Set2 Chain A,SAR 5150–5350 MHz 第 2 组 A 链,
+Setup,0x1f67a,0x1f67a,1078, SAR 5350-5470 MHz Set2 Chain A,SAR 5350–5470 MHz 第 2 组 A 链,
+Setup,0x1f67a,0x1f67a,1079, SAR 5470-5725 MHz Set2 Chain A,SAR 5470–5725 MHz 第 2 组 A 链,
+Setup,0x1f67a,0x1f67a,1080, SAR 5725-5950 MHz Set2 Chain A,SAR 5725–5950 MHz 第 2 组 A 链,
+Setup,0x1f67a,0x1f67a,1081, SAR 2400 MHz Set2 Chain B,SAR 2400 MHz 第 2 组 B 链,
+Setup,0x1f67a,0x1f67a,1082, SAR 5150-5350 MHz Set2 Chain B,SAR 5150–5350 MHz 第 2 组 B 链,
+Setup,0x1f67a,0x1f67a,1083, SAR 5350-5470 MHz Set2 Chain B,SAR 5350–5470 MHz 第 2 组 B 链,
+Setup,0x1f67a,0x1f67a,1084, SAR 5470-5725 MHz Set2 Chain B,SAR 5470–5725 MHz 第 2 组 B 链,
+Setup,0x1f67a,0x1f67a,1085, SAR 5725-5950 MHz Set2 Chain B,SAR 5725–5950 MHz 第 2 组 B 链,
+Setup,0x1f67a,0x1f67a,1086, SAR 2400 MHz Set3 Chain A,SAR 2400 MHz 第 3 组 A 链,
+Setup,0x1f67a,0x1f67a,1087, SAR 5150-5350 MHz Set3 Chain A,SAR 5150–5350 MHz 第 3 组 A 链,
+Setup,0x1f67a,0x1f67a,1088, SAR 5350-5470 MHz Set3 Chain A,SAR 5350–5470 MHz 第 3 组 A 链,
+Setup,0x1f67a,0x1f67a,1089, SAR 5470-5725 MHz Set3 Chain A,SAR 5470–5725 MHz 第 3 组 A 链,
+Setup,0x1f67a,0x1f67a,1090, SAR 5725-5950 MHz Set3 Chain A,SAR 5725–5950 MHz 第 3 组 A 链,
+Setup,0x1f67a,0x1f67a,1091, SAR 2400 MHz Set3 Chain B,SAR 2400 MHz 第 3 组 B 链,
+Setup,0x1f67a,0x1f67a,1092, SAR 5150-5350 MHz Set3 Chain B,SAR 5150–5350 MHz 第 3 组 B 链,
+Setup,0x1f67a,0x1f67a,1093, SAR 5350-5470 MHz Set3 Chain B,SAR 5350–5470 MHz 第 3 组 B 链,
+Setup,0x1f67a,0x1f67a,1094, SAR 5470-5725 MHz Set3 Chain B,SAR 5470–5725 MHz 第 3 组 B 链,
+Setup,0x1f67a,0x1f67a,1095, SAR 5725-5950 MHz Set3 Chain B,SAR 5725–5950 MHz 第 3 组 B 链,
+Setup,0x1f67a,0x1f67a,1096, SAR 2400 MHz Set4 Chain A,SAR 2400 MHz 第 4 组 A 链,
+Setup,0x1f67a,0x1f67a,1097, SAR 5150-5350 MHz Set4 Chain A,SAR 5150–5350 MHz 第 4 组 A 链,
+Setup,0x1f67a,0x1f67a,1098, SAR 5350-5470 MHz Set4 Chain A,SAR 5350–5470 MHz 第 4 组 A 链,
+Setup,0x1f67a,0x1f67a,1099, SAR 5470-5725 MHz Set4 Chain A,SAR 5470–5725 MHz 第 4 组 A 链,
+Setup,0x1f67a,0x1f67a,1100, SAR 5725-5950 MHz Set4 Chain A,SAR 5725–5950 MHz 第 4 组 A 链,
+Setup,0x1f67a,0x1f67a,1101, SAR 2400 MHz Set4 Chain B,SAR 2400 MHz 第 4 组 B 链,
+Setup,0x1f67a,0x1f67a,1102, SAR 5150-5350 MHz Set4 Chain B,SAR 5150–5350 MHz 第 4 组 B 链,
+Setup,0x1f67a,0x1f67a,1103, SAR 5350-5470 MHz Set4 Chain B,SAR 5350–5470 MHz 第 4 组 B 链,
+Setup,0x1f67a,0x1f67a,1104, SAR 5470-5725 MHz Set4 Chain B,SAR 5470–5725 MHz 第 4 组 B 链,
+Setup,0x1f67a,0x1f67a,1105, SAR 5725-5950 MHz Set4 Chain B,SAR 5725–5950 MHz 第 4 组 B 链,
+Setup,0x1f67a,0x1f67a,1106,WGDS Package,WGDS 程序包,
+Setup,0x1f67a,0x1f67a,1107,Defines the WiFi SAR Delta Value to be applied - 8bit unsigned with 5bit integer and 3bit fractional. 0x00 = 0b00000000 = 0.125dB; 0xFF = 0b11111111 = 31.875dB. Each step is equivalent to 0.125dB,定义要应用的 Wi-Fi SAR 偏移值：8 位无符号数，其中整数部分为 5 位、小数部分为 3 位。0x00 = 0b00000000 = 0.125 dB；0xFF = 0b11111111 = 31.875 dB。每级步进为 0.125 dB。,
+Setup,0x1f67a,0x1f67a,1108, SAR 2400 MHz Max Allowed for Group 1 (FCC),2400 MHz 第 1 组（FCC）最大允许 SAR 功率,
+Setup,0x1f67a,0x1f67a,1109, SAR 2400 MHz Chain A Offset for Group 1 (FCC),2400 MHz 第 1 组（FCC）A 链偏移值,
+Setup,0x1f67a,0x1f67a,1110, SAR 2400 MHz Chain B Offset for Group 1 (FCC),2400 MHz 第 1 组（FCC）B 链偏移值,
+Setup,0x1f67a,0x1f67a,1111, SAR 5200 MHz Max Allowed for Group 1 (FCC),5200 MHz 第 1 组（FCC）最大允许 SAR 功率,
+Setup,0x1f67a,0x1f67a,1112, SAR 5200 MHz Chain A Offset for Group 1 (FCC),5200 MHz 第 1 组（FCC）A 链偏移值,
+Setup,0x1f67a,0x1f67a,1113, SAR 5200 MHz Chain B Offset for Group 1 (FCC),5200 MHz 第 1 组（FCC）B 链偏移值,
+Setup,0x1f67a,0x1f67a,1114, SAR 2400 MHz Max Allowed for Group 2 (EU Japan),2400 MHz 第 2 组（欧盟/日本）最大允许 SAR 功率,
+Setup,0x1f67a,0x1f67a,1115, SAR 2400 MHz Chain A Offset for Group 2 (EU Japan),2400 MHz 第 2 组（欧盟/日本）A 链偏移值,
+Setup,0x1f67a,0x1f67a,1116, SAR 2400 MHz Chain B Offset for Group 2 (EU Japan),2400 MHz 第 2 组（欧盟/日本）B 链偏移值,
+Setup,0x1f67a,0x1f67a,1117, SAR 5200 MHz Max Allowed for Group 2 (EU Japan),5200 MHz 第 2 组（欧盟/日本）最大允许 SAR 功率,
+Setup,0x1f67a,0x1f67a,1118, SAR 5200 MHz Chain A Offset for Group 2 (EU Japan),5200 MHz 第 2 组（欧盟/日本）A 链偏移值,
+Setup,0x1f67a,0x1f67a,1119, SAR 5200 MHz Chain B Offset for Group 2 (EU Japan),5200 MHz 第 2 组（欧盟/日本）B 链偏移值,
+Setup,0x1f67a,0x1f67a,1120, SAR 2400 MHz Max Allowed for Group 3 (ROW),2400 MHz 第 3 组（其他地区）最大允许 SAR 功率,
+Setup,0x1f67a,0x1f67a,1121, SAR 2400 MHz Chain A Offset for Group 3 (ROW),2400 MHz 第 3 组（其他地区）A 链偏移值,
+Setup,0x1f67a,0x1f67a,1122, SAR 2400 MHz Chain B Offset for Group 3 (ROW),2400 MHz 第 3 组（其他地区）B 链偏移值,
+Setup,0x1f67a,0x1f67a,1123, SAR 5200 MHz Max Allowed for Group 3 (ROW),5200 MHz 第 3 组（其他地区）最大允许 SAR 功率,
+Setup,0x1f67a,0x1f67a,1124, SAR 5200 MHz Chain A Offset for Group 3 (ROW),5200 MHz 第 3 组（其他地区）A 链偏移值,
+Setup,0x1f67a,0x1f67a,1125, SAR 5200 MHz Chain B Offset for Group 3 (ROW),5200 MHz 第 3 组（其他地区）B 链偏移值,
+Setup,0x1f67a,0x1f67a,1126,Bluetooth SAR,蓝牙 SAR,
+Setup,0x1f67a,0x1f67a,1127,"Define the mode of SAR control to be used.
+
+Disabled: Tx power shall be mandated by device NVM
+
+Enabled: Tx power shall be the minimum between BIOS SAR table and BT Device NVM (either Module or Platform)","定义要使用的 SAR 控制模式。
+
+禁用：发射功率由设备 NVM 规定。
+
+启用：发射功率取 BIOS SAR 表与蓝牙设备 NVM（模块或平台）规定值中的较小值。",
+Setup,0x1f67a,0x1f67a,1128, Bluetooth SAR BR ,蓝牙 SAR BR,
+Setup,0x1f67a,0x1f67a,1129,Defines the SAR power restriction for BR Modulation,定义 BR 调制方式的 SAR 功率限制。,
+Setup,0x1f67a,0x1f67a,1130, Bluetooth SAR EDR2 ,蓝牙 SAR EDR2,
+Setup,0x1f67a,0x1f67a,1131,Defines the SAR power restriction for EDR2 Modulation,定义 EDR2 调制方式的 SAR 功率限制。,
+Setup,0x1f67a,0x1f67a,1132, Bluetooth SAR EDR3 ,蓝牙 SAR EDR3,
+Setup,0x1f67a,0x1f67a,1133,Defines the SAR power restriction for EDR3 Modulation,定义 EDR3 调制方式的 SAR 功率限制。,
+Setup,0x1f67a,0x1f67a,1134, Bluetooth SAR LE ,蓝牙 SAR LE,
+Setup,0x1f67a,0x1f67a,1135,Defines the SAR power restriction for LE Modulation,定义 LE 调制方式的 SAR 功率限制。,
+Setup,0x1f67a,0x1f67a,1136, Bluetooth SAR LE 2Mhz,蓝牙 SAR LE 2Mhz,
+Setup,0x1f67a,0x1f67a,1137,Defines the SAR power restriction for LE 2Mhz Modulation,定义 LE 2Mhz 调制方式的 SAR 功率限制。,
+Setup,0x1f67a,0x1f67a,1138, Bluetooth SAR LE LR,蓝牙 SAR LE LR,
+Setup,0x1f67a,0x1f67a,1139,Defines the SAR power restriction for LE LR Modulation,定义 LE LR 调制方式的 SAR 功率限制。,
+Setup,0x1f67a,0x1f67a,1140,Mtk Wifi,MediaTek Wi-Fi,
+Setup,0x1f67a,0x1f67a,1141,Mtk Wifi,MediaTek Wi-Fi,
+Setup,0x1f67a,0x1f67a,1142,Mtk WRDS Package,MediaTek WRDS 程序包,
+Setup,0x1f67a,0x1f67a,1143,Use WIFI MTK MULTI SAR,使用 MediaTek Wi-Fi 多组 SAR,
+Setup,0x1f67a,0x1f67a,1144,Use WIFI MTK MULTI SAR help,使用 MediaTek Wi-Fi 多组 SAR 设置,
+Setup,0x1f67a,0x1f67a,1145,,,
+Setup,0x1f67a,0x1f67a,1146,,,
+Setup,0x1f67a,0x1f67a,1147, WiFi SAR,Wi-Fi SAR,
+Setup,0x1f67a,0x1f67a,1148,Enable/Disable WiFi SAR Tx Power Limit; DISABLE - Device ignores WiFi SAR Configuration Table; ENABLE - Device uses WiFi SAR Configuration Table,启用或禁用 Wi-Fi SAR 发射功率限制；禁用时，设备忽略 Wi-Fi SAR 配置表；启用时，设备使用 Wi-Fi SAR 配置表。,
+Setup,0x1f67a,0x1f67a,1149,Disabled,已禁用,
+Setup,0x1f67a,0x1f67a,1150,SISO Max Tx Power,SISO 最大 TX 功率,
+Setup,0x1f67a,0x1f67a,1151,Max Tx Power,最大 TX 功率,
+Setup,0x1f67a,0x1f67a,1152,Number of SAR table,SAR 表数量,
+Setup,0x1f67a,0x1f67a,1153,Determine the number of MTK Dynamic SAR table. The Max number is 2.,设置 MediaTek 动态 SAR 表的数量，最多为 2。,
+Setup,0x1f67a,0x1f67a,1154,1,1,
+Setup,0x1f67a,0x1f67a,1155,2,2,
+Setup,0x1f67a,0x1f67a,1156,"TX power value, steps in 0.5dBm",TX 功率值，步进为 0.5 dBm,
+Setup,0x1f67a,0x1f67a,1157,Type of SAR table,SAR 表类型,
+Setup,0x1f67a,0x1f67a,1158,Determine the Type of MTK Dynamic SAR table.,设置 MediaTek 动态 SAR 表的类型。,
+Setup,0x1f67a,0x1f67a,1159,Claimshell,翻盖式,
+Setup,0x1f67a,0x1f67a,1160,Tablet,平板模式,
+Setup,0x1f67a,0x1f67a,1161, Device mode 1 2.4G TX power,设备模式 1：2.4G 发射功率,
+Setup,0x1f67a,0x1f67a,1162, Device mode 1 5G (5150~5350) TX power,设备模式 1：5G (5150～5350) 发射功率,
+Setup,0x1f67a,0x1f67a,1163, Device mode 1 5G (5350~5470) TX power,设备模式 1：5G (5350～5470) 发射功率,
+Setup,0x1f67a,0x1f67a,1164, Device mode 1 5G (5470~5725) TX power,设备模式 1：5G (5470～5725) 发射功率,
+Setup,0x1f67a,0x1f67a,1165, Device mode 1 5G (5725~5950) TX power,设备模式 1：5G (5725～5950) 发射功率,
+Setup,0x1f67a,0x1f67a,1166, Device mode 1 6G 5945~6165 MHz TX power,设备模式 1：6G 5945～6165 MHz 发射功率,
+Setup,0x1f67a,0x1f67a,1167, Device mode 1 6G 6165~6405 MHz TX power,设备模式 1：6G 6165～6405 MHz 发射功率,
+Setup,0x1f67a,0x1f67a,1168, Device mode 1 6G 6405~6525 MHz TX power,设备模式 1：6G 6405～6525 MHz 发射功率,
+Setup,0x1f67a,0x1f67a,1169, Device mode 1 6G 6525~6705 MHz TX power,设备模式 1：6G 6525～6705 MHz 发射功率,
+Setup,0x1f67a,0x1f67a,1170, Device mode 1 6G 6705~6865 MHz TX power,设备模式 1：6G 6705～6865 MHz 发射功率,
+Setup,0x1f67a,0x1f67a,1171, Device mode 1 6G 6865~7105 MHz TX power,设备模式 1：6G 6865～7105 MHz 发射功率,
+Setup,0x1f67a,0x1f67a,1172, Device mode 2 2.4G TX power,设备模式 2：2.4G 发射功率,
+Setup,0x1f67a,0x1f67a,1173, Device mode 2 5G (5150~5350) TX power,设备模式 2：5G (5150～5350) 发射功率,
+Setup,0x1f67a,0x1f67a,1174, Device mode 2 5G (5350~5470) TX power,设备模式 2：5G (5350～5470) 发射功率,
+Setup,0x1f67a,0x1f67a,1175, Device mode 2 5G (5470~5725) TX power,设备模式 2：5G (5470～5725) 发射功率,
+Setup,0x1f67a,0x1f67a,1176, Device mode 2 5G (5725~5950) TX power,设备模式 2：5G (5725～5950) 发射功率,
+Setup,0x1f67a,0x1f67a,1177, Device mode 2 6G 5945~6165 MHz TX power,设备模式 2：6G 5945～6165 MHz 发射功率,
+Setup,0x1f67a,0x1f67a,1178, Device mode 2 6G 6165~6405 MHz TX power,设备模式 2：6G 6165～6405 MHz 发射功率,
+Setup,0x1f67a,0x1f67a,1179, Device mode 2 6G 6405~6525 MHz TX power,设备模式 2：6G 6405～6525 MHz 发射功率,
+Setup,0x1f67a,0x1f67a,1180, Device mode 2 6G 6525~6705 MHz TX power,设备模式 2：6G 6525～6705 MHz 发射功率,
+Setup,0x1f67a,0x1f67a,1181, Device mode 2 6G 6705~6865 MHz TX power,设备模式 2：6G 6705～6865 MHz 发射功率,
+Setup,0x1f67a,0x1f67a,1182, Device mode 2 6G 6865~7105 MHz TX power,设备模式 2：6G 6865～7105 MHz 发射功率,
+Setup,0x1f67a,0x1f67a,1183,Get the Geo Power Table,获取地理区域功率表,
+Setup,0x1f67a,0x1f67a,1184,Version,版本,
+Setup,0x1f67a,0x1f67a,1185,"Default Value is 0x01.
+ Ver1:FCC, CE, WW
+ Ver2:FCC, CE, KCC, JP, WW
+ Ver3: FCC, CE, AU, WW","默认值为 0x01。
+版本 1：FCC、CE、WW
+版本 2：FCC、CE、KCC、JP、WW
+版本 3：FCC、CE、AU、WW",
+Setup,0x1f67a,0x1f67a,1186,Ver1,版本 1,
+Setup,0x1f67a,0x1f67a,1187,Ver2,版本 2,
+Setup,0x1f67a,0x1f67a,1188,Ver3,版本 3,
+Setup,0x1f67a,0x1f67a,1189,Number of GEO table,地理区域表数量,
+Setup,0x1f67a,0x1f67a,1190,Determine the number of MTK GEO SAR table. The Max number is 3.,设置 MediaTek 地理区域 SAR 表的数量，最多为 3。,
+Setup,0x1f67a,0x1f67a,1191,0,0,
+Setup,0x1f67a,0x1f67a,1192,1,1,
+Setup,0x1f67a,0x1f67a,1193,2,2,
+Setup,0x1f67a,0x1f67a,1194,3,3,
+Setup,0x1f67a,0x1f67a,1195,4,4,
+Setup,0x1f67a,0x1f67a,1196,5,5,
+Setup,0x1f67a,0x1f67a,1197,Type of GEO SAR table 1.,地理区域 SAR 表 1 类型,
+Setup,0x1f67a,0x1f67a,1198,Type of GEO SAR table 2.,地理区域 SAR 表 2 类型,
+Setup,0x1f67a,0x1f67a,1199,Type of GEO SAR table 3.,地理区域 SAR 表 3 类型,
+Setup,0x1f67a,0x1f67a,1200,Type of GEO SAR table 4.,地理区域 SAR 表 4 类型,
+Setup,0x1f67a,0x1f67a,1201,Type of GEO SAR table 5.,地理区域 SAR 表 5 类型,
+Setup,0x1f67a,0x1f67a,1202,Determine the Type of MTK GEO SAR table.,设置 MediaTek 地理区域 SAR 表的类型。,
+Setup,0x1f67a,0x1f67a,1203,FCC,FCC,
+Setup,0x1f67a,0x1f67a,1204,CE,CE,
+Setup,0x1f67a,0x1f67a,1205,Other Regions,其他地区,
+Setup,0x1f67a,0x1f67a,1206,FCC,FCC,
+Setup,0x1f67a,0x1f67a,1207,"CE(KCC,JP)",CE（KCC、JP）,
+Setup,0x1f67a,0x1f67a,1208,Other Regions,其他地区,
+Setup,0x1f67a,0x1f67a,1209,FCC,FCC,
+Setup,0x1f67a,0x1f67a,1210,CE,CE,
+Setup,0x1f67a,0x1f67a,1211,KCC,KCC,
+Setup,0x1f67a,0x1f67a,1212,JP,JP,
+Setup,0x1f67a,0x1f67a,1213,Other Regions,其他地区,
+Setup,0x1f67a,0x1f67a,1214,FCC,FCC,
+Setup,0x1f67a,0x1f67a,1215,CE,CE,
+Setup,0x1f67a,0x1f67a,1216,AU,AU,
+Setup,0x1f67a,0x1f67a,1217,Other Regions,其他地区,
+Setup,0x1f67a,0x1f67a,1218, Table 1 2.4G Limit TX Power,表 1：2.4G 发射功率上限,
+Setup,0x1f67a,0x1f67a,1219, Table 1 2.4G Offset,表 1：2.4G 偏移值,
+Setup,0x1f67a,0x1f67a,1220, Table 1 5G Limit TX Power,表 1：5G 发射功率上限,
+Setup,0x1f67a,0x1f67a,1221, Table 1 5G Offset,表 1：5G 偏移值,
+Setup,0x1f67a,0x1f67a,1222,Table 1 6G Limit TX Power,表 1：6G 发射功率上限,
+Setup,0x1f67a,0x1f67a,1223,Table 1 6G Offset,表 1：6G 偏移值,
+Setup,0x1f67a,0x1f67a,1224, Table 2 2.4G Limit TX Power,表 2：2.4G 发射功率上限,
+Setup,0x1f67a,0x1f67a,1225, Table 2 2.4G Offset,表 2：2.4G 偏移值,
+Setup,0x1f67a,0x1f67a,1226, Table 2 5G Limit TX Power,表 2：5G 发射功率上限,
+Setup,0x1f67a,0x1f67a,1227, Table 2 5G Offset,表 2：5G 偏移值,
+Setup,0x1f67a,0x1f67a,1228,Table 2 6G Limit TX Power,表 2：6G 发射功率上限,
+Setup,0x1f67a,0x1f67a,1229,Table 2 6G Offset,表 2：6G 偏移值,
+Setup,0x1f67a,0x1f67a,1230, Table 3 2.4G Limit TX Power,表 3：2.4G 发射功率上限,
+Setup,0x1f67a,0x1f67a,1231, Table 3 2.4G Offset,表 3：2.4G 偏移值,
+Setup,0x1f67a,0x1f67a,1232, Table 3 5G Limit TX Power,表 3：5G 发射功率上限,
+Setup,0x1f67a,0x1f67a,1233, Table 3 5G Offset,表 3：5G 偏移值,
+Setup,0x1f67a,0x1f67a,1234,Table 3 6G Limit TX Power,表 3：6G 发射功率上限,
+Setup,0x1f67a,0x1f67a,1235,Table 3 6G Offset,表 3：6G 偏移值,
+Setup,0x1f67a,0x1f67a,1236,Table 4 2.4G Limit TX Power,表 4：2.4G 发射功率上限,
+Setup,0x1f67a,0x1f67a,1237,Table 4 2.4G Offset,表 4：2.4G 偏移值,
+Setup,0x1f67a,0x1f67a,1238,Table 4 5G Limit TX Power,表 4：5G 发射功率上限,
+Setup,0x1f67a,0x1f67a,1239,Table 4 5G Offset,表 4：5G 偏移值,
+Setup,0x1f67a,0x1f67a,1240,Table 4 6G Limit TX Power,表 4：6G 发射功率上限,
+Setup,0x1f67a,0x1f67a,1241,Table 4 6G Offset,表 4：6G 偏移值,
+Setup,0x1f67a,0x1f67a,1242,Table 5 2.4G Limit TX Power,表 5：2.4G 发射功率上限,
+Setup,0x1f67a,0x1f67a,1243,Table 5 2.4G Offset,表 5：2.4G 偏移值,
+Setup,0x1f67a,0x1f67a,1244,Table 5 5G Limit TX Power,表 5：5G 发射功率上限,
+Setup,0x1f67a,0x1f67a,1245,Table 5 5G Offset,表 5：5G 偏移值,
+Setup,0x1f67a,0x1f67a,1246,Table 5 6G Limit TX Power,表 5：6G 发射功率上限,
+Setup,0x1f67a,0x1f67a,1247,Table 5 6G Offset,表 5：6G 偏移值,
+Setup,0x1f67a,0x1f67a,1248,Get Supported 6G Country List,获取支持的 6G 国家/地区列表,
+Setup,0x1f67a,0x1f67a,1249,Version,版本,
+Setup,0x1f67a,0x1f67a,1250,Default Value is 0x01.,默认值为 0x01。,
+Setup,0x1f67a,0x1f67a,1251,Support 6G Setting,6G 支持设置,
+Setup,0x1f67a,0x1f67a,1252,"0x00: Force disable 6G.
+0x01: Enable 6G if driver and BIOS both support this country.
+0x02: Supporting 6G depends on driver setting.","0x00：强制禁用 6G。
+0x01：如果驱动程序和 BIOS 均支持所在国家/地区，则启用 6G。
+0x02：是否支持 6G 取决于驱动程序设置。",
+Setup,0x1f67a,0x1f67a,1253,0x00,0x00,
+Setup,0x1f67a,0x1f67a,1254,0x01,0x01,
+Setup,0x1f67a,0x1f67a,1255,0x02,0x02,
+Setup,0x1f67a,0x1f67a,1256,Country List 01,国家/地区列表 01,
+Setup,0x1f67a,0x1f67a,1257,Country List 02,国家/地区列表 02,
+Setup,0x1f67a,0x1f67a,1258,Country List 03,国家/地区列表 03,
+Setup,0x1f67a,0x1f67a,1259,Country List 04,国家/地区列表 04,
+Setup,0x1f67a,0x1f67a,1260,Country List 05,国家/地区列表 05,
+Setup,0x1f67a,0x1f67a,1261,Country List 06,国家/地区列表 06,
+Setup,0x1f67a,0x1f67a,1262,Default:0 Does not support 6G in any country.,默认值：0，表示任何国家/地区均不支持 6G。,
+Setup,0x1f67a,0x1f67a,1263,Get Country Code setting (Optional),获取国家/地区代码设置（可选）,
+Setup,0x1f67a,0x1f67a,1264,Country Force,强制国家/地区,
+Setup,0x1f67a,0x1f67a,1265,Country Force,强制国家/地区,
+Setup,0x1f67a,0x1f67a,1266,Can be changed,可更改,
+Setup,0x1f67a,0x1f67a,1267,Cannot be changed,不可更改,
+Setup,0x1f67a,0x1f67a,1268,Country Code 05h,国家/地区代码 05h,
+Setup,0x1f67a,0x1f67a,1269,Country Code 06h,国家/地区代码 06h,
+Setup,0x1f67a,0x1f67a,1270,Country Code,国家/地区代码,
+Setup,0x1f67a,0x1f67a,10006,,主菜单,IFR 引用；Form 10006 标题引用字符串 ID 8（Main）

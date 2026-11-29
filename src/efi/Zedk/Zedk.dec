@@ -1,0 +1,14 @@
+[Defines]
+  DEC_SPECIFICATION = 0x00010005
+  PACKAGE_NAME = Zedk
+  PACKAGE_GUID = 96a1d1b8-b61a-4bdf-91fd-05ddaa54db85
+  PACKAGE_VERSION = 0.2
+
+[Includes]
+  Include
+
+[LibraryClasses]
+  ZedkLocalizationLib|Include/Library/ZedkLocalizationLib.h
+
+[Protocols]
+  gZedkSessionProtocolGuid = { 0x7b578388, 0xa58f, 0x4f96, { 0xb9, 0x0d, 0xa3, 0x7f, 0xf2, 0xa4, 0xc7, 0x11 } }

@@ -1,128 +1,45 @@
 #!/bin/bash
-#
-# Builds some edk2 code
 # Copyright 2026 Christian Kohlschuetter
-#
-
-cd $(dirname $0)/..
-
+set -euo pipefail
+cd "$(dirname "$0")/.."
 baseDir=$(pwd)
-set -e
-
-clean=0
-while [[ 1 ]]; do
-case $1 in
-  -c)
-    clean=1
-    shift
-    ;;
-  -C)
-    clean=0
-    shift
-    ;;
-  --)
-    break
-    ;;
-  -*)
-    echo "Unknown option: $1" >&2
-    exit 1
-    ;;
-  *)
-    break
+profile=$1
+shift
+case $profile in
+  main) edkDir=$baseDir/dependencies/edk2 ;;
+  display) edkDir=$baseDir/worktrees/edk2-stable202508 ;;
+  *) echo 'Usage: build.sh main|display [module ...]' >&2; exit 1 ;;
 esac
-done
-
-sourceDateEpoch=$(git log -1 --format=%ct)
-
-cd worktrees/current
-edkDir=$(pwd)
-sourceDateEpochEdk=$(git log -1 --format=%ct)
-
-if [[ $sourceDateEpochEdk -gt $sourceDateEpoch ]]; then
-  sourceDateEpoch=$sourceDateEpochEdk
-fi
-
-export SOURCE_DATE_EPOCH=$sourceDateEpoch
-
-tag=$(git describe --tags --dirty)
-targetDir=${baseDir}/target/build/${tag}
-
-printf "Writing files to: $targetDir\n\n"
+targetDir=$baseDir/target/build/$profile
 mkdir -p "$targetDir"
-
-(
-  cd ${baseDir}/target/build
-  rm -f current
-  ln -sf ${tag} current
-)
-
-export WORKSPACE=
-export EDK_TOOLS_PATH=
-export CONF_PATH=
-
-if [[ $# -eq 0 ]]; then
-  targets=(
-    # Serial port console drivers
-    MdeModulePkg/Bus/Pci/PciSioSerialDxe
-    MdeModulePkg/Universal/Console/TerminalDxe
-
-    # Setup  related components
-    MdeModulePkg/Universal/DisplayEngineDxe
-    MdeModulePkg/Universal/SetupBrowserDxe
-    MdeModulePkg/Application/UiApp
-  
-    # uefishell
-    ShellPkg/Application/Shell
-  )
-else
-  targets=$@
-fi
-
-shift $#
+targets=("$@")
+set --
+export SOURCE_DATE_EPOCH=$(git -C "$baseDir" log -1 --format=%ct)
+cd "$edkDir"
+unset WORKSPACE EDK_TOOLS_PATH CONF_PATH
+set +u
 . ./edksetup.sh
-
-export PACKAGES_PATH=$(pwd):${baseDir}/src/efi
-
-if [[ $(uname -m) != "x86_64" ]]; then
-  echo "Non-x64 platform detected; enabling crosscompiler"
+set -u
+export PACKAGES_PATH=$edkDir:$baseDir/src/efi
+if [[ $(uname -m) != x86_64 ]]; then
   export GCC5_BIN=x86_64-elf-
 fi
-
-echo Targets: ${targets[@]}
-
-set -e
-for target in ${targets[@]}; do
-  printf "\n"
-  printf "====================================================================================\n"
-
-  pkg=${target%%/*}
+if [[ ${#targets[@]} == 0 ]]; then
+  targets=(MdeModulePkg/Bus/Pci/PciSioSerialDxe MdeModulePkg/Universal/Console/TerminalDxe MdeModulePkg/Universal/SetupBrowserDxe MdeModulePkg/Application/UiApp ShellPkg/Application/Shell Edk2PlatformDrivers/FtdiUsbSerialDxe)
+fi
+for target in "${targets[@]}"; do
+  package=${target%%/*}
   name=${target##*/}
-
-  pkgDsc="${pkg}/${pkg}.dsc"
-  modDsc="${target}/${name}.inf"
-
-  baseName=$(grep -m 1 BASE_NAME "$modDsc" | tr '\r' '\n')
-  baseName=( ${baseName##*= } )
-  [[ -z "$baseName" ]] && baseName=${name}
-
-  printf "*** Building $target\n"
-  if [[ $clean -eq 1 ]]; then
-    build -p ${pkgDsc} -m ${modDsc} -a X64 -t GCC5 -b RELEASE clean
+  inf=$target/$name.inf
+  if [[ -f $baseDir/src/efi/$inf ]]; then
+    infPath=$baseDir/src/efi/$inf
+  else
+    infPath=$edkDir/$inf
   fi
-  build -p ${pkgDsc} -m ${modDsc} -a X64 -t GCC5 -b RELEASE
-
-  buildName=${pkg%%Pkg}
-
-  case "$baseName" in
-    Shell)
-      efiName="Shell_EA4BB293-2D7F-4456-A681-1F22F42CD0BC"
-      targetName="Shell"
-      ;;
-    *)
-      efiName=${baseName}
-      targetName=${efiName}
-      ;;
-  esac  
-
-  cp -av "${edkDir}/Build/${buildName}/RELEASE_GCC5/X64/${efiName}.efi" "${targetDir}/${targetName}.efi"
+  baseName=$(sed -n 's/^[[:space:]]*BASE_NAME[[:space:]]*=[[:space:]]*//p' "$infPath" | head -n1 | tr -d '\r')
+  build -p "$package/$package.dsc" -m "$inf" -a X64 -t GCC5 -b RELEASE -n 2
+  buildName=${package%Pkg}
+  artifact=$baseName
+  [[ $baseName != Shell ]] || artifact=Shell_EA4BB293-2D7F-4456-A681-1F22F42CD0BC
+  cp "Build/$buildName/RELEASE_GCC5/X64/$artifact.efi" "$targetDir/$baseName.efi"
 done

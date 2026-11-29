@@ -1,0 +1,134 @@
+﻿module,source_package,target_package,string_id,source_text,translation,note
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,1,English,中文 (简体),seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,2,TYPE A,A 型,translated
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,3,USB,USB,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,4,No device detected,未检测到设备,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,5,No Storage Device Present,无存储设备,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,6,TYPE A,A 型,translated
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,7,TYPE A,A 型,translated
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,8,TYPE A,A 型,translated
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,9,TYPE A,A 型,translated
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,10,TYPE A,A 型,translated
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,11,1,1,translated
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,12,2,2,translated
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,13,3,3,translated
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,14,4,4,translated
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,15,5,5,translated
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,16,1,1,translated
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,17,2,2,translated
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,18,3,3,translated
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,19,4,4,translated
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,20,5,5,translated
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,21,6,6,translated
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,22,7,7,translated
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,23,8,8,translated
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,24,9,9,translated
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,25,Confirm,确认,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,26,Cancel [Esc],取消 [Esc],seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,27,Save & Reset,储存并重新启动,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,28,Save configuration and reset?,储存配置并重新启动吗?,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,29,Load Optimized Defaults,载入最优化默认值,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,30,Load Optimized Defaults?,载入最佳化预设值吗?,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,31,Exit Without Saving,保存与退出,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,32,Quit without saving?,确定要不保存并退出吗？,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,33,,,
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,34,No Connected,无连接,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,35,No Connected,无连接,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,36,Connected,连接,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,37,Select a Wi-Fi network,选择一个 Wi-Fi 网络,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,38,Connecting to a Wi-Fi network...,连接至一个 Wi-Fi 网络…,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,39,MyASUS,MyASUS,translated
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,40,in,版,translated
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,41,UEFI,UEFI,translated
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,42,Project Hint,项目提示,translated
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,43,0000/00/00 00:00:00,0000/00/00 00:00:00,translated
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,44,,,
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,45,,,
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,46,System Date & Time setting,系统日期 & 时间设置,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,47,Use the arrow keys to navigate through the items and fill in the date/time settings.,使用方向键浏览项目并填写日期 / 时间设置。,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,48,ERROR,错误,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,49,Invalid Input Range,不在有效输入范围内,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,50,Year,年,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,51,Month,月,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,52,Date,日期,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,53,Hour,小时,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,54,Minute,分,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,55,Second,秒,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,56,Save,保存,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,57,:,：,translated
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,58,/,／,translated
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,59,Dashboard,仪表板,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,60,"System 
+Diagnostics","系统 
+诊断",translated
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,61,"Cloud 
+Recovery","云端 
+恢复",translated
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,62,"Permission 
+Settings","权限 
+设置",translated
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,63,FAQ,问答,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,64,"Save & Reset 
+[F10]","储存并
+重新启动 [F10]",seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,65,Family Name,姓氏,translated
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,66,,,
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,67,,,
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,68,,,
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,69,System Information,系统信息,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,70,CPU,CPU,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,71,GPU,GPU,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,72,Fans,风扇,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,73,Temperature & Fan,温度与风扇,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,74,Temperature,温度,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,75,Fan,风扇,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,76,Storage,硬盘,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,77,Memory,内存,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,78,Battery,电池,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,79,AC Mode,交流电模式,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,80,DC Mode,直流电模式,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,81,Display,显示器,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,82,Resolution,分辨率,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,83,,,
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,84,,,
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,85,Input/Output Lock,输入 / 输出锁,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,86,LAN Network,LAN 网络,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,87,Wireless Network,无线网络,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,88,Wireless Network & Bluetooth,无线网络与蓝牙,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,89,Card Reader,读卡机,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,90,HD Audio,高保真音频,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,91,USB External Port,USB 外部接口,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,92,Bluetooth,蓝牙,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,93,Camera,相机,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,94,Fingerprint,指纹扫描仪,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,95,LTE,LTE,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,96,Boot Priority,启动优先顺序,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,97,USB External Port,USB 外部接口,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,98,Asset Information,资产信息,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,99,Type here,在此处输入,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,100,Test Mode,测试模式,translated
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,101,Advanced Settings [F7],进阶设置 [F7],seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,102,Language,语言,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,103,English,英语,translated
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,104,Español,西班牙语,translated
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,105,Deutsch,德语,translated
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,106,Français,法语,translated
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,107,简体中文,简体中文,translated
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,108,繁體中文,繁體中文,translated
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,109,Pyccкий,俄语,translated
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,110,한국어,韩语,translated
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,111,Українська,乌克兰语,translated
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,112,日本語,日语,translated
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,113,Português,葡萄牙语,translated
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,114,Hot Keys,快捷键,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,115,Switch Tab,切换标签,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,116,Select Item,选择项目,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,117,Select,选择,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,118,Change Option,更改选项,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,119,Change Item,更改项目,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,120,Hot Keys,快捷键,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,121,Dashboard/Advanced Settings,仪表板 / 进阶设置,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,122,Optimized Defaults,最优化默认值,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,123,Save & Reset,储存并重新启动,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,124,Exit / Back,离开 / 返回,seeded from zh-chs
+c955e293-3386-4c8b-ae1c-cac8ba3ed221,0x375f8,0x375f8,125,,,

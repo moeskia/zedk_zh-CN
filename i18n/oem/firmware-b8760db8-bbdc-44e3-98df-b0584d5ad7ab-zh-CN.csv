@@ -1,0 +1,26 @@
+﻿module,source_package,target_package,string_id,source_text,translation,note
+b8760db8-bbdc-44e3-98df-b0584d5ad7ab,0x11db8,0x11db8,1,English,中文 (简体),seeded from zh-chs
+b8760db8-bbdc-44e3-98df-b0584d5ad7ab,0x11db8,0x11db8,2,Permission Settings,权限设置,seeded from zh-chs
+b8760db8-bbdc-44e3-98df-b0584d5ad7ab,0x11db8,0x11db8,3,Please select to set password.,请选择以设置密码。,seeded from zh-chs
+b8760db8-bbdc-44e3-98df-b0584d5ad7ab,0x11db8,0x11db8,4,Access Level,访问权限,seeded from zh-chs
+b8760db8-bbdc-44e3-98df-b0584d5ad7ab,0x11db8,0x11db8,5,Create Password,创建密码,seeded from zh-chs
+b8760db8-bbdc-44e3-98df-b0584d5ad7ab,0x11db8,0x11db8,6,Reset Password,重设密码,seeded from zh-chs
+b8760db8-bbdc-44e3-98df-b0584d5ad7ab,0x11db8,0x11db8,7,Clear Old Password,清除旧密码,seeded from zh-chs
+b8760db8-bbdc-44e3-98df-b0584d5ad7ab,0x11db8,0x11db8,8,UEFI,UEFI,seeded from zh-chs
+b8760db8-bbdc-44e3-98df-b0584d5ad7ab,0x11db8,0x11db8,9,Storage Disk,存储硬盘,seeded from zh-chs
+b8760db8-bbdc-44e3-98df-b0584d5ad7ab,0x11db8,0x11db8,10,Password Settings,密码设置,seeded from zh-chs
+b8760db8-bbdc-44e3-98df-b0584d5ad7ab,0x11db8,0x11db8,11,Create New Password,创建新密码,seeded from zh-chs
+b8760db8-bbdc-44e3-98df-b0584d5ad7ab,0x11db8,0x11db8,12,Confirm New Password,确认新密码,seeded from zh-chs
+b8760db8-bbdc-44e3-98df-b0584d5ad7ab,0x11db8,0x11db8,13,Enter Current Password,输入当前密码,seeded from zh-chs
+b8760db8-bbdc-44e3-98df-b0584d5ad7ab,0x11db8,0x11db8,14,Invalid Password,密码无效,seeded from zh-chs
+b8760db8-bbdc-44e3-98df-b0584d5ad7ab,0x11db8,0x11db8,15,Clear Old Password. Continue?,清除旧密码。是否继续？,seeded from zh-chs
+b8760db8-bbdc-44e3-98df-b0584d5ad7ab,0x11db8,0x11db8,16,,,
+b8760db8-bbdc-44e3-98df-b0584d5ad7ab,0x11db8,0x11db8,17,Password saved,密码已存储,seeded from zh-chs
+b8760db8-bbdc-44e3-98df-b0584d5ad7ab,0x11db8,0x11db8,18,Success!,成功！,seeded from zh-chs
+b8760db8-bbdc-44e3-98df-b0584d5ad7ab,0x11db8,0x11db8,19,Confirm,确认,seeded from zh-chs
+b8760db8-bbdc-44e3-98df-b0584d5ad7ab,0x11db8,0x11db8,20,Cancel [Esc],取消 [Esc],seeded from zh-chs
+b8760db8-bbdc-44e3-98df-b0584d5ad7ab,0x11db8,0x11db8,21,Clear Old Password,清除旧密码,seeded from zh-chs
+b8760db8-bbdc-44e3-98df-b0584d5ad7ab,0x11db8,0x11db8,22,Back,返回,seeded from zh-chs
+b8760db8-bbdc-44e3-98df-b0584d5ad7ab,0x11db8,0x11db8,23,Administrator,管理员,seeded from zh-chs
+b8760db8-bbdc-44e3-98df-b0584d5ad7ab,0x11db8,0x11db8,24,User,用户,seeded from zh-chs
+b8760db8-bbdc-44e3-98df-b0584d5ad7ab,0x11db8,0x11db8,25,Advanced Settings [F7],进阶设置 [F7],seeded from zh-chs

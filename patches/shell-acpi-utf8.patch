@@ -1,0 +1,319 @@
+--- a/ShellPkg/Library/UefiShellAcpiViewCommandLib/AcpiParser.c
++++ b/ShellPkg/Library/UefiShellAcpiViewCommandLib/AcpiParser.c
+@@ -13,6 +13,143 @@
+ #include "AcpiParser.h"
+ #include "AcpiView.h"
+ #include "AcpiViewConfig.h"
++
++UINTN
++EFIAPI
++ZedkUtf8ToChar16 (
++  IN CONST CHAR8  *Input,
++  OUT CHAR16      *Output,
++  IN UINTN        OutputSize
++  )
++{
++  UINTN   Count;
++  UINTN   Index;
++  UINTN   Byte;
++  UINTN   Needed;
++  UINT32  CodePoint;
++  UINT8   First;
++  UINT8   Next;
++
++  if ((Output == NULL) || (OutputSize == 0)) {
++    return 0;
++  }
++
++  Count = 0;
++  Index = 0;
++  while ((Input != NULL) && (Input[Index] != '\0') && (Count + 1 < OutputSize)) {
++    First = (UINT8)Input[Index];
++    if (First < 0x80) {
++      CodePoint = First;
++      Needed = 1;
++    } else if ((First & 0xE0) == 0xC0) {
++      CodePoint = First & 0x1F;
++      Needed = 2;
++    } else if ((First & 0xF0) == 0xE0) {
++      CodePoint = First & 0x0F;
++      Needed = 3;
++    } else if ((First & 0xF8) == 0xF0) {
++      CodePoint = First & 0x07;
++      Needed = 4;
++    } else {
++      Output[Count++] = L'?';
++      Index++;
++      continue;
++    }
++
++    for (Byte = 1; Byte < Needed; Byte++) {
++      Next = (UINT8)Input[Index + Byte];
++      if ((Next == 0) || ((Next & 0xC0) != 0x80)) {
++        CodePoint = 0xFFFD;
++        Needed = Byte;
++        break;
++      }
++      CodePoint = (CodePoint << 6) | (Next & 0x3F);
++    }
++
++    if (((Needed == 2) && (CodePoint < 0x80)) ||
++        ((Needed == 3) && (CodePoint < 0x800)) ||
++        ((Needed == 4) && (CodePoint < 0x10000)) ||
++        (CodePoint > 0x10FFFF) || ((CodePoint >= 0xD800) && (CodePoint <= 0xDFFF)))
++    {
++      CodePoint = 0xFFFD;
++    }
++
++    if (CodePoint <= 0xFFFF) {
++      Output[Count++] = (CHAR16)CodePoint;
++    } else if (Count + 2 < OutputSize) {
++      CodePoint -= 0x10000;
++      Output[Count++] = (CHAR16)(0xD800 + (CodePoint >> 10));
++      Output[Count++] = (CHAR16)(0xDC00 + (CodePoint & 0x3FF));
++    } else {
++      break;
++    }
++
++    Index += Needed;
++  }
++
++  Output[Count] = CHAR_NULL;
++  return Count;
++}
++
++VOID
++EFIAPI
++AcpiPrintUtf8 (
++  IN CONST CHAR8  *Text
++  )
++{
++  CHAR16  Unicode[256];
++
++  ZedkUtf8ToChar16 (Text, Unicode, ARRAY_SIZE (Unicode));
++  Print (L"%s", Unicode);
++}
++
++STATIC
++UINTN
++AcpiCharWidth (
++  IN CHAR16  Character
++  )
++{
++  if (((Character >= 0x1100) && (Character <= 0x115F)) ||
++      ((Character >= 0x2E80) && (Character <= 0xA4CF) && (Character != 0x303F)) ||
++      ((Character >= 0xAC00) && (Character <= 0xD7A3)) ||
++      ((Character >= 0xF900) && (Character <= 0xFAFF)) ||
++      ((Character >= 0xFE10) && (Character <= 0xFE19)) ||
++      ((Character >= 0xFE30) && (Character <= 0xFE6F)) ||
++      ((Character >= 0xFF00) && (Character <= 0xFF60)) ||
++      ((Character >= 0xFFE0) && (Character <= 0xFFE6)))
++  {
++    return 2;
++  }
++
++  return 1;
++}
++
++STATIC
++VOID
++AcpiPrintUtf8FieldName (
++  IN CONST CHAR8  *Name,
++  IN UINTN        Indent
++  )
++{
++  CHAR16  Unicode[256];
++  UINTN   Width;
++  UINTN   Index;
++  UINTN   FieldWidth;
++
++  ZedkUtf8ToChar16 (Name, Unicode, ARRAY_SIZE (Unicode));
++  Width = 0;
++  for (Index = 0; Unicode[Index] != CHAR_NULL; Index++) {
++    Width += AcpiCharWidth (Unicode[Index]);
++  }
++
++  Print (L"%*s%s", Indent, L"", Unicode);
++  FieldWidth = (Indent < OUTPUT_FIELD_COLUMN_WIDTH) ? OUTPUT_FIELD_COLUMN_WIDTH - Indent : 1;
++  if (Width < FieldWidth) {
++    Print (L"%*s", FieldWidth - Width, L"");
++  }
++
++  Print (L" :\n");
++}
+ 
+ STATIC UINT32  gIndent;
+ STATIC UINT32  mTableErrorCount;
+@@ -694,12 +831,14 @@
+   UINT32   Offset;
+   BOOLEAN  HighLight;
+   UINTN    OriginalAttribute;
++  CHAR16   UnicodeName[256];
+ 
+   //
+   // set local variables to suppress incorrect compiler/analyzer warnings
+   //
+   OriginalAttribute = 0;
+   Offset            = 0;
++  ZedkUtf8ToChar16 (AsciiName, UnicodeName, ARRAY_SIZE (UnicodeName));
+ 
+   // Increment the Indent
+   gIndent += Indent;
+@@ -718,13 +857,7 @@
+                      );
+     }
+ 
+-    Print (
+-      L"%*a%-*a :\n",
+-      gIndent,
+-      "",
+-      (OUTPUT_FIELD_COLUMN_WIDTH - gIndent),
+-      AsciiName
+-      );
++    AcpiPrintUtf8FieldName (AsciiName, gIndent);
+     if (HighLight) {
+       gST->ConOut->SetAttribute (gST->ConOut, OriginalAttribute);
+     }
+@@ -747,8 +880,8 @@
+     {
+       IncrementErrorCount ();
+       Print (
+-        L"\n错误：%a：%s 偏移不匹配\nCurrentOffset = %d FieldOffset = %d\n",
+-        AsciiName,
++        L"\n错误：%s：%s 偏移不匹配\nCurrentOffset = %d FieldOffset = %d\n",
++        UnicodeName,
+         Parser[Index].NameStr,
+         Offset,
+         Parser[Index].Offset
+@@ -778,8 +911,8 @@
+             break;
+           default:
+             Print (
+-              L"\n错误：%a：CANNOT PARSE THIS FIELD，字段长度 = %d\n",
+-              AsciiName,
++              L"\n错误：%s：CANNOT PARSE THIS FIELD，字段长度 = %d\n",
++              UnicodeName,
+               Parser[Index].Length
+               );
+         } // switch
+@@ -978,6 +1111,7 @@
+   UINT32   Offset;
+   BOOLEAN  HighLight;
+   UINTN    OriginalAttribute;
++  CHAR16   UnicodeName[256];
+ 
+   UINT64  Data;
+   UINT64  BitsData;
+@@ -996,6 +1130,7 @@
+   //
+   OriginalAttribute = 0;
+   Offset            = 0;
++  ZedkUtf8ToChar16 (AsciiName, UnicodeName, ARRAY_SIZE (UnicodeName));
+ 
+   // Increment the Indent
+   gIndent += Indent;
+@@ -1015,13 +1150,7 @@
+                      );
+     }
+ 
+-    Print (
+-      L"%*a%-*a :\n",
+-      gIndent,
+-      "",
+-      (OUTPUT_FIELD_COLUMN_WIDTH - gIndent),
+-      AsciiName
+-      );
++    AcpiPrintUtf8FieldName (AsciiName, gIndent);
+     if (HighLight) {
+       gST->ConOut->SetAttribute (gST->ConOut, OriginalAttribute);
+     }
+@@ -1043,7 +1172,8 @@
+       IncrementErrorCount ();
+       // don't parse the bitfield whose length is zero
+       Print (
+-        L"\n错误：%a：无法解析此字段，字段长度 = %d\n",
++        L"\n错误：%s：无法解析此字段，字段长度 = %d\n",
++        UnicodeName,
+         Parser[Index].Length
+         );
+       continue;
+@@ -1054,8 +1184,8 @@
+     {
+       IncrementErrorCount ();
+       Print (
+-        L"\n错误：%a：%s 偏移不匹配\nCurrentOffset = %d FieldOffset = %d\n",
+-        AsciiName,
++        L"\n错误：%s：%s 偏移不匹配\nCurrentOffset = %d FieldOffset = %d\n",
++        UnicodeName,
+         Parser[Index].NameStr,
+         Offset,
+         Parser[Index].Offset
+@@ -1094,8 +1224,8 @@
+             break;
+           default:
+             Print (
+-              L"\n错误：%a：CANNOT PARSE THIS FIELD，字段长度 = %d\n",
+-              AsciiName,
++              L"\n错误：%s：CANNOT PARSE THIS FIELD，字段长度 = %d\n",
++              UnicodeName,
+               Parser[Index].Length
+               );
+         } // switch
+--- a/ShellPkg/Library/UefiShellAcpiViewCommandLib/AcpiParser.h
++++ b/ShellPkg/Library/UefiShellAcpiViewCommandLib/AcpiParser.h
+@@ -11,6 +11,21 @@
+ #define ACPIPARSER_H_
+ 
+ #define OUTPUT_FIELD_COLUMN_WIDTH  36
++
++UINTN
++EFIAPI
++ZedkUtf8ToChar16 (
++  IN CONST CHAR8  *Input,
++  OUT CHAR16      *Output,
++  IN UINTN        OutputSize
++  );
++
++VOID
++EFIAPI
++AcpiPrintUtf8 (
++  IN CONST CHAR8  *Text
++  );
++
+ 
+ /// The RSDP table signature is "RSD PTR " (8 bytes)
+ /// However The signature for ACPI tables is 4 bytes.
+--- a/ShellPkg/Library/UefiShellAcpiViewCommandLib/Parsers/Rimt/RimtParser.c
++++ b/ShellPkg/Library/UefiShellAcpiViewCommandLib/Parsers/Rimt/RimtParser.c
+@@ -68,7 +68,7 @@
+   UINT32        Length
+   )
+ {
+-  CHAR8  *Str;
++  CONST CHAR8  *Str;
+   UINT8  NodeType;
+ 
+   NodeType = *(UINT8 *)Ptr;
+@@ -82,7 +82,7 @@
+     Str = "未知";
+   }
+ 
+-  AsciiPrint (Str);
++  AcpiPrintUtf8 (Str);
+ }
+ 
+ /**
+@@ -263,10 +263,10 @@
+   CHAR8 *Str;                                                   \
+                                                                 \
+   if ((*(UINT32 *)Ptr & 0x1) == 1)                              \
+-     Str = #Active ;                                            \
++     Str = Active ;                                            \
+   else                                                          \
+-     Str = #Inactive ;                                          \
+-  AsciiPrint (Str);                                             \
++     Str = Inactive ;                                          \
++  AcpiPrintUtf8 (Str);                                             \
+ }                                                               \
+ 
+ 

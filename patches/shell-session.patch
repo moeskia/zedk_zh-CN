@@ -1,0 +1,55 @@
+--- a/ShellPkg/Application/Shell/Shell.c
++++ b/ShellPkg/Application/Shell/Shell.c
+@@ -10,6 +10,26 @@
+ **/
+ 
+ #include "Shell.h"
++#include <Protocol/ZedkSession.h>
++
++STATIC
++VOID
++ZedkCheckSessionExit (
++  VOID
++  )
++{
++  ZEDK_SESSION_PROTOCOL *Session;
++  EFI_STATUS Status;
++
++  Status = gBS->LocateProtocol (&gZedkSessionProtocolGuid, NULL, (VOID **)&Session);
++  if (!EFI_ERROR (Status) && (Session->Revision == ZEDK_SESSION_REVISION) &&
++      Session->Active && (Session->Action != ZedkSessionShell) &&
++      !ShellCommandGetExit ())
++  {
++    ShellCommandRegisterExit (FALSE, 0);
++  }
++}
++
+ 
+ //
+ // Initialize the global structure
+@@ -2677,6 +2697,7 @@
+   }
+ 
+   SHELL_FREE_NON_NULL (CommandWithPath);
++  ZedkCheckSessionExit ();
+ 
+   return (Status);
+ }
+--- a/ShellPkg/Application/Shell/Shell.inf
++++ b/ShellPkg/Application/Shell/Shell.inf
+@@ -44,6 +44,7 @@
+   ConsoleWrappers.h
+ 
+ [Packages]
++  Zedk/Zedk.dec
+   MdePkg/MdePkg.dec
+   ShellPkg/ShellPkg.dec
+   MdeModulePkg/MdeModulePkg.dec
+@@ -73,6 +74,7 @@
+   gShellAliasGuid                                         ## SOMETIMES_PRODUCES ## GUID
+ 
+ [Protocols]
++  gZedkSessionProtocolGuid                               ## SOMETIMES_CONSUMES
+   gEfiShellProtocolGuid                                   ## PRODUCES
+                                                           ## SOMETIMES_CONSUMES
+   gEfiShellParametersProtocolGuid                         ## PRODUCES

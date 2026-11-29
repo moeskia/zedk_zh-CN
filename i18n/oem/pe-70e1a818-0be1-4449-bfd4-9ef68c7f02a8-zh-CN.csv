@@ -1,0 +1,13 @@
+﻿offset,source_text,translation,note
+0xaf78,Flash update completed. Press any key to reset the system,刷写更新完成。按任意键重置系统,fixed-size firmware UI string
+0xaff0,Flash update,刷写更新,fixed-size firmware UI string
+0xb018,Flash update failed to initialize. Press any key to reset system,刷写更新初始化失败。按任意键重置系统,fixed-size firmware UI string
+0xb0a0,ERROR!!!!,错误!!!!,fixed-size firmware UI string
+0xb0b8,Flash update failed. Press any key to reset system,刷写更新失败。按任意键重置系统,fixed-size firmware UI string
+0xb180,Image validation failed,镜像验证失败,fixed-size firmware UI string
+0xb250,Flash Update,刷写更新,fixed-size firmware UI string
+0xb2a8,Caution: A Reset is required to Clear the TPM for Flash Update. Enable Recovery after reset,注意：刷写更新需要重置以清除 TPM。重置后启用恢复。,fixed-size firmware UI string
+0xb128,Platform doesn't support firmware update,平台不支持固件更新,fixed-size firmware UI string
+0xb1b0,Cannot load selected image,无法加载所选映像,fixed-size firmware UI string
+0xba40,FCH NCB Update Progress,FCH NCB 更新进度,fixed-size firmware UI string
+0xba70,PSP NCB Update Progress,PSP NCB 更新进度,fixed-size firmware UI string

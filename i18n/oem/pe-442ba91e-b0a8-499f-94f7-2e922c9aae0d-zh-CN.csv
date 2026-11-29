@@ -1,0 +1,17 @@
+﻿offset,source_text,translation,note
+0x2991c,Press any key to continue,按任意键继续,fixed-size firmware UI string
+0x29b1c,"AOD Core Bit Map information
+","AOD 核心位图信息
+",fixed-size firmware UI string
+0x29cdc,"Bit Map Down Core Discard Changes
+","位图降核并放弃更改
+",fixed-size firmware UI string
+0x29d24,Discard Changes,放弃更改,fixed-size firmware UI string
+0x29d4c,"Bit Map Down Core Apply Changes
+","位图降核并应用更改
+",fixed-size firmware UI string
+0x29d9c,"Check and Apply Changes, need make sure core number equaled in each CCD",检查并应用更改，确保每个 CCD 中的核心数量相同,fixed-size firmware UI string
+0x29e8c,Press any key to continue and then Discard the settings,按任意键继续，然后放弃设置,fixed-size firmware UI string
+0x29efc,!!!ERROR!!!,!!!错误!!!,fixed-size firmware UI string
+0x29f1c,Press any key to continue and Reboot,按任意键继续并重启,fixed-size firmware UI string
+0x29f6c,Save and Apply the settings,保存并应用设置,fixed-size firmware UI string

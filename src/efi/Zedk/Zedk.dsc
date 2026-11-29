@@ -55,6 +55,9 @@
   UefiLib|MdePkg/Library/UefiLib/UefiLib.inf
   UefiRuntimeServicesTableLib|MdePkg/Library/UefiRuntimeServicesTableLib/UefiRuntimeServicesTableLib.inf
   VariablePolicyHelperLib|MdeModulePkg/Library/VariablePolicyHelperLib/VariablePolicyHelperLib.inf
+  ZedkLocalizationLib|Zedk/Localization/ZedkLocalizationLib.inf
 
 [Components]
 Zedk/UnloadUUID/UnloadUUID.inf
+Zedk/ZedkLauncher/ZedkLauncher.inf
+Zedk/OemFormsPreview/OemFormsPreview.inf

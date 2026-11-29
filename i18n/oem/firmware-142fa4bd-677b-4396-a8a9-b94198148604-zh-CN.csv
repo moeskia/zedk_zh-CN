@@ -1,0 +1,29 @@
+﻿module,source_package,target_package,string_id,source_text,translation,note
+142fa4bd-677b-4396-a8a9-b94198148604,0x36958,0x36958,1,English,中文 (简体),seeded from zh-chs
+142fa4bd-677b-4396-a8a9-b94198148604,0x36958,0x36958,2,Advanced Settings,进阶设置,seeded from zh-chs
+142fa4bd-677b-4396-a8a9-b94198148604,0x36958,0x36958,3,Hot Keys,快捷键,seeded from zh-chs
+142fa4bd-677b-4396-a8a9-b94198148604,0x36958,0x36958,4,Enter,Enter,translated
+142fa4bd-677b-4396-a8a9-b94198148604,0x36958,0x36958,5,Tab,Tab,translated
+142fa4bd-677b-4396-a8a9-b94198148604,0x36958,0x36958,6,F1,F1,translated
+142fa4bd-677b-4396-a8a9-b94198148604,0x36958,0x36958,7,F7,F7,translated
+142fa4bd-677b-4396-a8a9-b94198148604,0x36958,0x36958,8,F9,F9,translated
+142fa4bd-677b-4396-a8a9-b94198148604,0x36958,0x36958,9,F10,F10,translated
+142fa4bd-677b-4396-a8a9-b94198148604,0x36958,0x36958,10,ESC,ESC,translated
+142fa4bd-677b-4396-a8a9-b94198148604,0x36958,0x36958,11,Switch Tab,切换标签,seeded from zh-chs
+142fa4bd-677b-4396-a8a9-b94198148604,0x36958,0x36958,12,Select Item,选择项目,seeded from zh-chs
+142fa4bd-677b-4396-a8a9-b94198148604,0x36958,0x36958,13,Select,选择,seeded from zh-chs
+142fa4bd-677b-4396-a8a9-b94198148604,0x36958,0x36958,14,Change Option,更改选项,seeded from zh-chs
+142fa4bd-677b-4396-a8a9-b94198148604,0x36958,0x36958,15,Change Item,更改项目,seeded from zh-chs
+142fa4bd-677b-4396-a8a9-b94198148604,0x36958,0x36958,16,General Help,常规帮助,translated
+142fa4bd-677b-4396-a8a9-b94198148604,0x36958,0x36958,17,Dashboard/Advanced Settings,仪表板/进阶设置,seeded from zh-chs
+142fa4bd-677b-4396-a8a9-b94198148604,0x36958,0x36958,18,Optimized Defaults,最优化默认值,seeded from zh-chs
+142fa4bd-677b-4396-a8a9-b94198148604,0x36958,0x36958,19,Save & Reset,储存并重新启动,seeded from zh-chs
+142fa4bd-677b-4396-a8a9-b94198148604,0x36958,0x36958,20,Exit / Back,离开 / 返回,seeded from zh-chs
+142fa4bd-677b-4396-a8a9-b94198148604,0x36958,0x36958,21,DashBoard [F7],仪表板 [F7],seeded from zh-chs
+142fa4bd-677b-4396-a8a9-b94198148604,0x36958,0x36958,22,FAQ,问答,seeded from zh-chs
+142fa4bd-677b-4396-a8a9-b94198148604,0x36958,0x36958,23,Cloud Recovery,云端还原,seeded from zh-chs
+142fa4bd-677b-4396-a8a9-b94198148604,0x36958,0x36958,24,System is downloading files.,系统正在下载文件。,seeded from zh-chs
+142fa4bd-677b-4396-a8a9-b94198148604,0x36958,0x36958,25,Confirm to continue,确认以继续,seeded from zh-chs
+142fa4bd-677b-4396-a8a9-b94198148604,0x36958,0x36958,26,Network Error,网络错误,seeded from zh-chs
+142fa4bd-677b-4396-a8a9-b94198148604,0x36958,0x36958,27,0%,0%,translated
+142fa4bd-677b-4396-a8a9-b94198148604,0x36958,0x36958,28,OK [Enter],确认 [Enter],seeded from zh-chs

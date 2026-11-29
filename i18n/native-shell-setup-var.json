@@ -1,0 +1,109 @@
+{
+  "target": "setup-var",
+  "source_commit": "f36c98be3b2d8541bfb18800baaa734802fab888",
+  "translation_method": "Machine-assisted translation; frozen offline resources with protected command syntax and format placeholders.",
+  "uni": {},
+  "literals": {
+    "src/args.rs": {
+      "Error while initializing UEFI LoadedImage protocol": "初始化 UEFI LoadedImage 协议时出错",
+      "Error loading options: {e:?}": "加载选项时出错：{e:?}",
+      "Unexpected value: {s}": "意外值：{s}",
+      "Specified number {s} is too large (larger than 64-bit)": "指定的数字 {s} 太大（大于 64 位）",
+      "Error while reading from standard input": "从标准输入读取时出错",
+      "Address definition in {s} cannot contain value write": "{s} 中的地址定义不能包含值写入",
+      "({id})": "({id})",
+      "{var_name}{var_id_str}:0x{var_offset:X}{val_size_str}={value_str}": "{var_name}{var_id_str}:0x{var_offset:X}{val_size_str}={value_str}",
+      "Specified value to write (0x{:0width$X}) is larger than specified size {size} bytes": "指定写入值 (0x{:0width$X}) 大于指定大小 {size} 字节",
+      "Usage:\nsetup_var.efi [-h/--help] [-r/--reboot(=auto)] [--write_on_demand] VALUE_ARG...\n\n-r or --reboot: Reboot (warm reset) the computer after the program successfully finishes.\n--reboot=auto: Reboot only if any value was actually written. This option automatically enables --write_on_demand.\n--write_on_demand: If the value desired to be written is the same with storage, skip the unnecessary write.\n\nVALUE_ARG represents the value needs to be read/written, and can be specified multiple times.\nThe format of VALUE_ARG is: <VAR_NAME>[(VAR_ID)]:<OFFSET>[(VALUE_SIZE)][=VALUE]\n\nVAR_NAME: The name of UEFI variable to be altered, defaults to \"Setup\".\nVAR_ID: Unique id for distinguishing variables with same name, which will be provided by setup_var.efi (when required).\nOFFSET: The offset of value to be altered in the UEFI variable.\nVALUE: The new value to write, capped at 64-bit. If not specified, the value at OFFSET will be read and shown.\nVALUE_SIZE: Bytes of value to write, must be equal or larger than the size of <VALUE>, defaults to 1.\n\nOFFSET, VALUE, VALUE_SIZE and VAR_ID are numbers, and can be specified in hexadecimal with prefix \"0x\", or decimal with no prefixes.\n\nThe program defaults to little endian for values ONLY while operating UEFI variables,\nthough it's recommended to only operate on one byte if you are not sure what this is or means.\n\nExample: .\\setup_var.efi -r CpuSetup:0x10E=0x1A": "用法：\nsetup_var.efi [-h/--help] [-r/--reboot(=自动)] [--write_on_demand] VALUE_ARG...\n\n-r 或 --reboot：程序成功完成后重新启动（热重置）计算机。\n--reboot=auto：仅当实际写入任何值时才重新启动。该选项自动启用 --write_on_demand。\n--write_on_demand：如果要写入的值与存储相同，则跳过不必要的写入。\n\nVALUE_ARG 表示需要读/写的值，可以指定多次。\nVALUE_ARG 的格式为： <VAR_NAME>[(VAR_ID)]:<OFFSET>[(VALUE_SIZE)][=VALUE]\n\nVAR_NAME：要更改的UEFI变量名称，默认为“Setup”。\nVAR_ID：用于区分同名变量的唯一id，由setup_var.efi提供（需要时）。\nOFFSET：UEFI 变量中要更改的值的偏移量。\nVALUE：要写入的新值，上限为 64 位。如果未指定，则将读取并显示 OFFSET 处的值。\nVALUE_SIZE：要写入的值的字节数，必须等于或大于<VALUE>的大小，默认为1。\n\nOFFSET、VALUE、VALUE_SIZE 和 VAR_ID 是数字，可以用带前缀“0x”的十六进制指定，也可以用不带前缀的十进制指定。\n\n程序默认值采用小端字节序ONLY操作时UEFI变量，\n，但如果您不确定这是什么或意味着什么，建议仅对一个字节进行操作。\n\n示例：.\\setup_var.efi -r CpuSetup:0x10E=0x1A",
+      "--help": "--help",
+      "-r=auto": "-r=auto",
+      "--reboot=auto": "--reboot=auto",
+      "--reboot": "--reboot",
+      "--write_on_demand": "--write_on_demand"
+    },
+    "src/input.rs": {
+      "Invalid variant used on into_address_def": "into_address_def 上使用的无效变体",
+      "Invalid variant used on into_value_arg": "into_value_arg 上使用的无效变体",
+      "reboot=auto": "reboot=auto"
+    },
+    "src/main.rs": {
+      "Unexpected error while initializing UEFI services": "初始化 UEFI 服务时出现意外错误",
+      "Error parsing input file:\n{e}": "解析输入文件时出错：\n{e}",
+      "Error parsing arguments:\n{e}": "解析参数时出错：\n{e}",
+      "Error reading variable:\n{e}": "读取变量时出错：\n{e}",
+      "Error writing variable:\n{e}": "写入变量时出错：\n{e}",
+      " # Writing skipped": " # 写入已跳过"
+    },
+    "src/utils.rs": {
+      "Success": "成功",
+      "Unknown error with code {}": "未知错误，代码为 {}",
+      "No variable with specified name found": "未找到指定名称的变量",
+      "Please re-run with variable id as shown in the above table": "请使用变量 id 重新运行，如上表所示",
+      "Unexpected invalid UEFI variable name obtained: {e:?}": "获得意外的无效 UEFI 变量名：{e:?}",
+      "Error while getting size of variable {s}: {st}": "获取变量 {s} 的大小时出错：{st}",
+      "Error while getting content of variable {s}: {st}": "获取变量 {s} 的内容时出错：{st}",
+      "Specified offset 0x{offset:X} and value size 0x{val_size:X} exceeds variable size 0x{size:X}": "指定偏移量 0x{offset:X} 和值大小 0x{val_size:X} 超过变量大小 0x{size:X}",
+      "Error while setting content of variable {s}: {st}": "设置变量 {s} 的内容时出错：{st}",
+      "0x{:0width$X}": "0x{:0width$X}",
+      "Multiple variables with same name detected:": "检测到多个同名变量：",
+      "ID\tVarName\t\t\t\tSize\t": "ID VarName 尺寸\t",
+      "{name}": "{name}",
+      "Invalid bytes in arguments": "参数中的无效字节"
+    }
+  },
+  "docs": {
+    "src/utils.rs": {
+      "    /// The image failed to load.\r\n": "    /// 图像加载失败。\n",
+      "    /// A parameter was incorrect.\r\n": "    /// 参数错误。\n",
+      "    /// The operation is not supported.\r\n": "    /// 不支持该操作。\n",
+      "    /// The buffer was not the proper size for the request.\r\n": "    /// 缓冲区的大小不适合请求。\n",
+      "    /// The buffer is not large enough to hold the requested data.\r\n    /// The required buffer size is returned in the appropriate parameter.\r\n": "    /// 缓冲区不够大，无法容纳请求的数据。所需的缓冲区大小在适当的参数中返回。\n",
+      "    /// There is no data pending upon return.\r\n": "    /// 返回时没有待处理的数据。\n",
+      "    /// The physical device reported an error while attempting the operation.\r\n": "    /// 物理设备在尝试操作时报告错误。\n",
+      "    /// The device cannot be written to.\r\n": "    /// 设备无法写入。\n",
+      "    /// A resource has run out.\r\n": "    /// 资源已耗尽。\n",
+      "    /// An inconstency was detected on the file system.\r\n": "    /// 在文件系统上检测到不一致。\n",
+      "    /// There is no more space on the file system.\r\n": "    /// 文件系统上没有更多空间。\n",
+      "    /// The device does not contain any medium to perform the operation.\r\n": "    /// 该设备不包含任何执行操作的介质。\n",
+      "    /// The medium in the device has changed since the last access.\r\n": "    /// 自上次访问以来设备中的介质已更改。\n",
+      "    /// The item was not found.\r\n": "    /// 未找到该项目。\n",
+      "    /// Access was denied.\r\n": "    /// 访问被拒绝。\n",
+      "    /// The server was not found or did not respond to the request.\r\n": "    /// 找不到服务器或未响应请求。\n",
+      "    /// A mapping to a device does not exist.\r\n": "    /// 到设备的映射不存在。\n",
+      "    /// The timeout time expired.\r\n": "    /// 超时时间已到。\n",
+      "    /// The protocol has not been started.\r\n": "    /// 协议尚未启动。\n",
+      "    /// The protocol has already been started.\r\n": "    /// 协议已启动。\n",
+      "    /// The operation was aborted.\r\n": "    /// 操作被中止。\n",
+      "    /// An ICMP error occurred during the network operation.\r\n": "    /// 网络操作时出现ICMP错误。\n",
+      "    /// A TFTP error occurred during the network operation.\r\n": "    /// 网络操作期间发生TFTP错误。\n",
+      "    /// A protocol error occurred during the network operation.\r\n": "    /// 网络操作时发生协议错误。\n",
+      "    /// The function encountered an internal version that was\r\n    /// incompatible with a version requested by the caller.\r\n": "    /// 该函数遇到与调用者请求的版本不兼容的内部版本。\n",
+      "    /// The function was not performed due to a security violation.\r\n": "    /// 由于安全违规，该功能未执行。\n",
+      "    /// A CRC error was detected.\r\n": "    /// 检测到 CRC 错误。\n",
+      "    /// Beginning or end of media was reached\r\n": "    /// 已到达媒体开头或结尾\n",
+      "    /// The end of the file was reached.\r\n": "    /// 已到达文件末尾。\n",
+      "    /// The language specified was invalid.\r\n": "    /// 指定的语言无效。\n",
+      "    /// The security status of the data is unknown or compromised and\r\n    /// the data must be updated or replaced to restore a valid security status.\r\n": "    /// 数据的安全状态未知或受到损害，必须更新或替换数据以恢复有效的安全状态。\n",
+      "    /// There is an address conflict address allocation\r\n": "    /// 地址分配存在地址冲突\n",
+      "    /// A HTTP error occurred during the network operation.\r\n": "    /// 网络操作期间发生HTTP错误。\n"
+    }
+  },
+  "sha256": {
+    "src/args.rs": "674ef9ee64512ba325bf7238e832e3395b0808f4b9b451350d143df3c8981dfa",
+    "src/input.rs": "70cceaf7d20f6364be363811a1a50e8f867a18a0b6d4902129642f81929af69a",
+    "src/main.rs": "54a2d089a15b3418e1d37c43f2a3279b1218bd6275aa971fe911df124ccdbf6a",
+    "src/utils.rs": "029a9ae9d37007b1f0b12fde859a0aa1abd9ce0e9fefb808434f485d78e3fe05"
+  },
+  "localized_sha256": {
+    "src/args.rs": "f96e672d1f364840fa526fc2f273170215dd8f844f6ea03fdfee3f6e3d882624",
+    "src/input.rs": "106023b4191114dbd1e99cf89f7a8435f3fca0810be2bd0577fdedc2d873c387",
+    "src/main.rs": "7ef8e48533957a050e450ae8fb160199506fd2b19baa22ade93a5b44f6a07463",
+    "src/utils.rs": "ff84a9dfb5adde3790a20c754af51e1735016bed83e4207ebec755a1d22bcd91"
+  },
+  "literal_exemptions": {
+    "src/input.rs": {
+      "reboot": "Command, protocol, identifier, data format, or nonprose label.",
+      "write_on_demand": "Command, protocol, identifier, data format, or nonprose label."
+    }
+  }
+}

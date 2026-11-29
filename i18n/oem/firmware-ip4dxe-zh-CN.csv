@@ -1,0 +1,27 @@
+﻿module,source_package,target_package,string_id,source_text,translation,note
+9FB1A1F3-3B71-4324-B39A-745CBB015FFF,0xe57c,0xe57c,1,English,简体中文,
+9FB1A1F3-3B71-4324-B39A-745CBB015FFF,0xe57c,0xe57c,2,IPv4 Network Configuration,IPv4 网络配置,
+9FB1A1F3-3B71-4324-B39A-745CBB015FFF,0xe57c,0xe57c,3,Configure network parameters.,配置网络参数。,
+9FB1A1F3-3B71-4324-B39A-745CBB015FFF,0xe57c,0xe57c,4,,,
+9FB1A1F3-3B71-4324-B39A-745CBB015FFF,0xe57c,0xe57c,5,,,
+9FB1A1F3-3B71-4324-B39A-745CBB015FFF,0xe57c,0xe57c,6,Configured,已配置,
+9FB1A1F3-3B71-4324-B39A-745CBB015FFF,0xe57c,0xe57c,7,Indicate whether network address configured successfully or not.,指示网络地址是否已成功配置。,
+9FB1A1F3-3B71-4324-B39A-745CBB015FFF,0xe57c,0xe57c,8,Enable DHCP,启用 DHCP,
+9FB1A1F3-3B71-4324-B39A-745CBB015FFF,0xe57c,0xe57c,9,Local IP Address,本地 IP 地址,
+9FB1A1F3-3B71-4324-B39A-745CBB015FFF,0xe57c,0xe57c,10,"Enter IP address in dotted-decimal notation. Example: 192.168.10.12
+","请以点分十进制格式输入 IP 地址。例如：192.168.10.12
+",
+9FB1A1F3-3B71-4324-B39A-745CBB015FFF,0xe57c,0xe57c,11,Local NetMask,本地子网掩码,
+9FB1A1F3-3B71-4324-B39A-745CBB015FFF,0xe57c,0xe57c,12,"Enter NetMask in dotted-decimal notation. Example: 255.255.255.0
+","请以点分十进制格式输入子网掩码。例如：255.255.255.0
+",
+9FB1A1F3-3B71-4324-B39A-745CBB015FFF,0xe57c,0xe57c,13,Local Gateway,本地网关,
+9FB1A1F3-3B71-4324-B39A-745CBB015FFF,0xe57c,0xe57c,14,"Enter Gateway in dotted-decimal notation. Example: 192.168.10.1
+","请以点分十进制格式输入网关。例如：192.168.10.1
+",
+9FB1A1F3-3B71-4324-B39A-745CBB015FFF,0xe57c,0xe57c,15,Local DNS Servers,本地 DNS 服务器,
+9FB1A1F3-3B71-4324-B39A-745CBB015FFF,0xe57c,0xe57c,16,"Enter DNS Servers in dotted-decimal notation. Example: 192.168.10.8 192.168.10.9
+","请以点分十进制格式输入 DNS 服务器。例如：192.168.10.8 192.168.10.9
+",
+9FB1A1F3-3B71-4324-B39A-745CBB015FFF,0xe57c,0xe57c,17,Save Changes and Exit,保存更改并退出,
+9FB1A1F3-3B71-4324-B39A-745CBB015FFF,0xe57c,0xe57c,18,,,

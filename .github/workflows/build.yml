@@ -1,0 +1,37 @@
+name: Build and verify
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  linux:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: false
+          fetch-depth: 0
+      - name: Install build dependencies
+        run: sudo apt-get update && sudo apt-get install -y build-essential uuid-dev nasm zip python3 python3-venv
+      - name: Build pinned sources and test
+        run: ./scripts/suite.sh
+      - name: Verify repeated source preparation
+        run: |
+          python3 tools/localize_sources.py --zedk . --check
+          python3 tools/localize_sources.py --edk2 dependencies/edk2 --check
+          python3 tools/localize_sources.py --setup-var dependencies/setup_var.efi --check
+          python3 tools/localize_setup.py --edk2 dependencies/edk2 --check
+          python3 tools/localize_setup.py --edk2 worktrees/edk2-stable202508 --check
+          python3 tools/generate_runtime.py --edk2 dependencies/edk2 --edk2 worktrees/edk2-stable202508
+          git diff --exit-code -- src/efi/Zedk/Localization
+          cd target/suite && sha256sum -c SHA256SUMS.txt
+          cd .. && sha256sum -c zedk.zip.sha256
+      - uses: actions/upload-artifact@v4
+        with:
+          name: zedk-zh-CN-x64
+          path: |
+            target/zedk.zip
+            target/zedk.zip.sha256
+          if-no-files-found: error

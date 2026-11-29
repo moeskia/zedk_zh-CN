@@ -1,0 +1,10 @@
+﻿offset,source_text,translation,note
+0x1f394,Audio device,音频设备,fixed-size firmware UI string
+0x1f3b4,Communications device,通信设备,fixed-size firmware UI string
+0x1f3f4,Physical device,物理设备,fixed-size firmware UI string
+0x1f424,Printer,打印机,fixed-size firmware UI string
+0x1f444,Mass Storage,大容量存储,fixed-size firmware UI string
+0x1f474,Smart Card,智能卡,fixed-size firmware UI string
+0x1f494,Video device,视频设备,fixed-size firmware UI string
+0x1f4b4,Wireless Controller,无线控制器,fixed-size firmware UI string
+0x1f4e4,Manufacturer defined,制造商定义,fixed-size firmware UI string

@@ -1,0 +1,13 @@
+﻿module,source_package,target_package,string_id,source_text,translation,note
+a0327fe0-1fda-4e5b-905d-b510c45a61d0,0x1c30c,0x1c30c,1,English,简体中文,
+a0327fe0-1fda-4e5b-905d-b510c45a61d0,0x1c30c,0x1c30c,2,AMD Graphic Driver Health,AMD 显卡驱动程序健康状态,
+a0327fe0-1fda-4e5b-905d-b510c45a61d0,0x1c30c,0x1c30c,3,Driver Health Configuration Utility,驱动程序运行状况配置工具,
+a0327fe0-1fda-4e5b-905d-b510c45a61d0,0x1c30c,0x1c30c,4,Root Form,根表单,
+a0327fe0-1fda-4e5b-905d-b510c45a61d0,0x1c30c,0x1c30c,5,Driver Health Configuration Utility,驱动程序运行状况配置工具,
+a0327fe0-1fda-4e5b-905d-b510c45a61d0,0x1c30c,0x1c30c,6,Driver Health Configuration Help,驱动程序运行状况配置帮助,
+a0327fe0-1fda-4e5b-905d-b510c45a61d0,0x1c30c,0x1c30c,7,  Healthy.,  正常。,
+a0327fe0-1fda-4e5b-905d-b510c45a61d0,0x1c30c,0x1c30c,8,  Repair Required.,  需要修复。,
+a0327fe0-1fda-4e5b-905d-b510c45a61d0,0x1c30c,0x1c30c,9,  Configuration Required.,  需要配置。,
+a0327fe0-1fda-4e5b-905d-b510c45a61d0,0x1c30c,0x1c30c,10,  Failed.,  失败。,
+a0327fe0-1fda-4e5b-905d-b510c45a61d0,0x1c30c,0x1c30c,11,  Reconnect Required.,  需要重新连接。,
+a0327fe0-1fda-4e5b-905d-b510c45a61d0,0x1c30c,0x1c30c,12,  Reboot Required.,  需要重新启动。,

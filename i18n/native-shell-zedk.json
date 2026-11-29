@@ -1,0 +1,46 @@
+{
+  "target": "zedk",
+  "source_commit": "caa3b11",
+  "translation_method": "Machine-assisted translation; frozen offline resources with protected command syntax and format placeholders.",
+  "uni": {
+    "src/efi/Zedk/UnloadUUID/UnloadUUID.uni": {
+      "STR_MODULE_ABSTRACT": "UnloadUUID 应用",
+      "STR_MODULE_DESCRIPTION": "通过 UUID 卸载某些驱动程序"
+    },
+    "src/efi/Zedk/UnloadUUID/UnloadUUIDExtra.uni": {
+      "STR_PROPERTIES_MODULE_NAME": "UnloadUUID 应用"
+    },
+    "src/efi/Zedk/UnloadUUID/UnloadUUIDStr.uni": {
+      "STR_UNLOADUUID_HELP_INFORMATION": ".TH UnloadUUID 0 \"通过 UUID 卸载组件。\"\r\n.SH NAME\r\nUnloadUUID.\r\n"
+    }
+  },
+  "literals": {
+    "src/efi/Zedk/UnloadUUID/UnloadUUID.c": {
+      "Could not OpenProtocol %u: %r\n": "无法打开协议 %u：%r\n"
+    },
+    "src/efi/Edk2PlatformDrivers/FtdiUsbSerialDxe/ComponentName.c": {
+      "FTDI-232 USB Serial Driver": "FTDI-232 USB 串口驱动"
+    },
+    "src/efi/Edk2PlatformDrivers/FtdiUsbSerialDxe/FtdiUsbSerialDriver.c": {
+      "FTDI USB Serial Adapter": "FTDI USB 串口适配器"
+    }
+  },
+  "docs": {},
+  "sha256": {
+    "src/efi/Edk2PlatformDrivers/FtdiUsbSerialDxe/ComponentName.c": "d0a3ac04916c380a49e5e8147d07aa8e4eab8b68ebd8e8b7ff8398d310f45fca",
+    "src/efi/Edk2PlatformDrivers/FtdiUsbSerialDxe/FtdiUsbSerialDriver.c": "94e0e3cad6a8742a1af8f6d7ac2b8b03919f3f9513d1312b23456b9628c22796",
+    "src/efi/Zedk/UnloadUUID/UnloadUUID.c": "8555265ca61cd036e62fe5a6fdbc32d17bccf1816a57f645d59cccaeb75e6e8c",
+    "src/efi/Zedk/UnloadUUID/UnloadUUID.uni": "809fb9a2763a4f6abce3ed2b4d5ea80a82d08fda4fa4485c52c63dd902895c90",
+    "src/efi/Zedk/UnloadUUID/UnloadUUIDExtra.uni": "5b1283888fac4b295e5a31a06bc6174002acdfc5bab70b7d5e1b799685ac50d6",
+    "src/efi/Zedk/UnloadUUID/UnloadUUIDStr.uni": "cd29c33b95fb44f3c823cecae4dbe89c0cf6e268c05fe8bb5ac981cb711e67fa"
+  },
+  "localized_sha256": {
+    "src/efi/Edk2PlatformDrivers/FtdiUsbSerialDxe/ComponentName.c": "c9f3cc31bef208b18b43f54dbaee13c739880f21d34f65c7409dbcd888ea97b1",
+    "src/efi/Edk2PlatformDrivers/FtdiUsbSerialDxe/FtdiUsbSerialDriver.c": "ffa47360088419e04621f98590e0eedcb962bda911c50dc88964bfd24a3b73df",
+    "src/efi/Zedk/UnloadUUID/UnloadUUID.c": "c4a143b8acd1f51f05e3f500a68b2060e5a0774f6e0902bec79fc5889733c682",
+    "src/efi/Zedk/UnloadUUID/UnloadUUID.uni": "d8acc450f13b2ce3294bffdcd4634cc3b60df3ca59a912990d9a300c2df3d23e",
+    "src/efi/Zedk/UnloadUUID/UnloadUUIDExtra.uni": "38196698eda65eb356c22f9c32ebe38fbaa43baeba5f08bff956ac62c7ed13ab",
+    "src/efi/Zedk/UnloadUUID/UnloadUUIDStr.uni": "dc15a88d338fbe4c32e3393f10b01cf21e9b48cde330dcd479b722e535d27983"
+  },
+  "literal_exemptions": {}
+}

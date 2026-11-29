@@ -1,0 +1,8 @@
+﻿string_id,source_text,translation,note
+812,"[1;30;m此选项将进行 BIOS 更新，更新需要花费数分钟，过程中请勿关闭电源，避免造成无法开机的严重问题。
+（注意，Windows Update 有可能会进行主动更新！）
+ 
+如 BIOS 更新失败造成无法开机，可在按电源键开机后，同时连按 Ctrl+R 启动 BIOS Recovery 再次更新 BIOS，已修复系统。","[1;30;m此选项将进行 BIOS 更新，更新需要花费数分钟，过程中请勿关闭电源，避免造成无法开机的严重问题。
+（注意，Windows 更新 有可能会进行主动更新！）
+ 
+如 BIOS 更新失败造成无法开机，可在按电源键开机后，同时连按 Ctrl+R 启动 BIOS Recovery 再次更新 BIOS，已修复系统。",Simplified Chinese locale cleanup

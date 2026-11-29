@@ -1,9 +1,5 @@
-#!/bin/sh
-#
-# Cleans any objects created at build time
-# Copyright 2026 Christian Kohlschuetter
-#
-
-cd $(dirname $0)/..
-git submodule --quiet foreach --recursive 'git clean -fXd'
-git clean -fXd
+#!/bin/bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+# Never clean dependency sources, translations, or private preview data.
+rm -rf -- target/build target/suite target/zedk.zip target/zedk.zip.sha256

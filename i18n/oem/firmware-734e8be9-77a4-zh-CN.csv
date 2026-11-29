@@ -1,0 +1,97 @@
+﻿module,source_package,target_package,string_id,source_text,translation,note
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,1,English,简体中文,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,2,,,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,3,,,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,4,,,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,5,,,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,6,,,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,7,,,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,8,AMI ROM Dispatch Policy : ,AMI ROM 调度策略：,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,9,00.00,00.00,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,10,Option ROM Dispatch Policy,选件 ROM 调度策略,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,11,Device Class Option ROM Dispatch Policy:,设备类别选件 ROM 调度策略：,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,12,(Used when Group Policy set to 'Custom'),（组策略设为“自定义”时使用）,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,13,WARNING: Changing Device(s) Option ROM,警告：更改设备的选件 ROM,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,14,dispatch policy may affect system’s ability,分发策略可能影响系统,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,15,to post and/or boot!PROCEED WITH CAUTION!,自检或启动能力！请谨慎操作！,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,16,Primary Video Ignore,忽略主显示设备策略,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,17,"If software will detect that due to the Policy settings, Option ROM of Primary Video Device will not dispatch, it will ignore this device policy settings, and restore it to 'Enable' automatically.",如果软件检测到主显示设备的选件 ROM 不会按策略设置执行，则忽略该设备策略，并自动将其恢复为“启用”。,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,18,Restore if Failure,故障时恢复,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,19,"If system fails to boot and this option is set to 'Enabled', software will reset settings of this page as well as CSM page to its default values automatically.",如果系统启动失败且此选项设为“启用”，软件会自动将本页及 CSM 页的设置恢复为默认值。,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,20,Enable or Disable Option ROM execution for selected Slot.,启用或禁用所选插槽中选件 ROM 的执行。,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,21,"Onboard Device has:
+ UEFI   [%s]
+ Legacy [%s]
+Embedded ROM(s).
+VIDx%X;DIDx%X
+@ s%d|Bx%X|Dx%X|Fx%X","板载设备具有：
+ UEFI   [%s]
+ 传统模式 [%s]
+嵌入式 ROM。
+VIDx%X；DIDx%X
+@ s%d|Bx%X|Dx%X|Fx%X",
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,22,"Device on Slot has:
+ UEFI   [%s]
+ Legacy [%s]
+Option   ROM(s).
+VIDx%X;DIDx%X
+@ s%d|Bx%X|Dx%X|Fx%X","插槽中的设备具有：
+ UEFI   [%s]
+ 传统模式 [%s]
+选件 ROM。
+VIDx%X;DIDx%X
+@ s%d|Bx%X|Dx%X|Fx%X",
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,23,Device on Slot does not have an Option ROM.,插槽中的设备没有选件 ROM。,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,24,Device Group Default ROM Policy,设备组默认 ROM 策略,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,25,(Selected at CSM Setup Page)  :,（在 CSM 设置页中选择）：,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,26,(CSM not Active) - 'UEFI' used:,（CSM 未启用）—使用“UEFI”：,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,27,Network Class,网络类,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,28,Mass Storage Class,大容量存储类,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,29,Display Class,显示类,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,30,Other Devices,其他设备,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,31,Network Class      :  UEFI,网络类：UEFI,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,32,Mass Storage Class :  UEFI,大容量存储类：UEFI,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,33,Display Class      :  UEFI,显示类：UEFI,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,34,Other Devices      :  UEFI,其他设备：UEFI,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,35,Network Class      :  Legacy,网络类别：传统模式,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,36,Mass Storage Class :  Legacy,大容量存储类别：传统模式,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,37,Display Class      :  Legacy,显示类别：传统模式,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,38,Other Devices      :  Legacy,其他设备：传统模式,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,39,Device  ,设备,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,40,Slot,插槽,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,41,On Board,板载,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,42,Occupied,已占用,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,43,Empty   ,空闲,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,44,NOT FOUND,未找到,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,45,Disable OPROM,禁用选件 ROM,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,46,UEFI OPROM,UEFI 选件ROM,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,47,Legacy OPROM,传统模式选件 ROM,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,48,Custom,自定义,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,49,Disable All,全部禁用,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,50,Network Device behind the bridge.,桥接器后的网络设备。,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,51,Mass Storage Device behind the bridge.,桥接器后的大容量存储设备。,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,52,Display Device behind the bridge.,桥接器后的显示设备。,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,53,Other Device behind the bridge.,桥接器后的其他设备。,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,54,Old PCI Device,旧式 PCI 设备,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,55,Mass Storage Controller,大容量存储控制器,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,56,Network Controller,网络控制器,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,57,Display Controller,显示控制器,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,58,Multimedia Device,多媒体设备,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,59,Memory Controller,内存控制器,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,60,Bridge Device,桥接设备,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,61,Simple Comm. Controller,简单通信控制器,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,62,Base System Peripherals,基本系统外围设备,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,63,Input Device,输入设备,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,64,Docking Station,扩展坞,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,65,Processor,处理器,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,66,Serial Bus Controller,串行总线控制器,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,67,Wireless Controller,无线控制器,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,68,Intelligent I/O Controller,智能 I/O 控制器,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,69,Satellite Comm. Controller,卫星通信控制器,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,70,En/Decryption Controller,加密/解密控制器,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,71,Data Acquisition Controller,数据采集控制器,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,72,Unknown Class,未知类别,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,73,"Determines OpROM execution policy for devices other than Network, Storage, or Video",设置网络、存储和视频设备以外其他设备的选件 ROM 执行策略。,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,74,Controls the execution of UEFI and Legacy Video OpROM,控制 UEFI 和传统模式下视频选件 ROM 的执行。,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,75,Controls the execution of UEFI and Legacy Storage OpROM,控制 UEFI 和传统模式下存储选件 ROM 的执行。,
+734e8be9-4801-4a31-a3fa-d61ccb601ca9,0x77a4,0x77a4,76,Controls the execution of UEFI and Legacy Network OpROM,控制 UEFI 和传统模式下网络选件 ROM 的执行。,

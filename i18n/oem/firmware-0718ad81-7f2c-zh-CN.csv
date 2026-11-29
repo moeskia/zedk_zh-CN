@@ -1,0 +1,87 @@
+﻿module,source_package,target_package,string_id,source_text,translation,note
+0718ad81-f26a-4850-a6ec-f268e309d707,0x7f2c,0x7f2c,1,English,简体中文,
+0718ad81-f26a-4850-a6ec-f268e309d707,0x7f2c,0x7f2c,2,"A configuration change was requested to Clear this computer's TPM (Trusted Platform Module)
+","请求清除此计算机 TPM（可信平台模块）的配置更改
+",
+0718ad81-f26a-4850-a6ec-f268e309d707,0x7f2c,0x7f2c,3,"A configuration change was requested to allow the Operating System to Clear the computer's TPM (Trusted Platform Module) without asking for user confirmation in the future.
+
+","请求允许操作系统今后无需用户确认即可清除此计算机 TPM（可信平台模块）的配置更改。
+
+",
+0718ad81-f26a-4850-a6ec-f268e309d707,0x7f2c,0x7f2c,4,A configuration change was requested to change the boot measurements to use ,请求更改启动度量所使用的 PCR bank：,
+0718ad81-f26a-4850-a6ec-f268e309d707,0x7f2c,0x7f2c,5,A configuration change was requested to allow the Operating System to ,请求允许操作系统,
+0718ad81-f26a-4850-a6ec-f268e309d707,0x7f2c,0x7f2c,6,"change the format of boot measurement log without asking for user confirmation in the future 
+
+","今后无需用户确认即可更改启动度量日志格式。
+
+",
+0718ad81-f26a-4850-a6ec-f268e309d707,0x7f2c,0x7f2c,7,Press F10 ,按 F10 ,
+0718ad81-f26a-4850-a6ec-f268e309d707,0x7f2c,0x7f2c,8,Press F12 ,按 F12 ,
+0718ad81-f26a-4850-a6ec-f268e309d707,0x7f2c,0x7f2c,9,"to Clear the TPM 
+Press ESC to reject this change request and continue
+","以清除 TPM 
+按 ESC 拒绝此更改请求并继续
+",
+0718ad81-f26a-4850-a6ec-f268e309d707,0x7f2c,0x7f2c,10,Press ESC ,按 ESC ,
+0718ad81-f26a-4850-a6ec-f268e309d707,0x7f2c,0x7f2c,11,clear,清除,
+0718ad81-f26a-4850-a6ec-f268e309d707,0x7f2c,0x7f2c,12,to change the PCR bank(s),以更改 PCR bank,
+0718ad81-f26a-4850-a6ec-f268e309d707,0x7f2c,0x7f2c,13,to keep the PCR bank(s) currently in use,保留当前使用的 PCR bank,
+0718ad81-f26a-4850-a6ec-f268e309d707,0x7f2c,0x7f2c,14,A configuration change was requested to approve future Operating System requests ,请求批准操作系统今后的请求 ,
+0718ad81-f26a-4850-a6ec-f268e309d707,0x7f2c,0x7f2c,15,"WARNING: Clearing erases information stored on the TPM. You will lose all created keys and access to data encrypted by these keys.
+","警告：清除 TPM 会删除其中存储的信息。您将失去所有已创建的密钥，以及访问由这些密钥加密的数据的权限。
+",
+0718ad81-f26a-4850-a6ec-f268e309d707,0x7f2c,0x7f2c,16,WARNING:Changing the PCR bank(s) of the boot measurements may prevent the Operating System from properly processing the measurements. Please check if your Operating System supports the new PCR bank(s).,警告：更改启动度量使用的 PCR bank 可能会导致操作系统无法正确处理度量结果。请确认操作系统支持新的 PCR bank。,
+0718ad81-f26a-4850-a6ec-f268e309d707,0x7f2c,0x7f2c,17,WARNING:Secrets in the TPM that are bound to the boot state of your machine may become unusable,警告：绑定到计算机启动状态的 TPM 机密信息可能会无法使用,
+0718ad81-f26a-4850-a6ec-f268e309d707,0x7f2c,0x7f2c,18,WARNING: Allowing future changes to the format of the boot measurement log may affect the Operating System.,警告：允许今后更改启动度量日志格式可能影响操作系统,
+0718ad81-f26a-4850-a6ec-f268e309d707,0x7f2c,0x7f2c,19,to approve future Operating System requests,批准操作系统今后的请求,
+0718ad81-f26a-4850-a6ec-f268e309d707,0x7f2c,0x7f2c,20, to change the boot log format.,以更改启动日志格式。,
+0718ad81-f26a-4850-a6ec-f268e309d707,0x7f2c,0x7f2c,21, to reject this change request and continue,以拒绝此更改请求并继续,
+0718ad81-f26a-4850-a6ec-f268e309d707,0x7f2c,0x7f2c,22,"NOTE: This action does not clear the TPM, but by approving this configuration change, future actions to clear the TPM will not require user confirmation.
+
+","注意：此操作不会清除 TPM；批准此配置更改后，今后清除 TPM 将无需用户确认。
+
+",
+0718ad81-f26a-4850-a6ec-f268e309d707,0x7f2c,0x7f2c,23,                                                                                ,,
+0718ad81-f26a-4850-a6ec-f268e309d707,0x7f2c,0x7f2c,24,A configuration change was requested to,请求更改配置以,
+0718ad81-f26a-4850-a6ec-f268e309d707,0x7f2c,0x7f2c,25," issue a Block SID authentication command\on subsequent boots
+
+"," issue a Block SID 身份验证命令\\在后续启动时
+
+",
+0718ad81-f26a-4850-a6ec-f268e309d707,0x7f2c,0x7f2c,26," Disable issuing a Block SID
+Authentication command on the next boot only
+
+","仅在下一次启动时停用 Block SID
+身份验证命令
+
+",
+0718ad81-f26a-4850-a6ec-f268e309d707,0x7f2c,0x7f2c,27," allow the Operating System (O.S.) 
+to Enable blocking SID authentication without asking for user confirmation
+in the future
+
+","允许操作系统 (O.S.) 
+启用 SID 身份验证阻止，无需用户确认
+今后
+
+",
+0718ad81-f26a-4850-a6ec-f268e309d707,0x7f2c,0x7f2c,28," allow the Operating System 
+to Disable blocking SID authentication without asking for user confirmation in the future
+
+","允许操作系统 
+今后无需用户确认即可禁用 SID 身份验证阻止
+
+",
+0718ad81-f26a-4850-a6ec-f268e309d707,0x7f2c,0x7f2c,29,"Press F10 to to accept this request
+","按 F10 接受此请求
+",
+0718ad81-f26a-4850-a6ec-f268e309d707,0x7f2c,0x7f2c,30,"Press F10 to to approve future O.S. request to block SID authentication
+","按 F10 批准操作系统今后阻止 SID 身份验证的请求
+",
+0718ad81-f26a-4850-a6ec-f268e309d707,0x7f2c,0x7f2c,31,"Press F10 to to approve future O.S. request to Disable block SID authentication
+","按 F10 批准操作系统今后禁用 SID 阻止的请求
+",
+0718ad81-f26a-4850-a6ec-f268e309d707,0x7f2c,0x7f2c,32,"Press ESC to reject this request and continue
+
+","按 ESC 拒绝此请求并继续
+
+",

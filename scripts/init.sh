@@ -1,100 +1,21 @@
 #!/bin/bash
-#
-# Initializes the project and its dependencies
 # Copyright 2026 Christian Kohlschuetter
-#
-
-set -e
-verbose=0
-clean=0
-
-while [[ 1 ]]; do
-case $1 in
-  -v)
-    verbose=1
-    shift
-    ;;
-  -c)
-    clean=1
-    shift
-    ;;
-  -C)
-    clean=0
-    shift
-    ;;
-  *)
-    break
-esac
-done
-
-ref="$1"
-refName=$ref
-refName=${refName:=<current>}
-cd $(dirname $0)/..
-
+set -euo pipefail
+cd "$(dirname "$0")/.."
 baseDir=$(pwd)
-
-if [[ ! -e "dependencies/edk2/.git" ]]; then
-  git submodule update --init --recursive
+git submodule update --init dependencies/edk2 dependencies/setup_var.efi
+expected=b7a715f7c03c45c6b4575bf88596bfd79658b8ce
+actual=$(git -C dependencies/edk2 rev-parse HEAD)
+[[ $actual == $expected ]] || { echo "Unexpected EDK II baseline: $actual" >&2; exit 1; }
+actual=$(git -C dependencies/setup_var.efi rev-parse HEAD)
+[[ $actual == f36c98be3b2d8541bfb18800baaa734802fab888 ]] || { echo "Unexpected setup_var baseline: $actual" >&2; exit 1; }
+mkdir -p worktrees
+if [[ ! -e worktrees/edk2-stable202508/.git ]]; then
+  git -C dependencies/edk2 worktree add --detach "$baseDir/worktrees/edk2-stable202508" d46aa46c8361194521391aa581593e556c707c6e
 fi
-
-mkdir -p ${baseDir}/worktrees
-worktreeAdd=1
-if [[ -z "$ref" ]]; then
-  worktreeDirRel=dependencies/edk2
-  worktreeAdd=0
-else
-  worktreeRef=${ref}
-  worktreeDirRel=worktrees/${worktreeRef}
-fi
-(
-  cd ${baseDir}/worktrees
-  rm -f current
-  ln -sf ../${worktreeDirRel} current
-)
-worktreeDir="${baseDir}/${worktreeDirRel}"
-
-if [[ $worktreeAdd -eq 1 ]]; then
-  cd dependencies/edk2
-  echo "Resetting edk2 repo... ref=${refName}"
-  if [[ $clean -eq 1 ]]; then
-    echo "Cleaning..."
-    rm -rf "$worktreeDir"
-  fi
-  git worktree add -f "${worktreeDir}" $ref || true
-fi
-
-cd "${worktreeDir}"
-git submodule update --init
-
-tag=$(git describe --tags --dirty || true)
-if [[ -z "$tag" ]]; then
-  echo "Error: Could not determine tag of repo: ${worktreeDir}; try running with \"-c\" parameter to clean up first" >&2
-  exit 1
-fi
-echo "Tag: $tag"
-
-targetDir=${baseDir}/target/build/${tag}
-mkdir -p "${targetDir}"
-
-if [[ $clean -eq 1 ]]; then
-  echo Cleaning target folder: ${targetDir}
-  rm -rfv "${targetDir}/"*
-fi
-
-echo "Building BaseTools..."
-
-if [[ $verbose -eq 0 ]]; then
-  set +e
-  make -C BaseTools >/dev/null 2>&1
-  rc=$?
-  set -e
-  if [[ $rc -ne 0 ]]; then
-    echo "Building BaseTools failed; run \"./scripts/init.sh -v $ref\" for details" >&2
-    exit 1
-  fi
-else
-  make -C BaseTools 
-fi
-
-echo "done"
+actual=$(git -C worktrees/edk2-stable202508 rev-parse HEAD)
+[[ $actual == d46aa46c8361194521391aa581593e556c707c6e ]] || { echo 'Unexpected DisplayEngine baseline' >&2; exit 1; }
+for source in dependencies/edk2 worktrees/edk2-stable202508; do
+  git -C "$source" submodule update --init BaseTools/Source/C/BrotliCompress/brotli MdeModulePkg/Library/BrotliCustomDecompressLib/brotli MdePkg/Library/BaseFdtLib/libfdt MdePkg/Library/MipiSysTLib/mipisyst
+  make -C "$source/BaseTools" -j2
+done

@@ -1,0 +1,5 @@
+﻿offset,source_text,translation,note
+0xedf8,Invalid Subnet Mask!,子网掩码无效！,fixed-size firmware UI string
+0xee28,Invalid IP address!,IP 地址无效！,fixed-size firmware UI string
+0xee50,Invalid Gateway!,网关无效！,fixed-size firmware UI string
+0xee78,Invalid Dns Server!,DNS 服务器无效！,fixed-size firmware UI string

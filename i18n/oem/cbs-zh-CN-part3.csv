@@ -1,0 +1,560 @@
+﻿module,source_package,target_package,string_id,source_text,translation,note
+CbsSetupDxeRMB,0x9210,0x9210,841,No help string,无帮助说明,
+CbsSetupDxeRMB,0x9210,0x9210,842,HID2 Spi Speed6 N,HID2 SPI 速度 6 N,
+CbsSetupDxeRMB,0x9210,0x9210,843,Spi Speed6 = 200Mhz/HID2 Spi Speed6 N,SPI 速度 6 = 200 MHz / HID2 SPI 速度 6 N,
+CbsSetupDxeRMB,0x9210,0x9210,844,HID2 Spi Speed7 N,HID2 SPI 速度 7 N,
+CbsSetupDxeRMB,0x9210,0x9210,845,Spi Speed7 = 200Mhz/HID2 Spi Speed7 N,SPI 速度 7 = 200 MHz / HID2 SPI 速度 7 N,
+CbsSetupDxeRMB,0x9210,0x9210,846,System Configuration,系统配置,
+CbsSetupDxeRMB,0x9210,0x9210,847,"Warning: Select System Configuration may cause the system to hang, as some System Configuration may not be supported by your OPN.
+","警告：选择系统配置可能导致系统挂起，因为某些系统配置可能不受当前 OPN 支持。
+",
+CbsSetupDxeRMB,0x9210,0x9210,848,15W,15W,
+CbsSetupDxeRMB,0x9210,0x9210,849,28W,28W,
+CbsSetupDxeRMB,0x9210,0x9210,850,30W,30W,
+CbsSetupDxeRMB,0x9210,0x9210,851,35W,35W,
+CbsSetupDxeRMB,0x9210,0x9210,852,45W,45W,
+CbsSetupDxeRMB,0x9210,0x9210,853,54W,54W,
+CbsSetupDxeRMB,0x9210,0x9210,854,65W,65W,
+CbsSetupDxeRMB,0x9210,0x9210,855,Sustained Power Limit,持续功耗限制,
+CbsSetupDxeRMB,0x9210,0x9210,856,Sustained Power Limit,持续功耗限制,
+CbsSetupDxeRMB,0x9210,0x9210,857,PPT Control,PPT 控制,
+CbsSetupDxeRMB,0x9210,0x9210,858,"Auto = Use the default PPT Limits
+Manual = User can set customized PPT Limits","自动：使用默认 PPT 限制。
+手动：用户可设置自定义 PPT 限制。",
+CbsSetupDxeRMB,0x9210,0x9210,859,Fast PPT Limit,快速 PPT 限制,
+CbsSetupDxeRMB,0x9210,0x9210,860,Fast PPT Limit [mW],快速 PPT 限制 [mW],
+CbsSetupDxeRMB,0x9210,0x9210,861,Slow PPT Limit,慢速 PPT 限制,
+CbsSetupDxeRMB,0x9210,0x9210,862,Slow PPT Limit [mW],慢速 PPT 限制 [mW],
+CbsSetupDxeRMB,0x9210,0x9210,863,Slow PPT Time Constant,慢速 PPT 时间常数,
+CbsSetupDxeRMB,0x9210,0x9210,864,Slow PPT Time Constant [seconds],慢速 PPT 时间常数 [秒],
+CbsSetupDxeRMB,0x9210,0x9210,865,STAPM Control,STAPM 控制,
+CbsSetupDxeRMB,0x9210,0x9210,866,"Auto = Use the default STAPM settings
+Manual = User can set customized STAPM settings","自动：使用默认 STAPM 设置。
+手动：用户可设置自定义 STAPM 设置。",
+CbsSetupDxeRMB,0x9210,0x9210,867,System Temperature Tracking,系统温度跟踪,
+CbsSetupDxeRMB,0x9210,0x9210,868,"0 = System Temperature Tracking disabled
+1 = System Temperature Tracking enabled","0 = 禁用系统温度跟踪
+1 = 启用系统温度跟踪",
+CbsSetupDxeRMB,0x9210,0x9210,869,STAPM Boost Override,STAPM Boost 覆盖,
+CbsSetupDxeRMB,0x9210,0x9210,870,"1 = use value in STAPM_BOOST
+0 = use SMU FW default","1 = 使用 STAPM_BOOST 的值
+0 = 使用 SMU 固件默认值",
+CbsSetupDxeRMB,0x9210,0x9210,871,STAPM Boost,STAPM 加速,
+CbsSetupDxeRMB,0x9210,0x9210,872,"0 = STAPM Boost Disabled
+1 = STAPM Boost Enabled","0 = 禁用 STAPM Boost
+1 = 启用 STAPM Boost",
+CbsSetupDxeRMB,0x9210,0x9210,873,Tskin Time Constant,Tskin 时间常数,
+CbsSetupDxeRMB,0x9210,0x9210,874,Tskin time constant [seconds],Tskin 时间常数 [秒],
+CbsSetupDxeRMB,0x9210,0x9210,875,Thermal Control,热管理控制,
+CbsSetupDxeRMB,0x9210,0x9210,876,"Auto = Use the default TctlMax
+Manual = User can set customized TctlMax","自动：使用默认 TctlMax。
+手动：用户可设置自定义 TctlMax。",
+CbsSetupDxeRMB,0x9210,0x9210,877,TjMax,TjMax,
+CbsSetupDxeRMB,0x9210,0x9210,878,Maximum operating temperature ['C] (IRM limit will be enforced),最高工作温度 [°C]（将强制执行 IRM 限制）,
+CbsSetupDxeRMB,0x9210,0x9210,879,TDC Control,TDC 控制,
+CbsSetupDxeRMB,0x9210,0x9210,880,"Auto = Use the default TDC limits
+Manual = User can set customized TDC limits","自动：使用默认 TDC 限制。
+手动：用户可设置自定义 TDC 限制。",
+CbsSetupDxeRMB,0x9210,0x9210,881,TDC_VDDCR_VDD,TDC_VDDCR_VDD,
+CbsSetupDxeRMB,0x9210,0x9210,882,VDDCR_VDD TDC Limit [mA] (IRM limit will be enforced),VDDCR_VDD TDC 限制 [mA]（将强制执行 IRM 限制）,
+CbsSetupDxeRMB,0x9210,0x9210,883,TDC_VDDCR_SOC,TDC_VDDCR_SOC,
+CbsSetupDxeRMB,0x9210,0x9210,884,VDDCR_SOC TDC Limit [mA],VDDCR_SOC TDC 限制 [mA],
+CbsSetupDxeRMB,0x9210,0x9210,885,TDC_VDDCR_GFX,TDC_VDDCR_GFX,
+CbsSetupDxeRMB,0x9210,0x9210,886,VDDCR_GFX TDC Limit [mA],VDDCR_GFX TDC 限制 [mA],
+CbsSetupDxeRMB,0x9210,0x9210,887,TDC_VDDCR_CVIP,TDC_VDDCR_CVIP,
+CbsSetupDxeRMB,0x9210,0x9210,888,VDDCR_CVIP TDC Limit [mA],VDDCR_CVIP TDC 限制 [mA],
+CbsSetupDxeRMB,0x9210,0x9210,889,EDC Control,EDC 控制,
+CbsSetupDxeRMB,0x9210,0x9210,890,"Auto = Use the default EDC limits
+Manual = User can set customized EDC limits","自动：使用默认 EDC 限制。
+手动：用户可设置自定义 EDC 限制。",
+CbsSetupDxeRMB,0x9210,0x9210,891,EDC_VDDCR_VDD,EDC_VDDCR_VDD,
+CbsSetupDxeRMB,0x9210,0x9210,892,VDDCR_VDD EDC Limit [mA]  (IRM limit will be enforced),VDDCR_VDD EDC 限制 [mA]（将强制执行 IRM 限制）,
+CbsSetupDxeRMB,0x9210,0x9210,893,EDC_VDDCR_SOC,EDC_VDDCR_SOC,
+CbsSetupDxeRMB,0x9210,0x9210,894,VDDCR_SOC EDC Limit [mA  (IRM limit will be enforced),VDDCR_SOC EDC 限制 [mA]（将强制执行 IRM 限制）,
+CbsSetupDxeRMB,0x9210,0x9210,895,EDC_VDDCR_GFX,EDC_VDDCR_GFX,
+CbsSetupDxeRMB,0x9210,0x9210,896,VDDCR_GFX EDC Limit [mA (IRM limit will be enforced),VDDCR_GFX EDC 限制 [mA]（将强制执行 IRM 限制）,
+CbsSetupDxeRMB,0x9210,0x9210,897,PSI3 Control,PSI3 控制,
+CbsSetupDxeRMB,0x9210,0x9210,898,"Auto = Use the default PSI3 limits
+Manual = User can set customized PSI3 limits","自动：使用默认 PSI3 限制。
+手动：用户可设置自定义 PSI3 限制。",
+CbsSetupDxeRMB,0x9210,0x9210,899,PSI3_VDDCR_VDD,PSI3_VDDCR_VDD,
+CbsSetupDxeRMB,0x9210,0x9210,900,VDDCR_VDD PSI3 Limit [mA] (IRM limit will be enforced),VDDCR_VDD PSI3 限制 [mA]（将强制执行 IRM 限制）,
+CbsSetupDxeRMB,0x9210,0x9210,901,PSI3_VDDCR_GFX,PSI3_VDDCR_GFX,
+CbsSetupDxeRMB,0x9210,0x9210,902,VDDCR_GFX PSI3 Limit [mA] (IRM limit will be enforced),VDDCR_GFX PSI3 限制 [mA]（将强制执行 IRM 限制）,
+CbsSetupDxeRMB,0x9210,0x9210,903,PROCHOT Control,PROCHOT 控制,
+CbsSetupDxeRMB,0x9210,0x9210,904,"Auto = Use the default PROCHOT deassertion ramp time
+Manual = User can set customized PROCHOT deassertion ramp time","自动：使用默认 PROCHOT 解除斜率时间。
+手动：用户可设置自定义 PROCHOT 解除斜率时间。",
+CbsSetupDxeRMB,0x9210,0x9210,905,PROCHOT Deassertion Ramp Time,PROCHOT 解除斜率时间,
+CbsSetupDxeRMB,0x9210,0x9210,906,PROCHOT deassertion ramp time [ms] (IRM limit will be enforced),PROCHOT 解除斜率时间 [ms]（将强制执行 IRM 限制）,
+CbsSetupDxeRMB,0x9210,0x9210,907,STT Control,STT 控制,
+CbsSetupDxeRMB,0x9210,0x9210,908,"Auto = Use the default STT controller settings
+Manual = User can set customized STT controller settings","自动：使用默认 STT 控制器设置。
+手动：用户可设置自定义 STT 控制器设置。",
+CbsSetupDxeRMB,0x9210,0x9210,909,STT_PCB_SENSOR_COUNT,STT_PCB_SENSOR_COUNT,
+CbsSetupDxeRMB,0x9210,0x9210,910,No help string,无帮助说明,
+CbsSetupDxeRMB,0x9210,0x9210,911,STT_MIN_POWER_LIMIT,STT_MIN_POWER_LIMIT,
+CbsSetupDxeRMB,0x9210,0x9210,912,Specifies the minimum sustained power that the APU power is allowed to reduce to in mWatts.,指定允许 APU 功耗降低到的最低持续功耗（mW）。,
+CbsSetupDxeRMB,0x9210,0x9210,913,STT_M1,STT_M1,
+CbsSetupDxeRMB,0x9210,0x9210,914,Signed Q6.10 encoding,有符号 Q6.10 编码,
+CbsSetupDxeRMB,0x9210,0x9210,915,STT_M2,STT_M2,
+CbsSetupDxeRMB,0x9210,0x9210,916,Signed Q6.10 encoding,有符号 Q6.10 编码,
+CbsSetupDxeRMB,0x9210,0x9210,917,STT_M3,STT_M3,
+CbsSetupDxeRMB,0x9210,0x9210,918,Signed Q6.10 encoding,有符号 Q6.10 编码,
+CbsSetupDxeRMB,0x9210,0x9210,919,STT_M4,STT_M4,
+CbsSetupDxeRMB,0x9210,0x9210,920,Signed Q6.10 encoding,有符号 Q6.10 编码,
+CbsSetupDxeRMB,0x9210,0x9210,921,STT_M5,STT_M5,
+CbsSetupDxeRMB,0x9210,0x9210,922,Signed Q6.10 encoding,有符号 Q6.10 编码,
+CbsSetupDxeRMB,0x9210,0x9210,923,STT_M6,STT_M6,
+CbsSetupDxeRMB,0x9210,0x9210,924,Signed Q6.10 encoding,有符号 Q6.10 编码,
+CbsSetupDxeRMB,0x9210,0x9210,925,STT_C_APU,STT_C_APU,
+CbsSetupDxeRMB,0x9210,0x9210,926,Signed Q8.8 encoding,有符号 Q8.8 编码,
+CbsSetupDxeRMB,0x9210,0x9210,927,STT_C_HS2,STT_C_HS2,
+CbsSetupDxeRMB,0x9210,0x9210,928,Signed Q8.8 encoding,有符号 Q8.8 编码,
+CbsSetupDxeRMB,0x9210,0x9210,929,STT_ALPHA_APU,STT_ALPHA_APU,
+CbsSetupDxeRMB,0x9210,0x9210,930,No help string,无帮助说明,
+CbsSetupDxeRMB,0x9210,0x9210,931,STT_ALPHA_HS2,STT_ALPHA_HS2,
+CbsSetupDxeRMB,0x9210,0x9210,932,No help string,无帮助说明,
+CbsSetupDxeRMB,0x9210,0x9210,933,STT_SKIN_TEMPERATURE_LIMIT_APU,STT_SKIN_TEMPERATURE_LIMIT_APU,
+CbsSetupDxeRMB,0x9210,0x9210,934,No help string,无帮助说明,
+CbsSetupDxeRMB,0x9210,0x9210,935,STT_SKIN_TEMPERATURE_LIMIT_HS2,STT_SKIN_TEMPERATURE_LIMIT_HS2,
+CbsSetupDxeRMB,0x9210,0x9210,936,No help string,无帮助说明,
+CbsSetupDxeRMB,0x9210,0x9210,937,STT_ERROR_COEFF,STT_ERROR_COEFF,
+CbsSetupDxeRMB,0x9210,0x9210,938,No help string,无帮助说明,
+CbsSetupDxeRMB,0x9210,0x9210,939,STT_ERROR_RATE_COEFF,STT_ERROR_RATE_COEFF,
+CbsSetupDxeRMB,0x9210,0x9210,940,No help string,无帮助说明,
+CbsSetupDxeRMB,0x9210,0x9210,941,Fan Control,风扇控制,
+CbsSetupDxeRMB,0x9210,0x9210,942,"Auto = Use the default fan controller settings
+Manual = User can set customized fan controller settings","自动：使用默认风扇控制器设置。
+手动：用户可设置自定义风扇控制器设置。",
+CbsSetupDxeRMB,0x9210,0x9210,943,Force PWM Control,强制 PWM 控制,
+CbsSetupDxeRMB,0x9210,0x9210,944,"Unforce = Do not force the fan PWM
+Force = Force the fan PWM to the use specified value","取消强制：不强制风扇 PWM。
+强制：强制风扇 PWM 使用指定值。",
+CbsSetupDxeRMB,0x9210,0x9210,945,Force,强制,
+CbsSetupDxeRMB,0x9210,0x9210,946,Unforce,取消强制,
+CbsSetupDxeRMB,0x9210,0x9210,947,Force PWM,强制 PWM,
+CbsSetupDxeRMB,0x9210,0x9210,948,Specify the PWM to force the fan to [0-100],指定要强制使用的风扇 PWM 值 [0–100],
+CbsSetupDxeRMB,0x9210,0x9210,949,Fan Table Control,风扇表控制,
+CbsSetupDxeRMB,0x9210,0x9210,950,"Auto = Use the default fan table
+Manual = User can set customized fan table","自动：使用默认风扇表。
+手动：用户可设置自定义风扇表。",
+CbsSetupDxeRMB,0x9210,0x9210,951,Low Temperature,低温,
+CbsSetupDxeRMB,0x9210,0x9210,952,Low Temperature ['C],低温 [°C],
+CbsSetupDxeRMB,0x9210,0x9210,953,Medium Temperature,中温,
+CbsSetupDxeRMB,0x9210,0x9210,954,Medium Temperature ['C],中温 [°C],
+CbsSetupDxeRMB,0x9210,0x9210,955,High Temperature,高温,
+CbsSetupDxeRMB,0x9210,0x9210,956,High Temperature ['C],高温 [°C],
+CbsSetupDxeRMB,0x9210,0x9210,957,Critical Temperature,临界温度,
+CbsSetupDxeRMB,0x9210,0x9210,958,Critical Temperature ['C],临界温度 [°C],
+CbsSetupDxeRMB,0x9210,0x9210,959,Low Pwm,低 PWM,
+CbsSetupDxeRMB,0x9210,0x9210,960,Low Pwm [0-100],低 PWM [0–100],
+CbsSetupDxeRMB,0x9210,0x9210,961,Medium Pwm,中 PWM,
+CbsSetupDxeRMB,0x9210,0x9210,962,Medium Pwm [0-100],中 PWM [0–100],
+CbsSetupDxeRMB,0x9210,0x9210,963,High Pwm,高 PWM,
+CbsSetupDxeRMB,0x9210,0x9210,964,High Pwm [0-100],高 PWM [0–100],
+CbsSetupDxeRMB,0x9210,0x9210,965,Temperature Hysteresis,温度滞后,
+CbsSetupDxeRMB,0x9210,0x9210,966,Temperature Hysteresis ['C],温度滞后 [°C],
+CbsSetupDxeRMB,0x9210,0x9210,967,Pwm Frequency,PWM 频率,
+CbsSetupDxeRMB,0x9210,0x9210,968,"0 = 25kHz
+1 = 100Hz","0=25 kHz
+1=100 Hz",
+CbsSetupDxeRMB,0x9210,0x9210,969,Fan polarity,风扇极性,
+CbsSetupDxeRMB,0x9210,0x9210,970,"0 => Negative
+1 => Positive","0 ⇒ 负
+1 ⇒ 正",
+CbsSetupDxeRMB,0x9210,0x9210,971,VDDP Voltage Control,VDDP 电压控制,
+CbsSetupDxeRMB,0x9210,0x9210,972,"Auto = Use default VDDP voltage
+Manual = User can set custom VDDP voltage","自动：使用默认 VDDP 电压。
+手动：用户可设置自定义 VDDP 电压。",
+CbsSetupDxeRMB,0x9210,0x9210,973,VDDP Voltage,VDDP 电压,
+CbsSetupDxeRMB,0x9210,0x9210,974,Specify the target VDDP voltage [mV],指定目标 VDDP 电压 [mV],
+CbsSetupDxeRMB,0x9210,0x9210,975,VDDM Voltage Control,VDDM 电压控制,
+CbsSetupDxeRMB,0x9210,0x9210,976,"Auto = Use default VDDM voltage
+Manual = User can set custom VDDM voltage","自动：使用默认 VDDM 电压。
+手动：用户可设置自定义 VDDM 电压。",
+CbsSetupDxeRMB,0x9210,0x9210,977,VDDM Voltage,VDDM 电压,
+CbsSetupDxeRMB,0x9210,0x9210,978,Specify the target VDDM voltage [mV],指定目标 VDDM 电压 [mV],
+CbsSetupDxeRMB,0x9210,0x9210,979,SmartShift Control,SmartShift 控制,
+CbsSetupDxeRMB,0x9210,0x9210,980,Zstates (Z9 and Z10),Z 状态（Z9 和 Z10）,
+CbsSetupDxeRMB,0x9210,0x9210,981,Enable = Enable the feature : Disable = Disable the feature,启用：启用该功能；禁用：禁用该功能。,
+CbsSetupDxeRMB,0x9210,0x9210,982,SmartShift Control,SmartShift 控制,
+CbsSetupDxeRMB,0x9210,0x9210,983,No help string,无帮助说明,
+CbsSetupDxeRMB,0x9210,0x9210,984,SmartShift Enable,启用 SmartShift,
+CbsSetupDxeRMB,0x9210,0x9210,985,A+A Support Enable,启用 A+A 支持,
+CbsSetupDxeRMB,0x9210,0x9210,986,APU Only sPPT Limit,仅 APU 的 sPPT 限制,
+CbsSetupDxeRMB,0x9210,0x9210,987,APU Only sPPT Limit in mW,仅 APU 的 sPPT 限制 [mW],
+CbsSetupDxeRMB,0x9210,0x9210,988,Sustained PowerLimit,持续功耗限制,
+CbsSetupDxeRMB,0x9210,0x9210,989,PcdMsgSetSustainedPowerLimit,PcdMsgSetSustainedPowerLimit,
+CbsSetupDxeRMB,0x9210,0x9210,990,Fast PPT Limit,快速 PPT 限制,
+CbsSetupDxeRMB,0x9210,0x9210,991,Slow PPT Limit,慢速 PPT 限制,
+CbsSetupDxeRMB,0x9210,0x9210,992,PSP RPMC Switch,PSP RPMC 开关,
+CbsSetupDxeRMB,0x9210,0x9210,993,"Control RPMC usage.
+Enable : Enable RMPC function
+Disable : Disable RMPC function
+Auto : Keep default behavior
+
+This option is for test purpose only,
+NOT FOR PRODUCTION!!!","控制 RPMC 的使用。
+启用：启用 RPMC 功能。
+禁用：禁用 RPMC 功能。
+自动：保持默认行为。
+
+此选项仅用于测试，
+不得用于生产环境！",
+CbsSetupDxeRMB,0x9210,0x9210,994,Firmware Anti-rollback (FAR),固件防回滚（FAR）,
+CbsSetupDxeRMB,0x9210,0x9210,995,ABL Console Out Control,ABL 控制台输出控制,
+CbsSetupDxeRMB,0x9210,0x9210,996,"Enable : Enable ConsoleOut Function for ABL
+Disable : Disable ConsoleOut Function for ABL
+Auto : Keep default behavior","启用：启用 ABL 的 ConsoleOut 功能。
+禁用：禁用 ABL 的 ConsoleOut 功能。
+自动：保持默认行为。",
+CbsSetupDxeRMB,0x9210,0x9210,997,ABL Console Out Serial Port,ABL 控制台输出串口,
+CbsSetupDxeRMB,0x9210,0x9210,998,Specifies the type of console output serial port.,指定控制台输出串口的类型。,
+CbsSetupDxeRMB,0x9210,0x9210,999,LPC UART,LPC UART,
+CbsSetupDxeRMB,0x9210,0x9210,1000,FCH UART0,FCH UART0,
+CbsSetupDxeRMB,0x9210,0x9210,1001,FCH UART1,FCH UART1,
+CbsSetupDxeRMB,0x9210,0x9210,1002,FCH UART2,FCH UART2,
+CbsSetupDxeRMB,0x9210,0x9210,1003,FCH UART3,FCH UART3,
+CbsSetupDxeRMB,0x9210,0x9210,1004,ABL Console Out Boot Mode Select,ABL 控制台输出启动模式选择,
+CbsSetupDxeRMB,0x9210,0x9210,1005,No help string,无帮助说明,
+CbsSetupDxeRMB,0x9210,0x9210,1006,ALL,全部,
+CbsSetupDxeRMB,0x9210,0x9210,1007,S3/S0i3 only,仅 S3/S0i3,
+CbsSetupDxeRMB,0x9210,0x9210,1008,Normal boot only,仅正常启动,
+CbsSetupDxeRMB,0x9210,0x9210,1009,ABL PMU message Control,ABL PMU 消息控制,
+CbsSetupDxeRMB,0x9210,0x9210,1010,"To control the total number of PMU debug messages.
+Several major controls are listed below:
+1. Maximal debug messages (e.g., Eye contours)
+2. Detailed debug messages (e.g. Eye delays)
+3. Coarse debug messages (e.g. rank information)
+4. Stage completion
+5. Assertion messages
+6. Firmware completion messages only","用于控制 PMU 调试消息的总数。
+主要控制项包括：
+1. 最大调试消息（例如眼图轮廓）
+2. 详细调试消息（例如眼图延迟）
+3. 粗略调试消息（例如 Rank 信息）
+4. 阶段完成
+5. 断言消息
+6. 仅固件完成消息",
+CbsSetupDxeRMB,0x9210,0x9210,1011,Maximal debug messages,最大调试消息,
+CbsSetupDxeRMB,0x9210,0x9210,1012,Detailed debug message,详细调试消息,
+CbsSetupDxeRMB,0x9210,0x9210,1013,Coarse debug message,粗略调试消息,
+CbsSetupDxeRMB,0x9210,0x9210,1014,Stage completion,阶段完成,
+CbsSetupDxeRMB,0x9210,0x9210,1015,Assertion message,断言消息,
+CbsSetupDxeRMB,0x9210,0x9210,1016,Firmware completion message only,仅固件完成消息,
+CbsSetupDxeRMB,0x9210,0x9210,1017,Secured-core Auto enablement,安全核心自动启用,
+CbsSetupDxeRMB,0x9210,0x9210,1018,"If set to Disable, AGESA will delete EFI variable 'BuiltAsSecuredCorePC' if detected
+If set to Enable, AGESA will set EFI variable 'BuiltAsSecuredCorePC' to non-zero value
+If 'BuiltAsSecuredCorePC' set to non-zero, it will identify a device as Secure-core PC
+More detials refer to 'Secured-Core PC Identifier' in MSFT document.
+If set to Auto, ignore, AGESA will do nothing","若设为“禁用”，AGESA 会在检测到 EFI 变量 BuiltAsSecuredCorePC 时将其删除。
+若设为“启用”，AGESA 会将 EFI 变量 BuiltAsSecuredCorePC 设为非零值。
+若 BuiltAsSecuredCorePC 为非零值，系统将识别为安全核心 PC。
+更多详情请参阅 MSFT 文档中的“Secured-Core PC Identifier”。
+若设为“自动”，AGESA 将忽略该项且不执行任何操作。",
+CbsSetupDxeRMB,0x9210,0x9210,1019,Pluton (HSP) Options,Pluton（HSP）选项,
+CbsSetupDxeRMB,0x9210,0x9210,1020,AIM-T Options,AIM-T 选项,
+CbsSetupDxeRMB,0x9210,0x9210,1021,Intrusion Detection,入侵检测,
+CbsSetupDxeRMB,0x9210,0x9210,1022,Mixed DIMM config extended NUMA domain,混合 DIMM 配置扩展 NUMA 域,
+CbsSetupDxeRMB,0x9210,0x9210,1023,Mixed DIMM config extended NUMA domain in SRAT that contain only non-interleaving memory region but no processor.,SRAT 中的混合 DIMM 配置扩展 NUMA 域，该域仅包含非交错内存区域而不包含处理器。,
+CbsSetupDxeRMB,0x9210,0x9210,1024,FAR enforcement state,FAR 强制状态,
+CbsSetupDxeRMB,0x9210,0x9210,1025,"Enabled = FAR is permanently enforced in the CPU, the system can only boot from BIOS with update to date firmware stack as defined by SPL table. 
+Disabled  = FAR is NOT enforced in the CPU","启用 = FAR 在 CPU 中永久强制执行，系统只能从 BIOS 启动；BIOS 必须包含 SPL 表定义的最新固件栈。
+禁用 = FAR 不在 CPU 中强制执行。",
+CbsSetupDxeRMB,0x9210,0x9210,1026,SPL value in the CPU fuse,CPU 熔丝中的 SPL 值,
+CbsSetupDxeRMB,0x9210,0x9210,1027,The current SPL value in the CPU fuse which is converted from fuse bitmask,当前 CPU 熔丝中的 SPL 值，由熔丝位掩码转换得到。,
+CbsSetupDxeRMB,0x9210,0x9210,1028,SPL value in the SPL table,SPL 表中的 SPL 值,
+CbsSetupDxeRMB,0x9210,0x9210,1029,"if Initial SPL value is set to 0, the SPL fuse in the CPU will be upgraded to the SPL value in the SPL table at next boot.",如果初始 SPL 值为 0，则下次启动时会将 CPU 中的 SPL 熔丝更新为 SPL 表中的 SPL 值。,
+CbsSetupDxeRMB,0x9210,0x9210,1030,Initial SPL value for FAR,FAR 的初始 SPL 值,
+CbsSetupDxeRMB,0x9210,0x9210,1031,"Initial SPL value is only applicable when FAR switch is enabled.
+
+0 = initial SPL value is not set, SPL fuse will always follow the SPL value in the SPL table.
+
+Not 0 = if FAR has been enforced, BIOS will keep SPL fuse as it is. otherwise,  BIOS will enforce FAR and set SPL fuse to this initial SPL value.","初始 SPL 值仅在启用 FAR 开关时适用。
+
+0 = 未设置初始 SPL 值，SPL 熔丝始终跟随 SPL 表中的 SPL 值。
+
+非 0 = 若 FAR 已强制执行，BIOS 保持 SPL 熔丝不变；否则 BIOS 将强制执行 FAR，并把 SPL 熔丝设为该初始 SPL 值。",
+CbsSetupDxeRMB,0x9210,0x9210,1032,FAR Switch,FAR 开关,
+CbsSetupDxeRMB,0x9210,0x9210,1033,"Enabled  = if initial SPL value is 0, and FAR is NOT enforced, BIOS will enforce FAR and set SPL fuse to SPL value in the SPL table.
+        if initial SPL value is 0, and FAR is enforced, BIOS will update SPL fuse to SPL value in the SPL table.
+     if initial SPL value is not 0, and FAR is NOT enforced, BIOS will enforce FAR and set SPL fuse to initial SPL value.
+     if initial SPL value is not 0, and FAR is enforced, BIOS will keep SPL fuse as it is.
+
+Disabled = BIOS will NOT change FAR enforcement state and NOT set SPL fuse.","启用 = 若初始 SPL 值为 0 且 FAR 未强制执行，BIOS 将强制执行 FAR，并把 SPL 熔丝设为 SPL 表中的值。
+若初始 SPL 值为 0 且 FAR 已强制执行，BIOS 将把 SPL 熔丝更新为 SPL 表中的值。
+若初始 SPL 值非 0 且 FAR 未强制执行，BIOS 将强制执行 FAR，并把 SPL 熔丝设为初始 SPL 值。
+若初始 SPL 值非 0 且 FAR 已强制执行，BIOS 保持 SPL 熔丝不变。
+
+禁用 = BIOS 不改变 FAR 强制状态，也不设置 SPL 熔丝。",
+CbsSetupDxeRMB,0x9210,0x9210,1034,Pluton (HSP) X86 Firmware Support,Pluton（HSP）x86 固件支持,
+CbsSetupDxeRMB,0x9210,0x9210,1035,"Enable/Disable X86 firmware HSP related code path, including AGESA HSP module, SBIOS HSP related drivers.
+Auto - Depends on PcdAmdHspCoreEnable build value
+NOTE: PSP directory entry 0xB BIT36 have the highest priority.
+NOTE: This option will NOT put HSP hardware in disable state, to disable HSP hardware, you need setup PSP directory entry 0xB, BIT36 to 1.
+// EntryValue[36] = 0: Enable, HSP core is enabled.
+// EntryValue[36] = 1: Disable, HSP core is disabled then PSP will gate the HSP clock, no further PSP to HSP commands. System will boot without HSP.
+
+ ","启用或禁用 x86 固件 HSP 相关代码路径，包括 AGESA HSP 模块和 SBIOS HSP 相关驱动。
+自动：取决于 PcdAmdHspCoreEnable 构建值。
+注意：PSP 目录项 0xB 的 BIT36 具有最高优先级。
+注意：此选项不会将 HSP 硬件置于禁用状态；如需禁用 HSP 硬件，需将 PSP 目录项 0xB 的 BIT36 设为 1。
+// EntryValue[36] = 0：启用，HSP 核心已启用。
+// EntryValue[36] = 1：禁用，HSP 核心已禁用，随后 PSP 会关闭 HSP 时钟，不再发送 PSP 到 HSP 的命令。系统将在无 HSP 的情况下启动。
+
+",
+CbsSetupDxeRMB,0x9210,0x9210,1036,Pluton (HSP) UART,Pluton（HSP）UART,
+CbsSetupDxeRMB,0x9210,0x9210,1037,"HSP Firmware will print debug information to FCH UART, select to enable/disable this function, By default it will be disabled.",HSP 固件会向 FCH UART 输出调试信息；选择以启用或禁用此功能。默认禁用。,
+CbsSetupDxeRMB,0x9210,0x9210,1038,Pluton (HSP) UART Port,Pluton（HSP）UART 端口,
+CbsSetupDxeRMB,0x9210,0x9210,1039,"HSP Firmware will print debug information to FCH UART, select which FCH UART port to use. If auto selected, UART2 will be used",HSP 固件会向 FCH UART 输出调试信息；选择要使用的 FCH UART 端口。若选择自动，将使用 UART2。,
+CbsSetupDxeRMB,0x9210,0x9210,1040,UART 0,UART 0,
+CbsSetupDxeRMB,0x9210,0x9210,1041,UART 1,UART 1,
+CbsSetupDxeRMB,0x9210,0x9210,1042,UART 2,UART 2,
+CbsSetupDxeRMB,0x9210,0x9210,1043,UART 3,UART 3,
+CbsSetupDxeRMB,0x9210,0x9210,1044,UART 4,UART 4,
+CbsSetupDxeRMB,0x9210,0x9210,1045,UART 5,UART 5,
+CbsSetupDxeRMB,0x9210,0x9210,1046,UART 6,UART 6,
+CbsSetupDxeRMB,0x9210,0x9210,1047,UART 7,UART 7,
+CbsSetupDxeRMB,0x9210,0x9210,1048,Pluton (HSP) FIPS,Pluton（HSP）FIPS,
+CbsSetupDxeRMB,0x9210,0x9210,1049,Enable FIPS mode for HSP,为 HSP 启用 FIPS 模式,
+CbsSetupDxeRMB,0x9210,0x9210,1050,Pluton (HSP) FIPS zeroization,Pluton（HSP）FIPS 清零,
+CbsSetupDxeRMB,0x9210,0x9210,1051,HSP FIPS zeroization enable/disable,启用或禁用 HSP FIPS 清零,
+CbsSetupDxeRMB,0x9210,0x9210,1052,Pluton (HSP) ACPI Fence Enable,启用 Pluton（HSP）ACPI Fence,
+CbsSetupDxeRMB,0x9210,0x9210,1053,"HSP ACPI fence enable/disable, 0: PCI Fence, 1: ACPI Fence
+This for debug only, no need to set in production.
+If set to Auto, ACPI Fence will be set by default except RMB A0
+","HSP ACPI Fence 启用/禁用；0：PCI Fence；1：ACPI Fence。
+此项仅用于调试，无需在生产环境中设置。
+若设为自动，除 RMB A0 外将默认启用 ACPI Fence。
+",
+CbsSetupDxeRMB,0x9210,0x9210,1054,AGESA MPM support,AGESA MPM 支持,
+CbsSetupDxeRMB,0x9210,0x9210,1055,"Only works on the platform which is AIM-T capable, turn off all MPM related feature for both wired KVM and wireless manageability",仅适用于支持 AIM-T 的平台；关闭有线 KVM 和无线可管理性相关的全部 MPM 功能。,
+CbsSetupDxeRMB,0x9210,0x9210,1056,KVM for Wired Manageability,有线可管理性 KVM,
+CbsSetupDxeRMB,0x9210,0x9210,1057,"Only works on the platform which is AIM-T capable, Switch to turn off Wired KVM",仅适用于支持 AIM-T 的平台；用于关闭有线 KVM。,
+CbsSetupDxeRMB,0x9210,0x9210,1058,Wireless Manageability,无线可管理性,
+CbsSetupDxeRMB,0x9210,0x9210,1059,"Only works on the platform which is AIM-T capable, Turn off All WirelessManageability related functions: KVM, TCR, PLDM, ALERT",仅适用于支持 AIM-T 的平台；关闭无线可管理性相关的全部功能：KVM、TCR、PLDM、ALERT。,
+CbsSetupDxeRMB,0x9210,0x9210,1060,KVM for Wireless Manageability,无线可管理性 KVM,
+CbsSetupDxeRMB,0x9210,0x9210,1061,"Only works on the platform which is AIM-T capable , Switch to turn off Wireless KVM",仅适用于支持 AIM-T 的平台；用于关闭无线 KVM。,
+CbsSetupDxeRMB,0x9210,0x9210,1062,MPM attribute control,MPM 属性控制,
+CbsSetupDxeRMB,0x9210,0x9210,1063,Used to control the active behavior of Wireless Manageability and KVM for Wired Manageability options,用于控制无线可管理性和有线可管理性 KVM 选项的活动行为。,
+CbsSetupDxeRMB,0x9210,0x9210,1064,TCR for Wireless Manageability,无线可管理性 TCR,
+CbsSetupDxeRMB,0x9210,0x9210,1065,"Only works on the platform which is AIM-T capable 
+Switch for MPM Text console redirection
+","仅适用于支持 AIM-T 的平台。
+用于切换 MPM 文本控制台重定向。
+",
+CbsSetupDxeRMB,0x9210,0x9210,1066,Intrusion Detection Control,入侵检测控制,
+CbsSetupDxeRMB,0x9210,0x9210,1067,"Intrusion Detection settings should be configured by system administrator only, please input correct password.to show related settings",入侵检测设置只能由系统管理员配置，请输入正确密码以显示相关设置。,
+CbsSetupDxeRMB,0x9210,0x9210,1068,Intrusion Detection Enable,启用入侵检测,
+CbsSetupDxeRMB,0x9210,0x9210,1069,"Control Intrusion detection feature enablement
+
+Enabled=Intrusion detection feature is enabled
+Disabled=Intrusion detection feature is disabled","控制入侵检测功能是否启用。
+
+启用 = 已启用入侵检测功能。
+禁用 = 已禁用入侵检测功能。",
+CbsSetupDxeRMB,0x9210,0x9210,1070,Log Intrusion Event,记录入侵事件,
+CbsSetupDxeRMB,0x9210,0x9210,1071,"Intrusion event should be logged or not when intrusion is detected
+
+Enabled=System will log intrusion event when intrusion is detected
+Disabled=System will not log intrusion event when intrusion is detected","检测到入侵时是否记录入侵事件。
+
+启用 = 检测到入侵时记录事件。
+禁用 = 检测到入侵时不记录事件。",
+CbsSetupDxeRMB,0x9210,0x9210,1072,Clear TPM,清除 TPM,
+CbsSetupDxeRMB,0x9210,0x9210,1073,"TPM should be cleared or not when intrusion is detected
+
+Enabled=System will clear TPM when intrusion is detected
+Disabled=System will not clear TPM when intrusion is detected","检测到入侵时是否清除 TPM。
+
+启用 = 检测到入侵时清除 TPM。
+禁用 = 检测到入侵时不清除 TPM。",
+CbsSetupDxeRMB,0x9210,0x9210,1074,Power Off System,关闭系统电源,
+CbsSetupDxeRMB,0x9210,0x9210,1075,"System will be powered off forcibly or not when intrusion is detected
+
+Enabled=System will be powered off forcibly when intrusion is detected
+Disabled=System will not be powered off forcibly when intrusion is detected","检测到入侵时是否强制关闭系统。
+
+启用 = 检测到入侵时强制关闭系统。
+禁用 = 检测到入侵时不强制关闭系统。",
+CbsSetupDxeRMB,0x9210,0x9210,1076,PROM21 Chipset PCIe Port Configuration Options,PROM21 芯片组 PCIe 端口配置选项,
+CbsSetupDxeRMB,0x9210,0x9210,1077,PROM21 Chipset SATA Configuration Options,PROM21 芯片组 SATA 配置选项,
+CbsSetupDxeRMB,0x9210,0x9210,1078,PROM21 Chipset USB Configuration Options,PROM21 芯片组 USB 配置选项,
+CbsSetupDxeRMB,0x9210,0x9210,1079,PROM21L.1/2/3 USB Port Configuration Options,PROM21L.1/2/3 USB 端口配置选项,
+CbsSetupDxeRMB,0x9210,0x9210,1080,PROM21L.4 USB Port Configuration Options,PROM21L.4 USB 端口配置选项,
+CbsSetupDxeRMB,0x9210,0x9210,1081,Secondary PROM21 Chipset PCIe Port Configuration Options,第二 PROM21 芯片组 PCIe 端口配置选项,
+CbsSetupDxeRMB,0x9210,0x9210,1082,Secondary PROM21 Chipset SATA Configuration Options,第二 PROM21 芯片组 SATA 配置选项,
+CbsSetupDxeRMB,0x9210,0x9210,1083,Secondary PROM21 Chipset USB Configuration Options,第二 PROM21 芯片组 USB 配置选项,
+CbsSetupDxeRMB,0x9210,0x9210,1084,Secondary PROM21L.1/2/3 USB Port Configuration Options,第二 PROM21L.1/2/3 USB 端口配置选项,
+CbsSetupDxeRMB,0x9210,0x9210,1085,Secondary PROM21L.4 USB Port Configuration Options,第二 PROM21L.4 USB 端口配置选项,
+CbsSetupDxeRMB,0x9210,0x9210,1086,PCIe Port 0,PCIe 端口 0,
+CbsSetupDxeRMB,0x9210,0x9210,1087,Enable/Disable Switch Downstream Port 0,启用或禁用交换芯片下行端口 0,
+CbsSetupDxeRMB,0x9210,0x9210,1088,PCIe Port 1,PCIe 端口 1,
+CbsSetupDxeRMB,0x9210,0x9210,1089,Enable/Disable Switch Downstream Port 1,启用或禁用交换芯片下行端口 1,
+CbsSetupDxeRMB,0x9210,0x9210,1090,PCIe Port 2,PCIe 端口 2,
+CbsSetupDxeRMB,0x9210,0x9210,1091,Enable/Disable Switch Downstream Port 2,启用或禁用交换芯片下行端口 2,
+CbsSetupDxeRMB,0x9210,0x9210,1092,PCIe Port 3,PCIe 端口 3,
+CbsSetupDxeRMB,0x9210,0x9210,1093,Enable/Disable Switch Downstream Port 3,启用或禁用交换芯片下行端口 3,
+CbsSetupDxeRMB,0x9210,0x9210,1094,PCIe Port 4,PCIe 端口 4,
+CbsSetupDxeRMB,0x9210,0x9210,1095,Enable/Disable Switch Downstream Port 4,启用或禁用交换芯片下行端口 4,
+CbsSetupDxeRMB,0x9210,0x9210,1096,PCIe Port 5,PCIe 端口 5,
+CbsSetupDxeRMB,0x9210,0x9210,1097,Enable/Disable Switch Downstream Port 5,启用或禁用交换芯片下行端口 5,
+CbsSetupDxeRMB,0x9210,0x9210,1098,PCIe Port 6,PCIe 端口 6,
+CbsSetupDxeRMB,0x9210,0x9210,1099,Enable/Disable Switch Downstream Port 6,启用或禁用交换芯片下行端口 6,
+CbsSetupDxeRMB,0x9210,0x9210,1100,PCIe Port 7,PCIe 端口 7,
+CbsSetupDxeRMB,0x9210,0x9210,1101,Enable/Disable Switch Downstream Port 7,启用或禁用交换芯片下行端口 7,
+CbsSetupDxeRMB,0x9210,0x9210,1102,PCIe Port 8,PCIe 端口 8,
+CbsSetupDxeRMB,0x9210,0x9210,1103,Enable/Disable Switch Downstream Port 8,启用或禁用交换芯片下行端口 8,
+CbsSetupDxeRMB,0x9210,0x9210,1104,PCIe Port 9,PCIe 端口 9,
+CbsSetupDxeRMB,0x9210,0x9210,1105,Enable/Disable Switch Downstream Port 9,启用或禁用交换芯片下行端口 9,
+CbsSetupDxeRMB,0x9210,0x9210,1106,PCIe Port 10,PCIe 端口 10,
+CbsSetupDxeRMB,0x9210,0x9210,1107,Enable/Disable Switch Downstream Port 10,启用或禁用交换芯片下行端口 10,
+CbsSetupDxeRMB,0x9210,0x9210,1108,PCIe Port 11,PCIe 端口 11,
+CbsSetupDxeRMB,0x9210,0x9210,1109,Enable/Disable Switch Downstream Port 11,启用或禁用交换芯片下行端口 11,
+CbsSetupDxeRMB,0x9210,0x9210,1110,PCIe Port 12,PCIe 端口 12,
+CbsSetupDxeRMB,0x9210,0x9210,1111,"Enable/Disable Switch Downstream Port 12
+(Note: Disable this port will also disable USB xHCI controller.)","启用或禁用交换芯片下行端口 12
+（注意：禁用此端口也会禁用 USB xHCI 控制器。）",
+CbsSetupDxeRMB,0x9210,0x9210,1112,PCIe Port 13,PCIe 端口 13,
+CbsSetupDxeRMB,0x9210,0x9210,1113,"Enable/Disable Switch Downstream Port 13
+(Note: Disable this port will also disable SATA AHCI controller.)","启用或禁用交换芯片下行端口 13
+（注意：禁用此端口也会禁用 SATA AHCI 控制器。）",
+CbsSetupDxeRMB,0x9210,0x9210,1114,SATA Mode,SATA 模式,
+CbsSetupDxeRMB,0x9210,0x9210,1115,SATA Port 0,SATA 端口 0,
+CbsSetupDxeRMB,0x9210,0x9210,1116,AHCI SATA port 0 enable ,启用 AHCI SATA 端口 0,
+CbsSetupDxeRMB,0x9210,0x9210,1117,SATA Port 1,SATA 端口 1,
+CbsSetupDxeRMB,0x9210,0x9210,1118,AHCI SATA port 1 enable ,启用 AHCI SATA 端口 1,
+CbsSetupDxeRMB,0x9210,0x9210,1119,SATA Port 2,SATA 端口 2,
+CbsSetupDxeRMB,0x9210,0x9210,1120,AHCI SATA port 2 enable ,启用 AHCI SATA 端口 2,
+CbsSetupDxeRMB,0x9210,0x9210,1121,SATA Port 3,SATA 端口 3,
+CbsSetupDxeRMB,0x9210,0x9210,1122,AHCI SATA port 3 enable ,启用 AHCI SATA 端口 3,
+CbsSetupDxeRMB,0x9210,0x9210,1123,Device Sleep for AHCI Port 0,AHCI 端口 0 设备休眠,
+CbsSetupDxeRMB,0x9210,0x9210,1124,Enable/Disable Device Sleep for AHCI port 0,启用或禁用 AHCI 端口 0 的设备休眠,
+CbsSetupDxeRMB,0x9210,0x9210,1125,Device Sleep for AHCI Port 1,AHCI 端口 1 设备休眠,
+CbsSetupDxeRMB,0x9210,0x9210,1126,Enable/Disable Device Sleep for AHCI port 1,启用或禁用 AHCI 端口 1 的设备休眠,
+CbsSetupDxeRMB,0x9210,0x9210,1127,Device Sleep for AHCI Port 2,AHCI 端口 2 设备休眠,
+CbsSetupDxeRMB,0x9210,0x9210,1128,Enable/Disable Device Sleep for AHCI port 2,启用或禁用 AHCI 端口 2 的设备休眠,
+CbsSetupDxeRMB,0x9210,0x9210,1129,Device Sleep for AHCI Port 3,AHCI 端口 3 设备休眠,
+CbsSetupDxeRMB,0x9210,0x9210,1130,Enable/Disable Device Sleep for AHCI port 3,启用或禁用 AHCI 端口 3 的设备休眠,
+CbsSetupDxeRMB,0x9210,0x9210,1131,USB3 Port 0,USB3 端口 0,
+CbsSetupDxeRMB,0x9210,0x9210,1132,Enable/Disable xHCI GEN2(<-> 5G) for Port 0,启用或禁用 xHCI GEN2（<-> 5G） 用于端口 0,
+CbsSetupDxeRMB,0x9210,0x9210,1133,GEN1 (5G),GEN1（5G）,
+CbsSetupDxeRMB,0x9210,0x9210,1134,GEN2,GEN2,
+CbsSetupDxeRMB,0x9210,0x9210,1135,USB3 Port 1,USB3 端口 2,
+CbsSetupDxeRMB,0x9210,0x9210,1136,Enable/Disable xHCI GEN2(<-> 5G) for Port 1,启用或禁用 xHCI GEN2（<-> 5G） 用于端口 1,
+CbsSetupDxeRMB,0x9210,0x9210,1137,USB3 Port 2,USB3 端口 3,
+CbsSetupDxeRMB,0x9210,0x9210,1138,Enable/Disable xHCI GEN2(<-> 5G) for Port 2,启用或禁用 xHCI GEN2（<-> 5G） 用于端口 2,
+CbsSetupDxeRMB,0x9210,0x9210,1139,USB3 Port 3,USB3 端口 4,
+CbsSetupDxeRMB,0x9210,0x9210,1140,Enable/Disable xHCI GEN2(<-> 5G) for Port 3,启用或禁用 xHCI GEN2（<-> 5G） 用于端口 3,
+CbsSetupDxeRMB,0x9210,0x9210,1141,USB3 Port 4,USB3 端口 5,
+CbsSetupDxeRMB,0x9210,0x9210,1142,Enable/Disable xHCI GEN2(<-> 5G) for Port 4,启用或禁用 xHCI GEN2（<-> 5G） 用于端口 4,
+CbsSetupDxeRMB,0x9210,0x9210,1143,USB3 Port 5,USB3 端口 6,
+CbsSetupDxeRMB,0x9210,0x9210,1144,Enable/Disable xHCI GEN2(<-> 5G) for Port 5,启用或禁用 xHCI GEN2（<-> 5G） 用于端口 5,
+CbsSetupDxeRMB,0x9210,0x9210,1145,USB3 Port 0,USB3 端口 0,
+CbsSetupDxeRMB,0x9210,0x9210,1146,Gen2x1,Gen2x1,
+CbsSetupDxeRMB,0x9210,0x9210,1147,Gen2x2,Gen2x2,
+CbsSetupDxeRMB,0x9210,0x9210,1148,USB3 Port 1,USB3 端口 3,
+CbsSetupDxeRMB,0x9210,0x9210,1149,USB3 Port 2,USB3 端口 4,
+CbsSetupDxeRMB,0x9210,0x9210,1150,USB3 Port 3,USB3 端口 5,
+CbsSetupDxeRMB,0x9210,0x9210,1151,USB3 Port 4,USB3 端口 6,
+CbsSetupDxeRMB,0x9210,0x9210,1152,USB3 Port 5,USB3 端口 7,
+CbsSetupDxeRMB,0x9210,0x9210,1153,USB2 Port 0,USB2 端口 0,
+CbsSetupDxeRMB,0x9210,0x9210,1154,USB2 Port 0,USB2 端口 0,
+CbsSetupDxeRMB,0x9210,0x9210,1155,USB2 Port 1,USB2 端口 1,
+CbsSetupDxeRMB,0x9210,0x9210,1156,USB2 Port 1,USB2 端口 1,
+CbsSetupDxeRMB,0x9210,0x9210,1157,USB2 Port 2,USB2 端口 2,
+CbsSetupDxeRMB,0x9210,0x9210,1158,USB2 Port 2,USB2 端口 2,
+CbsSetupDxeRMB,0x9210,0x9210,1159,USB2 Port 3,USB2 端口 3,
+CbsSetupDxeRMB,0x9210,0x9210,1160,USB2 Port 3,USB2 端口 3,
+CbsSetupDxeRMB,0x9210,0x9210,1161,USB2 Port 4,USB2 端口 4,
+CbsSetupDxeRMB,0x9210,0x9210,1162,USB2 Port 4,USB2 端口 4,
+CbsSetupDxeRMB,0x9210,0x9210,1163,USB2 Port 5,USB2 端口 5,
+CbsSetupDxeRMB,0x9210,0x9210,1164,USB2 Port 5,USB2 端口 5,
+CbsSetupDxeRMB,0x9210,0x9210,1165,USB2 Port 6,USB2 端口 6,
+CbsSetupDxeRMB,0x9210,0x9210,1166,USB2 Port 6,USB2 端口 6,
+CbsSetupDxeRMB,0x9210,0x9210,1167,USB2 Port 7,USB2 端口 7,
+CbsSetupDxeRMB,0x9210,0x9210,1168,USB2 Port 7,USB2 端口 7,
+CbsSetupDxeRMB,0x9210,0x9210,1169,USB2 Port 8,USB2 端口 8,
+CbsSetupDxeRMB,0x9210,0x9210,1170,USB2 Port 8,USB2 端口 8,
+CbsSetupDxeRMB,0x9210,0x9210,1171,USB2 Port 9,USB2 端口 9,
+CbsSetupDxeRMB,0x9210,0x9210,1172,USB2 Port 9,USB2 端口 9,
+CbsSetupDxeRMB,0x9210,0x9210,1173,USB2 Port 10,USB2 端口 10,
+CbsSetupDxeRMB,0x9210,0x9210,1174,USB2 Port 10,USB2 端口 10,
+CbsSetupDxeRMB,0x9210,0x9210,1175,USB2 Port 11,USB2 端口 11,
+CbsSetupDxeRMB,0x9210,0x9210,1176,USB2 Port 11,USB2 端口 11,
+CbsSetupDxeRMB,0x9210,0x9210,1177,USB3 Port 0,USB3 端口 0,
+CbsSetupDxeRMB,0x9210,0x9210,1178,USB3 Port 1,USB3 端口 1,
+CbsSetupDxeRMB,0x9210,0x9210,1179,USB3 Port 2,USB3 端口 2,
+CbsSetupDxeRMB,0x9210,0x9210,1180,USB3 Port 3,USB3 端口 3,
+CbsSetupDxeRMB,0x9210,0x9210,1181,USB2 Port 0,USB2 端口 0,
+CbsSetupDxeRMB,0x9210,0x9210,1182,USB2 Port 1,USB2 端口 1,
+CbsSetupDxeRMB,0x9210,0x9210,1183,USB2 Port 2,USB2 端口 2,
+CbsSetupDxeRMB,0x9210,0x9210,1184,USB2 Port 3,USB2 端口 3,
+CbsSetupDxeRMB,0x9210,0x9210,1185,USB2 Port 4,USB2 端口 4,
+CbsSetupDxeRMB,0x9210,0x9210,1186,USB2 Port 5,USB2 端口 5,
+CbsSetupDxeRMB,0x9210,0x9210,1187,USB2 Port 6,USB2 端口 6,
+CbsSetupDxeRMB,0x9210,0x9210,1188,USB2 Port 7,USB2 端口 7,
+CbsSetupDxeRMB,0x9210,0x9210,1189,USB2 Port 8,USB2 端口 8,
+CbsSetupDxeRMB,0x9210,0x9210,1190,USB2 Port 9,USB2 端口 9,
+CbsSetupDxeRMB,0x9210,0x9210,1191,PCIe Port 0,PCIe 端口 0,
+CbsSetupDxeRMB,0x9210,0x9210,1192,PCIe Port 1,PCIe 端口 1,
+CbsSetupDxeRMB,0x9210,0x9210,1193,PCIe Port 2,PCIe 端口 2,
+CbsSetupDxeRMB,0x9210,0x9210,1194,PCIe Port 3,PCIe 端口 3,
+CbsSetupDxeRMB,0x9210,0x9210,1195,PCIe Port 4,PCIe 端口 4,
+CbsSetupDxeRMB,0x9210,0x9210,1196,PCIe Port 5,PCIe 端口 5,
+CbsSetupDxeRMB,0x9210,0x9210,1197,PCIe Port 6,PCIe 端口 6,
+CbsSetupDxeRMB,0x9210,0x9210,1198,PCIe Port 7,PCIe 端口 7,
+CbsSetupDxeRMB,0x9210,0x9210,1199,PCIe Port 8,PCIe 端口 8,
+CbsSetupDxeRMB,0x9210,0x9210,1200,PCIe Port 9,PCIe 端口 9,
+CbsSetupDxeRMB,0x9210,0x9210,1201,PCIe Port 10,PCIe 端口 10,
+CbsSetupDxeRMB,0x9210,0x9210,1202,PCIe Port 11,PCIe 端口 11,
+CbsSetupDxeRMB,0x9210,0x9210,1203,PCIe Port 12,PCIe 端口 12,
+CbsSetupDxeRMB,0x9210,0x9210,1204,PCIe Port 13,PCIe 端口 13,
+CbsSetupDxeRMB,0x9210,0x9210,1205,SATA Mode,SATA 模式,
+CbsSetupDxeRMB,0x9210,0x9210,1206,SATA Port 0,SATA 端口 0,
+CbsSetupDxeRMB,0x9210,0x9210,1207,SATA Port 1,SATA 端口 1,
+CbsSetupDxeRMB,0x9210,0x9210,1208,SATA Port 2,SATA 端口 2,
+CbsSetupDxeRMB,0x9210,0x9210,1209,SATA Port 3,SATA 端口 3,
+CbsSetupDxeRMB,0x9210,0x9210,1210,Device Sleep for AHCI Port 0,AHCI 端口 0 设备休眠,
+CbsSetupDxeRMB,0x9210,0x9210,1211,Device Sleep for AHCI Port 1,AHCI 端口 1 设备休眠,
+CbsSetupDxeRMB,0x9210,0x9210,1212,Device Sleep for AHCI Port 2,AHCI 端口 2 设备休眠,
+CbsSetupDxeRMB,0x9210,0x9210,1213,Device Sleep for AHCI Port 3,AHCI 端口 3 设备休眠,
+CbsSetupDxeRMB,0x9210,0x9210,1214,USB3 Port 0,USB3 端口 0,
+CbsSetupDxeRMB,0x9210,0x9210,1215,USB3 Port 1,USB3 端口 1,
+CbsSetupDxeRMB,0x9210,0x9210,1216,USB3 Port 2,USB3 端口 2,
+CbsSetupDxeRMB,0x9210,0x9210,1217,USB3 Port 3,USB3 端口 3,
+CbsSetupDxeRMB,0x9210,0x9210,1218,USB3 Port 4,USB3 端口 4,
+CbsSetupDxeRMB,0x9210,0x9210,1219,USB3 Port 5,USB3 端口 5,
+CbsSetupDxeRMB,0x9210,0x9210,1220,USB3 Port 0,USB3 端口 0,
+CbsSetupDxeRMB,0x9210,0x9210,1221,USB3 Port 1,USB3 端口 1,
+CbsSetupDxeRMB,0x9210,0x9210,1222,USB3 Port 2,USB3 端口 2,
+CbsSetupDxeRMB,0x9210,0x9210,1223,USB3 Port 3,USB3 端口 3,
+CbsSetupDxeRMB,0x9210,0x9210,1224,USB3 Port 4,USB3 端口 4,
+CbsSetupDxeRMB,0x9210,0x9210,1225,USB3 Port 5,USB3 端口 5,
+CbsSetupDxeRMB,0x9210,0x9210,1226,USB2 Port 0,USB2 端口 0,
+CbsSetupDxeRMB,0x9210,0x9210,1227,USB2 Port 1,USB2 端口 1,
+CbsSetupDxeRMB,0x9210,0x9210,1228,USB2 Port 2,USB2 端口 2,
+CbsSetupDxeRMB,0x9210,0x9210,1229,USB2 Port 3,USB2 端口 3,
+CbsSetupDxeRMB,0x9210,0x9210,1230,USB2 Port 4,USB2 端口 4,
+CbsSetupDxeRMB,0x9210,0x9210,1231,USB2 Port 5,USB2 端口 5,
+CbsSetupDxeRMB,0x9210,0x9210,1232,USB2 Port 6,USB2 端口 6,
+CbsSetupDxeRMB,0x9210,0x9210,1233,USB2 Port 7,USB2 端口 7,
+CbsSetupDxeRMB,0x9210,0x9210,1234,USB2 Port 8,USB2 端口 8,
+CbsSetupDxeRMB,0x9210,0x9210,1235,USB2 Port 9,USB2 端口 9,
+CbsSetupDxeRMB,0x9210,0x9210,1236,USB2 Port 10,USB2 端口 10,
+CbsSetupDxeRMB,0x9210,0x9210,1237,USB2 Port 11,USB2 端口 11,
+CbsSetupDxeRMB,0x9210,0x9210,1238,USB3 Port 0,USB3 端口 0,
+CbsSetupDxeRMB,0x9210,0x9210,1239,USB3 Port 1,USB3 端口 1,
+CbsSetupDxeRMB,0x9210,0x9210,1240,USB3 Port 2,USB3 端口 2,
+CbsSetupDxeRMB,0x9210,0x9210,1241,USB3 Port 3,USB3 端口 3,
+CbsSetupDxeRMB,0x9210,0x9210,1242,USB2 Port 0,USB2 端口 0,
+CbsSetupDxeRMB,0x9210,0x9210,1243,USB2 Port 1,USB2 端口 1,
+CbsSetupDxeRMB,0x9210,0x9210,1244,USB2 Port 2,USB2 端口 2,
+CbsSetupDxeRMB,0x9210,0x9210,1245,USB2 Port 3,USB2 端口 3,
+CbsSetupDxeRMB,0x9210,0x9210,1246,USB2 Port 4,USB2 端口 4,
+CbsSetupDxeRMB,0x9210,0x9210,1247,USB2 Port 5,USB2 端口 5,
+CbsSetupDxeRMB,0x9210,0x9210,1248,USB2 Port 6,USB2 端口 6,
+CbsSetupDxeRMB,0x9210,0x9210,1249,USB2 Port 7,USB2 端口 7,
+CbsSetupDxeRMB,0x9210,0x9210,1250,USB2 Port 8,USB2 端口 8,
+CbsSetupDxeRMB,0x9210,0x9210,1251,USB2 Port 9,USB2 端口 9,

@@ -1,0 +1,326 @@
+{
+  "revisions": [
+    "b7a715f7c03c45c6b4575bf88596bfd79658b8ce",
+    "d46aa46c8361194521391aa581593e556c707c6e"
+  ],
+  "normalization": "UTF-8 without BOM; CRLF normalized to LF",
+  "files": {
+    "MdeModulePkg/Application/UiApp/FrontPage.c": {
+      "source": [
+        "84e4b6eada71f9e66e190003b94b4c522e6ddb6812403df4f30e65ba892e3896",
+        "6556041107be92ceabf0750c3906adcbfcf95b9b844b558eba45615fcdd000bd"
+      ],
+      "localized": [
+        "c2c6a95ce7260d81bbc341afb3df247ce9d7c3e7bb2e47e9b1ec5d5d4bf11297",
+        "22fec5ba0a1369dfffe6a06ebdb08d4f46796173e060412806f6153bb5c3127f"
+      ]
+    },
+    "MdeModulePkg/Application/UiApp/FrontPageCustomizedUi.c": {
+      "source": [
+        "3cb8d396333623d627250db3f26a9fc8d9779dc937400ab46930c3b6eb93d8d2"
+      ],
+      "localized": [
+        "b09bc23e862472520cf76b57d4386b425ac0c5cbe0af0300b4f6994f0612fd59"
+      ]
+    },
+    "MdeModulePkg/Application/UiApp/FrontPageCustomizedUiSupport.c": {
+      "source": [
+        "ffbb2ec843c5fb69442f1eaf8e8b678f75d7cd5c8d7cb8966311511b108dc3ee"
+      ],
+      "localized": [
+        "0ffacc3e39ec4dd12e94ee5d584b218b05f25ffb39c823c25e494cdb21534029"
+      ]
+    },
+    "MdeModulePkg/Application/UiApp/FrontPageCustomizedUiSupport.h": {
+      "source": [
+        "b53830de8907b9541d003e1fbc88a6cad3c08dd7ad4f29e07590893d8de8bcac"
+      ],
+      "localized": [
+        "12b836497b6541fa5dc0314122d97005998cdfb7bda668cfde99fd18fcec7c24"
+      ]
+    },
+    "MdeModulePkg/Application/UiApp/FrontPageStrings.uni": {
+      "source": [
+        "aeabf131b06c1b27455ada4d6ca515e28bee102e2f20fb49bdfdc430ffe3b6db"
+      ],
+      "localized": [
+        "83c6dd02990c80318fbfbee0e268994fe3dd9f981259ada961becd0db8c93763"
+      ],
+      "legacy_localized": [
+        "0b4e7f6b5415d5577268ab7ec14ee2536138071aa3c56b62e410099f921d3146"
+      ]
+    },
+    "MdeModulePkg/Application/UiApp/UiApp.inf": {
+      "source": [
+        "149dd69d3122093fd18634cc45df9fe45ad3a219b023822c19ab39a77d7fb0ec"
+      ],
+      "localized": [
+        "5eb2c88de58a5ae452a13a31850367baa7fe78199ca2145e4d9d7dea9e8bd757"
+      ]
+    },
+    "MdeModulePkg/Application/UiApp/UiApp.uni": {
+      "source": [
+        "fee8a6bf677f4e6639e1c566a83a034c3eae751aba6836e5b2b3c242a37f7af9"
+      ],
+      "localized": [
+        "c4d0d03201a9f00ac348e0dc185ded569265d3c2e726c9593962301be5c8d03b"
+      ],
+      "legacy_localized": [
+        "f444e2fee7b9ab38f0d04c7de980b4dd5871990443116faf9cafe6682d9f04cf"
+      ]
+    },
+    "MdeModulePkg/Application/UiApp/UiAppExtra.uni": {
+      "source": [
+        "d20f92785085d82aa21140a59d69e6b672c370348b31c5d45e0a8668e1d5f0b9"
+      ],
+      "localized": [
+        "41ebede8f63d216c05922febd5a0d4f572bca13c3ce3e1b25b02c8be93ea8ef0"
+      ],
+      "legacy_localized": [
+        "95b89bbee01a3343a2aa2236f1d3672071c3ca05a5d5a28e2f41b6bad9d89118"
+      ]
+    },
+    "MdeModulePkg/Library/BootMaintenanceManagerUiLib/BootMaintenanceManagerStrings.uni": {
+      "source": [
+        "f7b198f60224709bde51f6608528289272d1331e0587647014f631c00b0bec34"
+      ],
+      "localized": [
+        "2cff5cd21fd4c154ef242f8869328fa529b115d0b7c0b36ed150afa51fa2e854"
+      ],
+      "legacy_localized": [
+        "de8ca9a1faab1b19942b0939351a4009d37e4b1b237dc093836ca1b13af567c2"
+      ]
+    },
+    "MdeModulePkg/Library/BootMaintenanceManagerUiLib/BootMaintenanceManagerUiLib.uni": {
+      "source": [
+        "1474d148d62bf5b87c999c9c60517d23a2699392ae2ba6c236c0fe1366938f6a"
+      ],
+      "localized": [
+        "0d432725fa98d09249171af21c7875febce95f3d222cab91654bad342877fead"
+      ],
+      "legacy_localized": [
+        "9fd88f15511dfdbf4391c672bebc736d17c807696666e8487456b6e2377111c9"
+      ]
+    },
+    "MdeModulePkg/Library/BootMaintenanceManagerUiLib/BootOption.c": {
+      "source": [
+        "122312cbc0c5958511b673d6760c42d1530282a05a83ec164dc6a5f0f385ff80"
+      ],
+      "localized": [
+        "f4d4a3af9410f20efd1420dd3120db3ec101688a9b6f397fa84356cdefeeea16"
+      ]
+    },
+    "MdeModulePkg/Library/BootManagerUiLib/BootManager.c": {
+      "source": [
+        "74d77e957c998d7d8ba14343fd6aed465f466d0028f3c8a84c54b3f46518edc0"
+      ],
+      "localized": [
+        "2ce5e290df26577c1c0656c62aecb9b5935ef6de1303c4e0b1f7124802ded753"
+      ]
+    },
+    "MdeModulePkg/Library/BootManagerUiLib/BootManagerStrings.uni": {
+      "source": [
+        "041768f8870b6e6812a272ef24a0adfc6834d68ac9f39a4fdd04dd83e46a3a9d"
+      ],
+      "localized": [
+        "6a0ee377e86a461b1c15e8b3dfb829c555cc9954ac68da8657dc7e6668df7897"
+      ],
+      "legacy_localized": [
+        "90d85cd53b044b2c217360ebb906086e96ac9f61b4b5021887ac2a6a778f67c2"
+      ]
+    },
+    "MdeModulePkg/Library/BootManagerUiLib/BootManagerUiLib.uni": {
+      "source": [
+        "f731558d858d25ffb97fcbda055e58285c3beb832f8e74f2b93b7adc6176504f"
+      ],
+      "localized": [
+        "e8c46345007c57f51055dc1927956a5378684925b9d5cd7afd235116e4e438c9"
+      ],
+      "legacy_localized": [
+        "29a077a2570d7e3a51701dbd5aee53451c9c1405dd8ac59cbc5e2fb922373e2b"
+      ]
+    },
+    "MdeModulePkg/Library/CustomizedDisplayLib/CustomizedDisplayLib.uni": {
+      "source": [
+        "d7fd082b97a7d2ac72f4424738ffddc7c9a8f0be4fdedddac11347347bc77288"
+      ],
+      "localized": [
+        "cbe9db9227afc0af77527a3b7abb07c4c16605133de814a32eb889cbe739f353"
+      ],
+      "legacy_localized": [
+        "3a571845c36ae9b24c13a907c47bcf12faedccd50427dc4d1c03216c555a7891"
+      ]
+    },
+    "MdeModulePkg/Library/CustomizedDisplayLib/CustomizedDisplayLibInternal.c": {
+      "source": [
+        "df972c688458940b751e2aae4b08797815969763a8b478d6072fba6c24ae4446",
+        "e68d7eae01ef88284908e0d0bfe1a5ecda0b23b23bdd8bcbc493403f8a1531e8"
+      ],
+      "localized": [
+        "7137086e3613bd72eb466a06ab23d73fa2750e9d30a8ed3c85f60ef97e1c6e29",
+        "377070600702ac6cc488a73fefe11386eb86d3af0a8b0f60bc82a4bf165e9c2c"
+      ]
+    },
+    "MdeModulePkg/Library/DeviceManagerUiLib/DeviceManagerStrings.uni": {
+      "source": [
+        "7db6b0d5fc160afdaa154a7ddda402531f4754d67818cd7b60350c88edbc4bad"
+      ],
+      "localized": [
+        "dcb7e99c968641f677cbbb9ba9379bca32b9ae33f9f7305d377be11372ae2f25"
+      ],
+      "legacy_localized": [
+        "88f67378e38585bb0a3b6098ceea3a931781a89c021dc005776abe9b62265237"
+      ]
+    },
+    "MdeModulePkg/Library/DeviceManagerUiLib/DeviceManagerUiLib.uni": {
+      "source": [
+        "4b5111d025d6c449040ba6bf3a8c559a3e12e5570808b7fb26b137a9fb76992e"
+      ],
+      "localized": [
+        "7cb31249a77c152be9c6610d60e401788476edc85bfc08a67402c52a6791be22"
+      ],
+      "legacy_localized": [
+        "64474544c5c263cbf6cfee8c2e5d6116f9468a3da555345f3c44152e02510d16"
+      ]
+    },
+    "MdeModulePkg/Library/FileExplorerLib/FileExplorer.c": {
+      "source": [
+        "400f7d6610e64c47df5c81eba50dca34d3820a5dd69c1b779eaa4e7e60183633"
+      ],
+      "localized": [
+        "fc4a1bd089fc24846d32453077c83c20404d60d5a3b73b0b2bca57d8311b0806"
+      ]
+    },
+    "MdeModulePkg/Library/FileExplorerLib/FileExplorerLib.uni": {
+      "source": [
+        "c4ede926005f7814778ae0c7a2a91b9e4ac1f0e842eb181a793210f06d8eb922"
+      ],
+      "localized": [
+        "1fa4a075d559e652208d745d7a84efe37c462d4b4ae8b6a6f01b8db541e2948c"
+      ],
+      "legacy_localized": [
+        "d29605c2d8e55e67dfab83d27ec9924ff94d418155239351b3ec0879fa79fd3e"
+      ]
+    },
+    "MdeModulePkg/Library/FileExplorerLib/FileExplorerString.uni": {
+      "source": [
+        "cdcfe5420a9d38983c2299b6b0e090fdda7e1df568f9d7253c1a53817232fe09"
+      ],
+      "localized": [
+        "3f63e7b5fe7bc22eb83ef0ca2729ed2426ab591701a5efcb8d53dccafbf785ef"
+      ],
+      "legacy_localized": [
+        "7a8d6c362fffcab621fbf0d7b796971e298849ca9008f938e37681d45d9a7d44"
+      ]
+    },
+    "MdeModulePkg/Universal/DisplayEngineDxe/DisplayEngine.uni": {
+      "source": [
+        "a5a831e2caa4ce42ce353729c6b2015cecead319157400f6d459e380fc2a7dd1"
+      ],
+      "localized": [
+        "94a066fe3e7dc80302428acfeb64b6ad69ec60deda40aed8fddbc69924660718"
+      ],
+      "legacy_localized": [
+        "3d4294032842f364e6d42eb5ff14593fd827f51e1741eaa1adcf613a6ee9cdfc"
+      ]
+    },
+    "MdeModulePkg/Universal/DisplayEngineDxe/DisplayEngineExtra.uni": {
+      "source": [
+        "42ab59a9cf568e04d493a5fba73aa0670737b0453af2ca157ff4b42911c99597"
+      ],
+      "localized": [
+        "bc4f9dff7b89c923b80cb6c04505f1f28d0e78274ff213f8eeabdcc573ffd5d5"
+      ],
+      "legacy_localized": [
+        "dbbb115e4e5a433678c4f790c4eab6125d49dda5775130e7c07f814f6a2d07d8"
+      ]
+    },
+    "MdeModulePkg/Universal/DisplayEngineDxe/FormDisplay.c": {
+      "source": [
+        "fadb5470f7d328faa3888da9bc667d51d0a1ebd80d7a729b2d0e14a2514d337e",
+        "70173daf2e5b37e916ff1ad177029f0f14b194be4ea17037af69ef475a6f251e"
+      ],
+      "localized": [
+        "38d0309036cac2a226ee5e4ff17c43d7dc52a9133f7f0daacc83eaf31ccb7fc9",
+        "adde5f2dabc77638c3f8e2f0f69a46e663064be22caca5fb3e998eda04a3eea5"
+      ]
+    },
+    "MdeModulePkg/Universal/DisplayEngineDxe/FormDisplay.h": {
+      "source": [
+        "16663b5e5eefda449b893c7603aecf952c4c74520297940d17e3417c72b93d12"
+      ],
+      "localized": [
+        "a094cc8b0b70b7051648f70d81716856fbae14723087271f7ec15feb65770884"
+      ]
+    },
+    "MdeModulePkg/Universal/DisplayEngineDxe/FormDisplayStr.uni": {
+      "source": [
+        "9f233c494f006c40fdb4727f904c7405673e384642d15fecf7b41a4b9b8bd7c4"
+      ],
+      "localized": [
+        "75d69f21b6eb20974ef2fd93b06e9c5bbe41cb1eefd9b560e42ad8058a30dc98"
+      ],
+      "legacy_localized": [
+        "0b2556343a0ba7ceb3b4763f1f9e1cd13a7368aa68571e9e7096bbd32231adcb"
+      ]
+    },
+    "MdeModulePkg/Universal/DisplayEngineDxe/InputHandler.c": {
+      "source": [
+        "13fa017e5ba0256a6fcdeeb36934f22fb6ff7e34808e12e3af86936a328c91a0",
+        "3354fc3005eceeb624c5a9ae7e23de209d838d58a0495d9cb661564b5ca6ebdc"
+      ],
+      "localized": [
+        "9471ac874aa5e5e23a69d637f0d1dc77419fcd225fa48e596d61ce9ea9802cac",
+        "82038753d0006c745f516616f7b1b12bc07e002ac53e203174e28893bc28a3b3"
+      ]
+    },
+    "MdeModulePkg/Universal/DisplayEngineDxe/Popup.c": {
+      "source": [
+        "237ddc903704613048b26b79a0dd5e4fc4e5ef562d7c14653f58eb10284ee6c6"
+      ],
+      "localized": [
+        "c509241c74719df4398ecc2766debe3ed27f8a405f0ab6ec125c7c43e6910849"
+      ],
+      "legacy_localized": [
+        "705af3201251b4296aaec189a7a2fe06d5113bc0ad534160b103b5be75a20843"
+      ]
+    },
+    "MdeModulePkg/Universal/SetupBrowserDxe/Setup.c": {
+      "source": [
+        "6ca30ccc1711c3391243a6a414990dae5d42bbde9f791e98273f2570230878d1",
+        "3c633fc5eacaf2a68e334968a1c8804e37b6c335de15837b862611b2e86f0986"
+      ],
+      "localized": [
+        "a04207609c3d699046d4769f35c076547c035341d79bcdb7c1e4f62ee59115f1",
+        "97508a1b54a50c2db763b5fd45204a23c3945c51a489c1e02e3f46e73c662e2c"
+      ]
+    },
+    "MdeModulePkg/Universal/SetupBrowserDxe/SetupBrowser.uni": {
+      "source": [
+        "ed49176ada979fcc9eec579fd00a8641860418113a0e8d8e1ec52ac1e3269dbd"
+      ],
+      "localized": [
+        "98e3925ad95bba593ecbb20dda1908822aeaffb187a0169cec7dd1d7a648dfe8"
+      ],
+      "legacy_localized": [
+        "80d39cb2ef1a1565661dea9652dd15bac1c44e01c8c8fcf4c446c4c3b255e7cc"
+      ]
+    },
+    "MdeModulePkg/Universal/SetupBrowserDxe/SetupBrowserExtra.uni": {
+      "source": [
+        "19c1573d864a996451ae7282a9c932fc274cc4e38c6b96f84d0435b1854e2f66"
+      ],
+      "localized": [
+        "c7621bab172b98813a4578bf81e25247de860a3f288b6389d2588352f644cde6"
+      ],
+      "legacy_localized": [
+        "8b882b90306845d06a027a02a2c915e5df7b94ebbf1972616cc511fcff363940"
+      ]
+    }
+  },
+  "headers": {
+    "MdeModulePkg/Application/UiApp/ZedkUiSession.h": "patches/setup-session.h",
+    "MdeModulePkg/Universal/DisplayEngineDxe/ZedkSetupText.h": "patches/setup-text.h",
+    "MdeModulePkg/Library/CustomizedDisplayLib/ZedkSetupText.h": "patches/setup-text.h"
+  }
+}

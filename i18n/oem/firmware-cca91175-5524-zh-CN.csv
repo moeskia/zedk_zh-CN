@@ -1,0 +1,44 @@
+﻿module,source_package,target_package,string_id,source_text,translation,note
+cca91175-03e3-442a-b3b8-2e4a335c1dea,0x5524,0x5524,1,English,简体中文,
+cca91175-03e3-442a-b3b8-2e4a335c1dea,0x5524,0x5524,2,"Error 0x%04X%04X - Crypto Strength Error
+","错误 0x%04X%04X - 加密强度错误
+",
+cca91175-03e3-442a-b3b8-2e4a335c1dea,0x5524,0x5524,3,"Error 0x%04X%04X - Crypto Strength Error. FW update Key use lower crypto standard
+","错误 0x%04X%04X - 加密强度错误。固件更新密钥使用较低强度的加密标准
+",
+cca91175-03e3-442a-b3b8-2e4a335c1dea,0x5524,0x5524,4,"Error 0x%04X%04X - Crypto Strength Error. Secure Boot PK use lower crypto standard
+","错误 0x%04X%04X - 加密强度错误。安全启动 PK 使用较低强度的加密标准
+",
+cca91175-03e3-442a-b3b8-2e4a335c1dea,0x5524,0x5524,5,"Error 0x%04X%04X - External DMA usage is allowed
+","错误 0x%04X%04X - 允许使用外部 DMA
+",
+cca91175-03e3-442a-b3b8-2e4a335c1dea,0x5524,0x5524,6,"Error 0x%04X%04X - Memory Overwrite Request not supported
+","错误 0x%04X%04X - 不支持内存覆盖请求
+",
+cca91175-03e3-442a-b3b8-2e4a335c1dea,0x5524,0x5524,7,"Error 0x%04X%04X - RollBack Firmware Error
+","错误 0x%04X%04X - 固件回滚错误
+",
+cca91175-03e3-442a-b3b8-2e4a335c1dea,0x5524,0x5524,8,"Error 0x%04X%04X - Secure Boot Bypass Error
+","错误 0x%04X%04X - 安全启动绕过错误
+",
+cca91175-03e3-442a-b3b8-2e4a335c1dea,0x5524,0x5524,9,"Error 0x%04X%04X - Test Key Verification Error
+","错误 0x%04X%04X - 测试密钥验证错误
+",
+cca91175-03e3-442a-b3b8-2e4a335c1dea,0x5524,0x5524,10,"Error 0x%04X%04X - Test Key Verification Error. AMI Test key used in FW update verification
+","错误 0x%04X%04X - 测试密钥验证错误。固件更新验证使用了 AMI 测试密钥
+",
+cca91175-03e3-442a-b3b8-2e4a335c1dea,0x5524,0x5524,11,"Error 0x%04X%04X - Test Key Verification Error. AMI Test key used in Secure Boot Platform Key(PK)
+","错误 0x%04X%04X - 测试密钥验证错误。安全启动平台密钥（PK）使用了 AMI 测试密钥
+",
+cca91175-03e3-442a-b3b8-2e4a335c1dea,0x5524,0x5524,12,"Error 0x%04X%04X - Signed Firmware Update Error
+","错误 0x%04X%04X - 签名固件更新错误
+",
+cca91175-03e3-442a-b3b8-2e4a335c1dea,0x5524,0x5524,13,"Error 0x%04X%04X - Signed Firmware Update with the Default Key Error
+","错误 0x%04X%04X - 使用默认密钥的签名固件更新错误
+",
+cca91175-03e3-442a-b3b8-2e4a335c1dea,0x5524,0x5524,14,"Error 0x%04X%04X - Manufacturing Mode Back Door Error
+","错误 0x%04X%04X - 制造模式后门错误
+",
+cca91175-03e3-442a-b3b8-2e4a335c1dea,0x5524,0x5524,15,"Error 0x%04X%04X - CSM Enabled while in Secure Boot Mode 
+","错误 0x%04X%04X - 安全启动模式下启用了 CSM 
+",
