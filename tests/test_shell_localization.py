@@ -59,6 +59,14 @@ class ShellLocalizationTests(unittest.TestCase):
                 for relative, entries in catalog.get(kind, {}).items():
                     for token, translated in entries.items():
                         self.assertIsNone(re.search(r'[\x00-\x08\x0B\x0C\x0E-\x1F]', translated), (relative, token))
+            if catalog['target'] == 'setup-var':
+                args = catalog['literals']['src/args.rs']
+                usage = next(key for key in args if key.startswith('Usage:'))
+                self.assertEqual(usage.splitlines()[1], args[usage].splitlines()[1])
+                for option in ('--help', '-r=auto', '--reboot=auto', '--reboot', '--write_on_demand'):
+                    self.assertEqual(args[option], option)
+                header = 'ID\tVarName\t\t\t\tSize\t'
+                self.assertEqual(catalog['literals']['src/utils.rs'][header].count('\t'), header.count('\t'))
             if catalog['target'] != 'edk2':
                 continue
             for relative, entries in catalog['uni'].items():
