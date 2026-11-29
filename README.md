@@ -2,6 +2,8 @@
 
 本项目将 [UniversalAMDFormBrowser_zh-CN](https://github.com/moeskia/UniversalAMDFormBrowser_zh-CN) 的中文点阵字体、显示列宽修正和动态 HII 汉化移植到 [zedk](https://github.com/kohlschuetter/zedk) 的源码构建流程。zedk 是受 UniversalAMDFormBrowser 启发的独立开源项目，并非原版 UMAF 源码。
 
+中文实现已合入 `main`，后续开发统一在本项目进行。原项目保留为历史实现与复现资料。
+
 启动后默认进入中文 Setup，提供设备管理器、启动管理器、启动维护管理器及中文 UEFI Shell。Shell 的内置命令帮助、错误提示、文本编辑器、十六进制编辑器及 PCI/SMBIOS/ACPI 等输出均纳入源码翻译清单。命令名、参数、GUID、变量名和技术标识保留原样。
 
 汉化会话不改写 `PlatformLang` 或 `PlatformLangCodes`；语言项只显示一个“简体中文”。默认启动不执行 AMI 隐藏设置解锁。
@@ -41,7 +43,7 @@ setup_var.efi AmiSetupFormSetVar:0x00=1
 推荐在 Linux 克隆源码。不要将 Windows 的 CRLF 工作树直接作为 Linux EDK II 源码树使用。
 
 ```sh
-git clone --branch codex/zh-cn-port https://github.com/moeskia/zedk_zh-CN.git
+git clone https://github.com/moeskia/zedk_zh-CN.git
 cd zedk_zh-CN
 ./build.sh
 ```
