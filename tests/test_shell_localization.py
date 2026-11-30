@@ -1,4 +1,5 @@
 import json
+import ntpath
 import re
 import shutil
 import subprocess
@@ -6,6 +7,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 REPO = Path(__file__).resolve().parents[1]
 EDK = REPO / 'dependencies/edk2'
@@ -129,10 +131,17 @@ class ShellLocalizationTests(unittest.TestCase):
 
     def check_edk_uni_parser(self, root, catalog):
         sys.path.insert(0, str(EDK / 'BaseTools/Source/Python'))
-        from AutoGen.UniClassObject import UniFileClassObject
+        from AutoGen import UniClassObject
         from Common.Misc import PathClass
         for relative, entries in catalog['uni'].items():
-            parser = UniFileClassObject([PathClass(str(root / relative))])
+            source = PathClass(str(root / relative))
+            if sys.platform == 'win32':
+                # MSYS paths cannot follow the Win32 extended-path prefix verbatim.
+                source.Path = source.Path.replace('\\', '/')
+                with patch.object(UniClassObject, 'LongFilePath', ntpath.normpath):
+                    parser = UniClassObject.UniFileClassObject([source])
+            else:
+                parser = UniClassObject.UniFileClassObject([source])
             actual = {item.StringName: item.StringValue.rstrip('\0') for item in parser.OrderedStringList['zh-CN']}
             expected = {key.split('@')[0]: value for key, value in entries.items()}
             for token, value in expected.items():

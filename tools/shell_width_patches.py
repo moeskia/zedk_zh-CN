@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """Generate column-aware Shell history and editor patches from pinned sources."""
 import json
-import re
 
 from localize_sources import translate_literals
 from shell_make_patches import EDK, REPO, edk_source, replace_once, write_patch
@@ -137,6 +136,7 @@ def input_bar_changes():
     original = localized(path)
     text = replace_once(original, '#include "EditInputBar.h"', '#include "EditInputBar.h"\n#include <Library/ZedkTextWidth.h>')
     text = replace_once(text, '  mPromptLen = StrLen (mPrompt);', '  mPromptLen = ZedkTextWidth (mPrompt, MAX_UINTN);')
+    text = replace_once(text, '  if (StrStr (mPrompt, L"Yes/No")) {', '  if (StringSize == 1) {')
     text = replace_once(text, '  Limit      = LastColumn - mPromptLen - 1;', '  Limit = LastColumn > mPromptLen + 1 ? LastColumn - mPromptLen - 1 : 0;')
     begin = text.index('  if (Size <= Limit)')
     end = text.index('\n  gST->ConOut->EnableCursor', begin)
@@ -154,17 +154,20 @@ def editor_changes():
     path = 'ShellPkg/Library/UefiShellDebug1CommandsLib/Edit/FileBuffer.c'
     original = localized(path)
     text = replace_once(original, '#include "TextEditor.h"', '#include "TextEditor.h"\n#include <Library/ZedkTextWidth.h>')
-    text = replace_once(text, '  UINTN   BufLen;', '  UINTN   BufLen;\n  UINTN   Cells;\n  UINTN   Count;\n  UINTN   Width;')
+    text = replace_once(text, '  UINTN   BufLen;', '  UINTN   BufLen;\n  UINTN   Cells;\n  UINTN   Count;\n  UINTN   Index;\n  UINTN   Width;')
     begin = text.index('    StrnCpyS (PrintLine,')
     end = text.index('\n    PrintLine2 =', begin)
     text = text[:begin] + '''    Cells = 0;
     Count = 0;
-    while ((Count < Limit) && (Buffer[Count] != 0)) {
-      Width = ZedkTextCharWidth (Buffer[Count]);
+    for (Index = 0; (Index < Limit) && (Buffer[Index] != 0); Index++) {
+      Width = ZedkTextCharWidth (Buffer[Index]);
+      if (Width == 0) {
+        continue;
+      }
       if (Cells + Width > MainEditor.ScreenSize.Column) {
         break;
       }
-      PrintLine[Count] = Buffer[Count];
+      PrintLine[Count] = Buffer[Index];
       Count++;
       Cells += Width;
     }
@@ -265,6 +268,9 @@ def stdin_width_changes():
     end = text.index('    //\n    // Set the cursor position for this key', start)
     text = text[:start] + '''    if (Update != (UINTN)-1) {
       StringLen = StrLen (CurrentString);
+      if (Delete != 0) {
+        ZeroMem (CurrentString + StringLen, Delete * sizeof (CHAR16));
+      }
       if (StringCurPos > StringLen) {
         StringCurPos = StringLen;
       }
@@ -297,7 +303,6 @@ def stdin_width_changes():
     ZedkTextAdvance (CurrentString, StringCurPos, TotalColumn, &Column, &Row);
 
 ''' + text[end:]
-    text = re.sub(r'^  UINTN          Delete;[^\n]*\n|^\s+Delete\s*=.*?;\n', '', text, flags=re.M)
     text = replace_once(text, '  UINTN        LineCount;', '  UINTN        LineCount;\n  UINTN        HistoryColumn;')
     text = replace_once(text, '    LineCount = ((StrLen (Node->Buffer) + StartColumn + 1) / TotalCols) + 1;', '''    LineCount = 0;
     HistoryColumn = StartColumn + 1;

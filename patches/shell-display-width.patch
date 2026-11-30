@@ -271,6 +271,15 @@
    }
  
    gST->ConOut->EnableCursor (gST->ConOut, TRUE);
+@@ -160,7 +160,7 @@
+   // this is a selection mPrompt, cursor will stay in edit area
+   // actually this is for search , search/replace
+   //
+-  if (StrStr (mPrompt, L"Yes/No")) {
++  if (StringSize == 1) {
+     NoDisplay = TRUE;
+     gST->ConOut->SetCursorPosition (gST->ConOut, CursorCol, CursorRow);
+     gST->ConOut->SetAttribute (gST->ConOut, Orig.Data);
 --- a/ShellPkg/Library/UefiShellDebug1CommandsLib/Edit/FileBuffer.c
 +++ b/ShellPkg/Library/UefiShellDebug1CommandsLib/Edit/FileBuffer.c
 @@ -7,6 +7,7 @@
@@ -281,17 +290,18 @@
  #include <Guid/FileSystemInfo.h>
  #include <Library/FileHandleLib.h>
  
-@@ -482,6 +483,9 @@
+@@ -482,6 +483,10 @@
    CHAR16  *PrintLine;
    CHAR16  *PrintLine2;
    UINTN   BufLen;
 +  UINTN   Cells;
 +  UINTN   Count;
++  UINTN   Index;
 +  UINTN   Width;
  
    //
    // print start from correct character
-@@ -496,13 +500,20 @@
+@@ -496,13 +501,23 @@
    BufLen    = (MainEditor.ScreenSize.Column + 1) * sizeof (CHAR16);
    PrintLine = AllocatePool (BufLen);
    if (PrintLine != NULL) {
@@ -304,12 +314,15 @@
 -    PrintLine[MainEditor.ScreenSize.Column] = CHAR_NULL;
 +    Cells = 0;
 +    Count = 0;
-+    while ((Count < Limit) && (Buffer[Count] != 0)) {
-+      Width = ZedkTextCharWidth (Buffer[Count]);
++    for (Index = 0; (Index < Limit) && (Buffer[Index] != 0); Index++) {
++      Width = ZedkTextCharWidth (Buffer[Index]);
++      if (Width == 0) {
++        continue;
++      }
 +      if (Cells + Width > MainEditor.ScreenSize.Column) {
 +        break;
 +      }
-+      PrintLine[Count] = Buffer[Count];
++      PrintLine[Count] = Buffer[Index];
 +      Count++;
 +      Cells += Width;
 +    }
@@ -319,7 +332,7 @@
  
      PrintLine2 = AllocatePool (BufLen * 2);
      if (PrintLine2 != NULL) {
-@@ -2682,18 +2693,14 @@
+@@ -2682,18 +2697,14 @@
    )
  {
    INTN     RowGap;
@@ -338,7 +351,7 @@
  
    Under = UnderCurrentScreen (NewFilePosRow);
    Above = AboveCurrentScreen (NewFilePosRow);
-@@ -2733,50 +2740,19 @@
+@@ -2733,50 +2744,19 @@
  
    FileBuffer.LowVisibleRange.Row = FileBuffer.FilePosition.Row - (FileBuffer.DisplayPosition.Row - 2);
  
@@ -411,13 +424,7 @@
  #include "FileHandleInternal.h"
  
  #define MEM_WRITE_REALLOC_OVERHEAD  1024
-@@ -468,13 +469,20 @@
-   UINTN          Row;                 // Row of current cursor
-   UINTN          StartColumn;         // Column at the beginning of the line
-   UINTN          Update;              // Line index for update
--  UINTN          Delete;              // Num of chars to delete from console after update
-   UINTN          StringLen;           // Total length of the line
-   UINTN          StringCurPos;        // Line index corresponding to the cursor
+@@ -474,7 +475,15 @@
    UINTN          MaxStr;              // Maximum possible line length
    UINTN          TotalColumn;         // Num of columns in the console
    UINTN          TotalRow;            // Num of rows in the console
@@ -434,15 +441,7 @@
    UINTN          OutputLength;        // Length of the update string
    UINTN          TailRow;             // Row of end of line
    UINTN          TailColumn;          // Column of end of line
-@@ -504,7 +512,6 @@
-   StringCurPos    = 0;
-   OutputLength    = 0;
-   Update          = 0;
--  Delete          = 0;
-   LinePos         = NewPos = (BUFFER_LIST *)(&ShellInfoObject.ViewingSettings.CommandHistory);
-   InScrolling     = FALSE;
-   InTabScrolling  = FALSE;
-@@ -518,7 +525,7 @@
+@@ -518,7 +527,7 @@
    // Get the screen setting and the current cursor location
    //
    Column = StartColumn = gST->ConOut->Mode->CursorColumn;
@@ -451,7 +450,7 @@
    gST->ConOut->QueryMode (gST->ConOut, gST->ConOut->Mode->Mode, &TotalColumn, &TotalRow);
  
    //
-@@ -532,6 +539,9 @@
+@@ -532,6 +541,9 @@
  
    ZeroMem (CurrentString, MaxStr * sizeof (CHAR16));
    do {
@@ -461,7 +460,7 @@
      //
      // Read a key
      //
-@@ -585,8 +595,9 @@
+@@ -585,8 +597,9 @@
          //
          // All done, print a newline at the end of the string
          //
@@ -473,13 +472,7 @@
          ShellPrintEx ((INT32)TailColumn, (INT32)TailRow, L"%N\n");
          Done = TRUE;
          break;
-@@ -599,13 +610,12 @@
-           //
-           StringCurPos--;
-           Update = StringCurPos;
--          Delete = 1;
-           CopyMem (CurrentString + StringCurPos, CurrentString + StringCurPos + 1, sizeof (CHAR16) * (StringLen - StringCurPos));
- 
+@@ -605,7 +618,7 @@
            //
            // Adjust the current column and row
            //
@@ -488,7 +481,7 @@
          }
  
          break;
-@@ -662,6 +672,19 @@
+@@ -662,6 +675,19 @@
            // If in insert mode, make space by moving each other character 1
            // space higher in the array
            //
@@ -508,18 +501,16 @@
            if (ShellInfoObject.ViewingSettings.InsertMode) {
              CopyMem (CurrentString + StringCurPos + 1, CurrentString + StringCurPos, (StringLen - StringCurPos)*sizeof (CurrentString[0]));
            }
-@@ -681,9 +704,8 @@
+@@ -681,7 +707,7 @@
              //
              // Move characters behind current position one character forward
              //
 -            if (StringLen != 0) {
 +            if (StringCurPos < StringLen) {
                Update = StringCurPos;
--              Delete = 1;
+               Delete = 1;
                CopyMem (CurrentString + StringCurPos, CurrentString + StringCurPos + 1, sizeof (CHAR16) * (StringLen - StringCurPos));
-             }
- 
-@@ -717,7 +739,7 @@
+@@ -717,7 +743,7 @@
              //
              if (StringCurPos != 0) {
                --StringCurPos;
@@ -528,7 +519,7 @@
              }
  
              break;
-@@ -728,7 +750,7 @@
+@@ -728,7 +754,7 @@
              //
              if (StringCurPos < StringLen) {
                ++StringCurPos;
@@ -537,7 +528,7 @@
              }
  
              break;
-@@ -737,8 +759,6 @@
+@@ -737,8 +763,6 @@
              //
              // Move current cursor position to the beginning of the command line
              //
@@ -546,7 +537,7 @@
              StringCurPos = 0;
              break;
  
-@@ -746,10 +766,6 @@
+@@ -746,10 +770,6 @@
              //
              // Move current cursor position to the end of the command line
              //
@@ -557,18 +548,17 @@
              StringCurPos = StringLen;
              break;
  
-@@ -759,9 +775,7 @@
-             //
+@@ -760,8 +780,7 @@
              CurrentString[0] = 0;
              Update           = 0;
--            Delete           = StringLen;
+             Delete           = StringLen;
 -            Row             -= (StringCurPos + StartColumn) / TotalColumn;
 -            Column           = StartColumn;
 +            StringCurPos     = 0;
              OutputLength     = 0;
              break;
  
-@@ -802,8 +816,7 @@
+@@ -802,8 +821,7 @@
        //
        // Adjust the column and row to the start of TAB-completion string.
        //
@@ -578,7 +568,7 @@
        OutputLength = StrLen (TabCurrent->FileName);
        //
        // if the output string contains  blank space, quotation marks L'\"'
-@@ -819,13 +832,15 @@
+@@ -819,7 +837,10 @@
          TabOutputStr[OutputLength] = CHAR_NULL;
        }
  
@@ -590,13 +580,7 @@
        CopyMem (CurrentString + TabUpdatePos, TabOutputStr, OutputLength * sizeof (CHAR16));
        CurrentString[TabUpdatePos + OutputLength] = CHAR_NULL;
        StringCurPos                               = TabUpdatePos + OutputLength;
-       Update                                     = TabUpdatePos;
-       if (StringLen > TabUpdatePos + OutputLength) {
--        Delete = StringLen - TabUpdatePos - OutputLength;
-       }
- 
-       FreePool (TabOutputStr);
-@@ -836,13 +851,12 @@
+@@ -836,13 +857,12 @@
      // next command.
      //
      if (NewPos != (BUFFER_LIST *)(&ShellInfoObject.ViewingSettings.CommandHistory)) {
@@ -612,24 +596,17 @@
        CopyMem (CurrentString, LinePos->Buffer, OutputLength * sizeof (CHAR16));
        CurrentString[OutputLength] = CHAR_NULL;
  
-@@ -856,7 +870,6 @@
-         //
-         // If old string was longer, blank its tail
-         //
--        Delete = StringLen - OutputLength;
-       }
-     }
- 
-@@ -864,63 +877,36 @@
+@@ -864,63 +884,40 @@
      // If we need to update the output do so now
      //
      if (Update != (UINTN)-1) {
 -      ShellPrintEx ((INT32)Column, (INT32)Row, L"%s%.*s", CurrentString + Update, Delete, L"");
        StringLen = StrLen (CurrentString);
 -
--      if (Delete != 0) {
+       if (Delete != 0) {
 -        SetMem (CurrentString + StringLen, Delete * sizeof (CHAR16), CHAR_NULL);
--      }
++        ZeroMem (CurrentString + StringLen, Delete * sizeof (CHAR16));
+       }
 -
        if (StringCurPos > StringLen) {
          StringCurPos = StringLen;
@@ -698,9 +675,8 @@
 -        }
 -      }
 -
--      Delete = 0;
--    }
-+    }
+       Delete = 0;
+     }
 +
 +    Row    = StartRow;
 +    Column = StartColumn;
@@ -708,7 +684,7 @@
  
      //
      // Set the cursor position for this key
-@@ -1491,6 +1477,7 @@
+@@ -1491,6 +1488,7 @@
    UINTN        Index;
    UINTN        LineNumber;
    UINTN        LineCount;
@@ -716,7 +692,7 @@
  
    ShellPrintDefaultEx (L"\n");
    Index      = 0;
-@@ -1504,7 +1491,10 @@
+@@ -1504,7 +1502,10 @@
          )
    {
      Index++;

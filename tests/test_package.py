@@ -46,12 +46,20 @@ class PackageTests(unittest.TestCase):
             source.mkdir(parents=True)
             real = root / "private.txt"
             real.write_text("private", encoding="utf-8")
+            for name in packager.SUITE_FILES[1:]:
+                (source / name).write_text(name, encoding="utf-8")
             try:
                 (source / packager.SUITE_FILES[0]).symlink_to(real)
             except OSError:
                 self.skipTest("Creating symlinks requires host permission")
-            with patch.object(packager, "ROOT", root), self.assertRaises(FileNotFoundError):
+            self.assertTrue((source / packager.SUITE_FILES[0]).is_file())
+            self.assertTrue((source / packager.SUITE_FILES[0]).is_symlink())
+            with patch.object(packager, "ROOT", root), self.assertRaisesRegex(FileNotFoundError, packager.SUITE_FILES[0]):
                 packager.copy_suite_files(root / "target/suite")
+            (source / packager.SUITE_FILES[0]).unlink()
+            (source / packager.SUITE_FILES[0]).write_text("public", encoding="utf-8")
+            with patch.object(packager, "ROOT", root):
+                packager.copy_suite_files(root / "target/valid-suite")
 
     def test_dirty_state_checks_tracked_files_and_changed_submodule_commits(self):
         with patch.object(packager.subprocess, "check_output", return_value="") as command:
@@ -59,6 +67,17 @@ class PackageTests(unittest.TestCase):
         self.assertEqual(command.call_args.args[0][-2:], ["--untracked-files=no", "--ignore-submodules=dirty"])
         with patch.object(packager.subprocess, "check_output", return_value=" M dependencies/edk2\n"):
             self.assertTrue(packager.tracked_dirty(ROOT))
+
+    def test_suite_checks_symlink_status_before_copying_existing_files(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            source = root / "src/suite"
+            source.mkdir(parents=True)
+            for name in packager.SUITE_FILES:
+                (source / name).write_text(name, encoding="utf-8")
+            with patch.object(packager, "ROOT", root), patch.object(Path, "is_symlink", return_value=True):
+                with self.assertRaisesRegex(FileNotFoundError, packager.SUITE_FILES[0]):
+                    packager.copy_suite_files(root / "target/suite")
 
 
 if __name__ == "__main__":

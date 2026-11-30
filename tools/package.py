@@ -63,7 +63,10 @@ def package():
     for name in ("LICENSE", "NOTICE", "THIRD_PARTY_NOTICES.md", "README.md"):
         shutil.copyfile(ROOT / name, suite / name)
     for name in ("VALIDATION.md", "previews/setup.png", "previews/device-manager.png",
-                 "previews/shell-help.png", "previews/cbs-cpu.png", "previews/pbs-pcie.png"):
+                 "previews/shell-help.png", "previews/cbs-cpu.png", "previews/pbs-pcie.png",
+                 "previews/qemu-f9.png", "previews/qemu-f10.png", "previews/qemu-shell-input.png",
+                 "previews/qemu-edit-markers.png", "previews/qemu-edit-confirm.png",
+                 "previews/qemu-hex-help.png", "previews/qemu-error.png"):
         destination = suite / "docs" / name
         destination.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(ROOT / "docs" / name, destination)

@@ -10,7 +10,10 @@ actual=$(git -C dependencies/edk2 rev-parse HEAD)
 actual=$(git -C dependencies/setup_var.efi rev-parse HEAD)
 [[ $actual == f36c98be3b2d8541bfb18800baaa734802fab888 ]] || { echo "Unexpected setup_var baseline: $actual" >&2; exit 1; }
 mkdir -p worktrees
-if [[ ! -e worktrees/edk2-stable202508/.git ]]; then
+if [[ -e worktrees/edk2-stable202508/.git ]]; then
+  git -C dependencies/edk2 worktree repair "$baseDir/worktrees/edk2-stable202508"
+else
+  git -C dependencies/edk2 worktree prune
   git -C dependencies/edk2 worktree add --detach "$baseDir/worktrees/edk2-stable202508" d46aa46c8361194521391aa581593e556c707c6e
 fi
 actual=$(git -C worktrees/edk2-stable202508 rev-parse HEAD)

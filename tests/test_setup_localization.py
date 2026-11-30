@@ -80,6 +80,30 @@ class SetupLocalizationTests(unittest.TestCase):
         self.assertNotIn('PlatformLang', source)
         self.assertNotIn('SetVariable', extract_function(source, 'LanguageChangeHandler'))
 
+    def test_previous_read_string_resources_upgrade_with_exact_hashes(self):
+        relative = DE + 'InputHandler.c'
+        for revision in MANIFEST['revisions']:
+            current = localized(relative, original(revision, relative), CATALOG)
+            previous = current.replace(
+                'MAX (StrLen (StringPtr), MAX (Maximum, ScreenSize)) + 1', 'ScreenSize + 1')
+            self.assertIn(checksum(previous), MANIFEST['files'][relative]['previous_localized'])
+            with tempfile.TemporaryDirectory() as directory:
+                root = Path(directory)
+                for name, output in self.outputs.items():
+                    path = root / name
+                    path.parent.mkdir(parents=True, exist_ok=True)
+                    path.write_text(previous if name == relative else output, encoding='utf-8')
+                command = [sys.executable, str(REPO / 'tools/localize_setup.py'), '--edk2', str(root)]
+                self.assertNotEqual(subprocess.run(command + ['--check'], capture_output=True).returncode, 0)
+                subprocess.run(command, check=True, capture_output=True)
+                subprocess.run(command + ['--check'], check=True, capture_output=True)
+                self.assertEqual((root / relative).read_text(encoding='utf-8'), current)
+                path = root / relative
+                path.write_text(previous + '/* unexpected */', encoding='utf-8')
+                result = subprocess.run(command, capture_output=True)
+                self.assertNotEqual(result.returncode, 0)
+                self.assertIn(b'Pinned Setup source mismatch', result.stderr)
+
     def test_launcher_session_owns_fonts_and_shell_navigation(self):
         source = self.outputs[UI + 'FrontPage.c']
         self.assertIn('if (ZedkUiSession () == NULL)', source)

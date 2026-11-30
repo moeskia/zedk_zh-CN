@@ -12,6 +12,7 @@ import urllib.request
 from pathlib import Path
 
 from localize_sources import c_literals, digest, patched_text, read_pinned_source, read_source, rust_literals, translate_docs, translate_literals, translate_uni, uni_entries
+from uefi_text import plain_cells
 
 REPO = Path(__file__).resolve().parents[1]
 EDK = REPO / 'dependencies/edk2'
@@ -25,6 +26,75 @@ COMMANDS = {'alias', 'attrib', 'bcfg', 'cd', 'cls', 'comp', 'connect', 'cp', 'da
 COMMANDS.add('then')
 WORDS.update({'Minimal': '最小', 'Scripting': '脚本', 'Basic': '基本', 'Interactive': '交互', 'Mask': '掩码', 'Global': '全局', 'Source': '源', 'Producer': '生成方', 'Reference': '引用', 'Associativity': '相联度', 'Alpha': 'Alpha', 'Thunderbolt': '雷电', 'Master': '主控', 'Not': '不'})
 PROTECT = re.compile(r'%(?:[-+ #0]*[\d*]*(?:\.[\d*]+)?(?:hh|ll|[hlLz])?[a-zA-Z%])|\{[^{}]*\}|<[A-Za-z_][^<>\n]*>|\b(?:[A-Za-z_][A-Za-z0-9]*_[A-Za-z0-9_]+|[a-z][a-z0-9]*[A-Z][A-Za-z0-9]*|[A-Z][a-z]+[A-Z][A-Za-z0-9]*|[0-9a-fA-F]{8}(?:-[0-9a-fA-F]{4}){3}-[0-9a-fA-F]{12}|0[xX][0-9a-fA-F]+)\b|(?<!\w)--?[A-Za-z][A-Za-z0-9_-]*(?:=[A-Za-z0-9_]+)?|\b[A-Za-z_][A-Za-z0-9_]*\.(?:efi|nsh|man|txt|bin|rom|zip|log)\b|^File[0-9]*(?=s*[-:])|\b[A-Z][A-Z0-9_]{1,}\b')
+PROTECT = re.compile(PROTECT.pattern + r'|(?<!\w)-\?|(?<!\w)exist\(s\)(?!\w)|\b(?:hd|cd|fp|exist|edit|hexedit|ifconfig6?|ping6|acpiview)\b|\[[yYnN]/[yYnN]\]| {2,}|(?<=%[HENVB])(?i:' + '|'.join(sorted(COMMANDS, key=len, reverse=True)) + r')(?![A-Za-z0-9_])')
+FORMAT_TOKEN = re.compile(r'%%[A-Z]|%(?:[-+ #0,]*[\d*]*(?:\.[\d*]+)?(?:hh|ll|[hlLz])?[a-zA-Z%])')
+
+
+def protocol_uni_tokens(source):
+    tables = re.findall(r'GUID_INFO_BLOCK\s+\w+\[\]\s*=\s*\{(.*?)\n\};', source, re.S)
+    return set(re.findall(r'STRING_TOKEN\s*\(\s*(\w+)\s*\)', ''.join(tables)))
+
+
+def sfo_literals(source):
+    table = re.search(r'\*FullNameEfiMemory\[\]\s*=\s*\{(.*?)\n\};', source, re.S)
+    return {value for _, _, value, _ in c_literals(table[1])} if table else set()
+
+
+def format_cells(text):
+    def width(match):
+        token = match[0]
+        if token.startswith('%%'):
+            return ''
+        if token in {'%N', '%H', '%E', '%B', '%V'}:
+            return ''
+        size = re.search(r'\d+', token)
+        return ' ' * (int(size[0]) if size else 0)
+    return plain_cells(FORMAT_TOKEN.sub(width, text))
+
+
+def preserve_layout(source, translated):
+    """Retain fixed console columns and the complete width of padded overlays."""
+    if re.sub(r'\s+', '', source) == re.sub(r'\s+', '', translated):
+        return source
+    original = source.splitlines(keepends=True)
+    localized = translated.splitlines(keepends=True)
+    if len(original) != len(localized):
+        raise ValueError('Translation changed line boundaries')
+    output = []
+    for old, new in zip(original, localized):
+        if re.sub(r'\s+', '', old) == re.sub(r'\s+', '', new):
+            output.append(old)
+            continue
+        ending = old[len(old.rstrip('\r\n')):]
+        old = old.rstrip('\r\n')
+        new = new.rstrip('\r\n')
+        # Match format tokens, not their translated labels, to keep numeric columns.
+        old_tokens = list(FORMAT_TOKEN.finditer(old))
+        new_tokens = list(FORMAT_TOKEN.finditer(new))
+        if [m[0] for m in old_tokens] == [m[0] for m in new_tokens]:
+            for index in range(len(old_tokens)):
+                anchor = old_tokens[index].start()
+                before = old[:anchor]
+                if not re.search(r'(?:\S {2,}|\.{2,})[^%]*$', before):
+                    continue
+                start = list(FORMAT_TOKEN.finditer(new))[index].start()
+                prefix = new[:start]
+                prefix = re.sub(r'[ .]+$', '', prefix)
+                prefix = re.sub(r'\.{2,}(?=[:：])', '', prefix)
+                suffix = '0x' if prefix.endswith('0x') else ''
+                if suffix:
+                    prefix = prefix[:-2].rstrip()
+                gap = format_cells(before) - format_cells(prefix) - format_cells(suffix)
+                new = prefix + ' ' * max(0, gap) + suffix + new[start:]
+        padding = re.search(r' +$', old)
+        if padding and len(padding[0]) >= 2:
+            new = new.rstrip(' ')
+            gap = format_cells(old) - format_cells(new)
+            if gap < 0:
+                raise ValueError('Translation exceeds fixed-width console field')
+            new += ' ' * gap
+        output.append(new + ending)
+    return ''.join(output)
 
 
 def write_json(path, value):
@@ -38,7 +108,7 @@ def technical(text):
         return True
     if stripped in WORDS:
         return False
-    if stripped in {'True', 'False', 'File', 'File1', 'File2', 'EDIDDiscovered', 'EDIDActive'} or re.fullmatch(r'(?:Boot|Driver|Key)%[0-9A-Fa-fxl]+|(?:Debug|Driver|Install|Network)\d+(?:Commands)?|[a-z]{1,3}\*', stripped):
+    if stripped in {'True', 'False', 'File', 'File1', 'File2', 'EDIDDiscovered', 'EDIDActive', 'exist(s)'} or re.fullmatch(r'(?:Boot|Driver|Key)%[0-9A-Fa-fxl]+|(?:Debug|Driver|Install|Network)\d+(?:Commands)?|[a-z]{1,3}\*', stripped):
         return True
     if stripped in KEEP or re.fullmatch(r'[A-Z][A-Z0-9_./+()-]*', stripped):
         return True
@@ -97,6 +167,8 @@ def restore(text, protected):
         text = re.sub(pattern, lambda _: value, text, flags=re.I)
     if re.search(r'QQP\d|ZXQ\d', text):
         raise ValueError('Unresolved translation marker')
+    if not re.search(r'\w', text):
+        raise ValueError('Translation lost all prose')
     for old, new in [('外壳', 'Shell'), ('壳牌', 'Shell'), ('壳程序', 'Shell'), ('句法', '语法'), ('引导', '启动'), ('驾驶员', '驱动程序'), ('驱动器程序', '驱动程序'), ('协议句柄', '协议句柄'), ('倾倒', '转储'), ('十六进制转储', '十六进制转储')]:
         text = text.replace(old, new)
     return text.strip()
@@ -196,7 +268,7 @@ def translate_text(text, memory):
         result = result.replace('大师', '主控')
     if re.search(r'\bGlobal\b', text):
         result = result.replace('全球', '全局')
-    return result
+    return preserve_layout(text, result)
 
 
 def generate(target):
@@ -212,6 +284,10 @@ def generate(target):
         paths = sorted((root / 'src/efi/Zedk/UnloadUUID').glob('*.uni')) + [root / 'src/efi/Zedk/UnloadUUID/UnloadUUID.c', root / 'src/efi/Edk2PlatformDrivers/FtdiUsbSerialDxe/ComponentName.c', root / 'src/efi/Edk2PlatformDrivers/FtdiUsbSerialDxe/FtdiUsbSerialDriver.c']
     original = {}
     all_values = []
+    protocol_tokens = set()
+    if target == 'edk2':
+        _, source, _ = read_pinned_source(root, catalog['source_commit'], 'ShellPkg/Library/UefiHandleParsingLib/UefiHandleParsingLib.c')
+        protocol_tokens = protocol_uni_tokens(source)
     for path in paths:
         relative = path.relative_to(root).as_posix()
         raw, text, encoding = read_pinned_source(root, catalog['source_commit'], relative)
@@ -231,6 +307,9 @@ def generate(target):
                     continue
                 if path.suffix == '.c' and re.match(r'\s*#\s*include\b', body[body.rfind('\n', 0, start) + 1:start]):
                     exemptions[value] = 'Source include path; retained exactly.'
+                    continue
+                if value in sfo_literals(body):
+                    exemptions[value] = 'SFO memory-type name; public interface retained exactly.'
                     continue
                 if technical(value):
                     exemptions[value] = 'Command, protocol, identifier, data format, or nonprose label.'
@@ -255,6 +334,18 @@ def generate(target):
                     catalog['docs'].setdefault(relative, {})[source] = message
                     all_values.append(message)
     memory = json.loads(MEMORY.read_text(encoding='utf-8')) if MEMORY.exists() else {}
+    frozen_path = REPO / 'i18n' / ('native-shell.json' if target == 'edk2' else f'native-shell-{target}.json')
+    if frozen_path.exists():
+        frozen = json.loads(frozen_path.read_text(encoding='utf-8'))
+        if frozen['source_commit'] == catalog['source_commit']:
+            for kind in ('uni', 'literals'):
+                for relative, entries in frozen[kind].items():
+                    for key, translated in entries.items():
+                        source = key if kind == 'literals' else next(values['en-US'] for token, values, _, _ in uni_entries(original[relative][1]) if token == key)
+                        if len(source.splitlines()) == len(translated.splitlines()):
+                            memory.update((left.strip(), right.strip()) for left, right in zip(source.splitlines(), translated.splitlines()))
+            catalog['previous_sha256'] = frozen.get('previous_sha256', {})
+            catalog['patch_sha256'] = frozen.get('patch_sha256', {})
     memory.update(WORDS)
     memory['%NPress %HESC%N in %d seconds to skip %Estartup.nsh%N or any other key to continue.'] = '%N按%HESC%N键可在%d秒倒计时期间跳过%Estartup.nsh%N；按其他任意键继续。'
     for source in list(memory):
@@ -285,7 +376,8 @@ def generate(target):
                 print(f'Translation batches: {i}/{len(batches)}', flush=True)
     for relative, values in catalog['uni'].items():
         for key, value in values.items():
-            values[key] = value if 'SFO' in key else translate_text(value, memory)
+            fixed = 'SFO' in key or (relative.endswith('/UefiHandleParsingLib.uni') and key in protocol_tokens)
+            values[key] = value if fixed else translate_text(value, memory)
     for relative, values in catalog['literals'].items():
         for key in values:
             values[key] = translate_text(key, memory)
@@ -306,7 +398,10 @@ def generate(target):
             final = patched_text(relative, text)
             if final != text.replace('\r\n', '\n'):
                 catalog.setdefault('patched_sha256', {})[relative] = digest(final.encode(encoding))
-    path = REPO / 'i18n' / ('native-shell.json' if target == 'edk2' else f'native-shell-{target}.json')
+    path = frozen_path
+    for relative in catalog.get('patch_sha256', {}):
+        raw, source, encoding = read_pinned_source(root, catalog['source_commit'], relative)
+        catalog['patch_sha256'][relative] = {'source': digest(raw), 'patched': digest(patched_text(relative, source).encode(encoding))}
     write_json(path, catalog)
     print(f'Frozen catalog: {path}', flush=True)
 

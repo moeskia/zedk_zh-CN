@@ -44,6 +44,7 @@ STATIC UINTN mLastRow;
 STATIC BUFFER_LIST mHistory;
 STATIC EFI_SHELL_FILE_INFO mTabHead;
 STATIC EFI_SHELL_FILE_INFO mTabItem;
+STATIC CHAR16 *mTabFileName = L"中文.efi";
 STATIC UINTN mFailures;
 
 #define DEBUG_CODE(Code)
@@ -159,7 +160,7 @@ STATIC EFI_STATUS CreateTabCompletionList (CHAR16 *Text, UINTN Length, UINTN Siz
   }
   mTabHead.Link.ForwardLink = mTabHead.Link.BackLink = &mTabItem.Link;
   mTabItem.Link.ForwardLink = mTabItem.Link.BackLink = &mTabHead.Link;
-  mTabItem.FileName = L"中文.efi";
+  mTabItem.FileName = mTabFileName;
   *List = &mTabHead;
   return EFI_SUCCESS;
 }
@@ -187,6 +188,9 @@ STATIC VOID RunInput (EFI_INPUT_KEY *Keys, UINTN Count, CONST CHAR16 *Expected, 
   CHECK (!EFI_ERROR (Status));
   CHECK (Size == StrLen (Expected) * sizeof (CHAR16));
   CHECK (memcmp (Buffer, Expected, Size) == 0);
+  for (UINTN Index = Size / sizeof (CHAR16); Index < 51; Index++) {
+    CHECK (Buffer[Index] == 0);
+  }
   CHECK (mLastColumn == Column);
   CHECK (mLastRow == Row);
 }
@@ -202,6 +206,9 @@ int main (void)
   EFI_INPUT_KEY Recall[] = {{SCAN_UP,0},{SCAN_LEFT,0},{0,L'\b'},{0,L'\r'}};
   EFI_INPUT_KEY Overwrite[] = {{0,0x4E2D},{SCAN_HOME,0},{SCAN_INSERT,0},{0,L'A'},{0,L'\r'}};
   EFI_INPUT_KEY Clear[] = {{0,L'A'},{0,0x4E2D},{SCAN_ESC,0},{0,L'\r'}};
+  EFI_INPUT_KEY ClearAndType[] = {{0,L'd'},{0,L'i'},{0,L'r'},{0,L' '},{0,L'f'},{SCAN_ESC,0},{0,L'l'},{0,L's'},{0,L'\r'}};
+  EFI_INPUT_KEY ShortRecall[] = {{0,L'd'},{0,L'i'},{0,L'r'},{0,L' '},{0,L'f'},{SCAN_UP,0},{0,L'x'},{0,L'\r'}};
+  EFI_INPUT_KEY ShortCompletion[] = {{0,L'd'},{0,L'i'},{0,L'r'},{0,L' '},{0,L'a'},{0,L'b'},{0,L'c'},{0,L'd'},{0,L'e'},{0,L'f'},{0,L'\t'},{0,L'x'},{0,L'\r'}};
 
   gST->ConOut = &mConOut; gST->ConIn = &mConIn;
   mConOut.Mode = &mMode; mConOut.QueryMode = QueryMode; mConOut.SetCursorPosition = SetCursor;
@@ -227,6 +234,10 @@ int main (void)
   RunInput (Recall, ARRAY_SIZE (Recall), L"中文令", 4, 5, L"中文命令");
   RunInput (Overwrite, ARRAY_SIZE (Overwrite), L"A", 10, 4, NULL);
   RunInput (Clear, ARRAY_SIZE (Clear), L"", 9, 4, NULL);
+  RunInput (ClearAndType, ARRAY_SIZE (ClearAndType), L"ls", 11, 4, NULL);
+  RunInput (ShortRecall, ARRAY_SIZE (ShortRecall), L"lsx", 0, 5, L"ls");
+  mTabFileName = L"f";
+  RunInput (ShortCompletion, ARRAY_SIZE (ShortCompletion), L"dir fx", 3, 5, NULL);
   if (mFailures != 0) { return 1; }
   puts ("ALL PASS: Shell CJK editing, completion, history, wrapping and ACPI UTF-8");
   return 0;

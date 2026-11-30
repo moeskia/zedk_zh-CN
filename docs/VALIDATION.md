@@ -1,12 +1,13 @@
 # 验证记录
 
-日期：2026-11-29。以下记录区分源码测试、QEMU 界面验证与尚未完成的实机验证。
+首轮记录：2026-11-29；本轮修复回归另列。以下区分源码测试、QEMU 界面验证与尚未完成的实机验证。
 
 ## 构建与自动测试
 
 - Ubuntu 24.04 / WSL 原生 Linux 工作树完成固定 EDK II 源码的 X64 RELEASE 构建：Launcher、UiApp、SetupBrowser、独立 DisplayEngine、Shell、Terminal、PCI/FTDI 串口驱动、UnloadUUID 和 OEM 回放器。
 - setup_var 使用 Rust 1.88.0、固定源码提交和 `Cargo.lock` 完成 RELEASE 构建。
-- `python3 -m unittest discover -s tests`：68 项，成功，跳过 1 项私有 BIOS 测试；随后用本机原版 BIOS 单独运行该测试并通过。公开 CI 不提供私有 BIOS，保留这一跳过是预期行为。
+- 最终 Miniforge Python、MSYS UCRT Python、独立 WSL Python 各运行 96 项测试，均为 94 项通过、2 项跳过。Windows 跳过私有 BIOS 和无权限创建真实符号链接的用例；WSL 跳过私有 BIOS 和未安装 PowerShell 的用例。符号链接保护另有模拟测试，WSL 的真实符号链接用例通过。
+- 两套 BaseTools 自测分别通过 304、303 项；完整 `scripts/suite.sh` 退出码为 0。
 - 测试包含官方 EDK II 头文件下编译运行的生产 C 探针：字体记录、控制台列宽、HII buffer 边界、包作用域、缓存更新、恢复错误及原浏览器 handle 生命周期。
 - Shell 探针检查中文输入的插入、覆盖、移动、删除、补全、历史召回与跨行定位，以及 ACPI UTF-8 解码。资源测试使用 EDK II UNI 解析器逐项验证中文内容，并保护格式占位符、命令语法、MAN 解析键和 SFO 数据格式。
 - 三类源码汉化分别在全 LF 与全 CRLF 基线上检查首次应用、重复应用、`--check` 及源码漂移拒绝。
@@ -16,6 +17,8 @@
 ## QEMU 验证
 
 环境：Windows QEMU 11.1.3，Q35，1 GiB 内存，配套原版 OVMF 4M。使用套件中的预览脚本，OVMF CODE 只读、VARS 复制到唯一临时目录。
+
+以下常规界面和 OEM 回放保留首轮记录；本轮修复后的专项回归单列在后文。
 
 | 项目 | 观察结果 |
 | --- | --- |
@@ -33,6 +36,35 @@
 ![中文 Setup](previews/setup.png)
 ![设备管理器](previews/device-manager.png)
 ![Shell 中文帮助](previews/shell-help.png)
+
+### 本轮修复回归
+
+使用独立 Linux 完整构建并校验过的套件。启动前及全部会话结束后，原套件 44 条 SHA-256 清单均匹配。通过 QMP 发送真实按键并导出原始帧缓冲；确认单键行为的步骤没有补发 Enter。
+
+| 项目 | 实际结果 |
+| --- | --- |
+| F9 / F10 | 安全启动表单显示两个页脚；分别按键弹出“加载默认配置？”和“保存配置更改？”确认框，N 取消成功 |
+| ESC 清空 | 输入 `dir f`、ESC、`ls` 后正常列目录，随后 `%lasterror%` 为 `0x0` |
+| 历史缩短 | 长输入召回 `echo H` 后追加 `!`，严格输出 `H!` |
+| Tab 缩短 | 从 `qa-zzzzzzzzzzzz.txt` 循环回 `qa-a.txt` 后追加 `!`，严格输出 `qa-a.txt!` |
+| 零宽标记文件 | 分别打开含 4096 个 U+FFF0 / U+FFF1、随后接 `END_MARKER` 的 UTF-16LE 文件；两文件的可见后缀、移动及退出正常；另在 U+FFF0 文件打开帮助，随后 `ver` 正常；关机后文件码元未变 |
+| 文本编辑器确认 | 修改后单按 C 返回编辑器、单按 N 放弃退出、单按 Y 保存退出；关机后读回文件确认保存结果 |
+| 查找 / 替换 | “是否继续查找”单按 Y 移到下一处；“是否替换”单按 Y 立即将第三行 `needle` 改为 `REPL`，N 结束；本次替换放弃后未写入文件 |
+| 十六进制编辑器 | 保存确认中单按 N 放弃、单按 Y 保存并退出；关机后读回字节确认结果 |
+| 编辑器帮助遮罩 | 文本和十六进制帮助的原有 60 / 74 列填充范围没有底层残字，Ctrl-W 恢复文件画面；范围之外仍按上游设计保留文件内容 |
+| 协议 / SFO / 列距 | `dh -p Smbios` 找到句柄；读回 `memmap -sfo` 文件全部为 ASCII；检查 `drivers -b`、`memmap -b`、`pci` 的列距 |
+| 根目录预览脚本 | 用 SUBST 将完整套件映射到 `Q:\`，通过 Windows PowerShell 5.1 从根目录脚本实际启动成功 |
+| 会话往返 / 清理 | 两轮正常预览完成 Shell 与中文 Setup 往返后选择“继续”，QEMU 均自行退出，退出码均为 0 |
+| 失败提示 | 仅在第三轮临时 FAT 内将 `UiApp.efi` 改名；返回原版固件 Shell 后再次启动 Launcher，清楚显示 `Zedk failed: Not Found`，随后以 `reset -s` 关闭 |
+
+![F9 默认配置确认](previews/qemu-f9.png)
+![F10 保存确认](previews/qemu-f10.png)
+
+其他本轮原始截图：[补全缩短执行结果](previews/qemu-shell-input.png)、[4096 个宽度标记文件](previews/qemu-edit-markers.png)、[编辑器确认按键](previews/qemu-edit-confirm.png)、[十六进制帮助遮罩](previews/qemu-hex-help.png)、[恢复字体后的报错](previews/qemu-error.png)。
+
+安装目录中 OVMF CODE / VARS 的 SHA-256 前后不变，三个测试进程均已结束，临时 Q: 映射已移除。完整按键记录、59 张帧缓冲截图、三个会话描述和串口日志保留在本机临时诊断目录。
+
+边界：上述标记文件是 QEMU 动态回归，不能替代生产 C 哨兵探针的堆边界检查。ReadString 的已有值含宽度标记由 C 探针覆盖，未记为键盘可达用例。本轮缺少私有 BIOS，未重跑下节 OEM 回放。串口仍有首轮日志中已存在的 `ASSERT [UiApp] PcdLib.c(158)`：来自 `BasePcdLibNull` 的 `PcdTestKeyUsed` 布尔查询，非本轮新增；它没有阻止界面、交互或正常关机，但本记录不宣称启动日志无断言。
 
 ## 原 BIOS 的只读表单回放
 

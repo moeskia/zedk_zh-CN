@@ -262,6 +262,12 @@ def patched_text(relative, text):
 
 
 def apply_patches(root, target, check):
+    catalog_path = REPO / 'i18n' / ('native-shell.json' if target == 'edk2' else f'native-shell-{target}.json')
+    catalog = json.loads(catalog_path.read_text(encoding='utf-8'))
+    for relative, hashes in catalog.get('patch_sha256', {}).items():
+        path = root / relative
+        if path.is_file() and digest(path.read_bytes()) not in {*hashes.values(), *catalog.get('previous_sha256', {}).get(relative, [])}:
+            raise ValueError(f'Pinned source patch SHA256 mismatch: {relative}')
     names = ['shell*.patch', 'terminal*.patch'] if target == 'edk2' else ['setup-var*.patch'] if target == 'setup-var' else []
     for pattern in names:
         for patch in sorted((REPO / 'patches').glob(pattern)):
@@ -280,6 +286,18 @@ def apply_patches(root, target, check):
                         if digest(path.read_bytes()) != digest(added.encode('utf-8')):
                             raise ValueError(f'Generated patch file differs: {relative}')
                         continue
+                elif part.startswith('--- a/'):
+                    relative = part.splitlines()[0][6:]
+                    reverse_part = subprocess.run(command + ['--reverse', '--check', '-'], input=part, capture_output=True, text=True, encoding='utf-8')
+                    if reverse_part.returncode == 0:
+                        continue
+                    path = root / relative
+                    if path.is_file() and digest(path.read_bytes()) in catalog.get('previous_sha256', {}).get(relative, []):
+                        if check:
+                            raise ValueError(f'Source patch requires upgrade: {relative}')
+                        _, current, _ = read_source(path)
+                        _, original, encoding = pinned_baseline(catalog, relative)
+                        path.write_bytes(original.replace('\r\n', '\n').replace('\n', baseline_newline(current)).encode(encoding))
                 pending.append(part)
             payload = ''.join(pending)
             if not payload.strip():
@@ -290,6 +308,16 @@ def apply_patches(root, target, check):
             if check:
                 raise ValueError(f'Source patch is not applied: {patch.name}')
             subprocess.run(command + ['--whitespace=nowarn', '-'], input=payload, text=True, encoding='utf-8', check=True)
+
+
+def baseline_newline(text):
+    # Patched files on LF trees carry a few CRLF lines from the patch, so use the majority ending.
+    return '\r\n' if text.count('\r\n') * 2 > text.count('\n') else '\n'
+
+
+def pinned_baseline(catalog, relative):
+    source_root = {'edk2': REPO / 'dependencies/edk2', 'setup-var': REPO / 'dependencies/setup_var.efi', 'zedk': REPO}[catalog['target']]
+    return read_pinned_source(source_root, catalog['source_commit'], relative)
 
 
 def apply_catalog(root, catalog, check=False):
@@ -306,7 +334,14 @@ def apply_catalog(root, catalog, check=False):
         if actual in {localized.get(relative), final.get(relative)}:
             checked += 1
             continue
-        if actual != baselines.get(relative):
+        if actual in catalog.get('previous_sha256', {}).get(relative, []):
+            if check:
+                raise ValueError(f'Source localization requires upgrade: {relative}')
+            baseline, original, encoding = pinned_baseline(catalog, relative)
+            if digest(baseline) != baselines.get(relative):
+                raise ValueError(f'Pinned source SHA256 mismatch: {relative}')
+            text = original.replace('\r\n', '\n').replace('\n', baseline_newline(text))
+        elif actual != baselines.get(relative):
             raise ValueError(f'Pinned source SHA256 mismatch: {relative} ({actual})')
         if relative in catalog.get('uni', {}):
             text = translate_uni(text, catalog['uni'][relative])

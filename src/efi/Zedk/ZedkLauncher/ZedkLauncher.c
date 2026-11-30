@@ -187,11 +187,11 @@ static EFI_STATUS RestoreBrowser (BOOLEAN DriversStarted)
   return Result;
 }
 
-static VOID RetryRestore (CHAR16 *Name, EFI_STATUS Status)
+static VOID RetryRestore (CONST CHAR16 *Format, EFI_STATUS Status)
 {
   UINTN KeyIndex;
   EFI_INPUT_KEY Key;
-  Print (L"Zedk %s恢复失败：%r。按任意键重试。\r\n", Name, Status);
+  Print (Format, Status);
   gBS->WaitForEvent (1, &gST->ConIn->WaitForKey, &KeyIndex);
   gST->ConIn->ReadKeyStroke (gST->ConIn, &Key);
 }
@@ -239,9 +239,9 @@ EFI_STATUS EFIAPI UefiMain (EFI_HANDLE ImageHandle, EFI_SYSTEM_TABLE *SystemTabl
   Status = BackupBrowser ();
   if (EFI_ERROR (Status)) goto Cleanup;
   Drivers = TRUE;
-  Status = StartFile (L"\\DisplayEngine.efi", NULL, TRUE);
-  if (EFI_ERROR (Status)) goto Cleanup;
   Status = StartFile (L"\\SetupBrowser.efi", NULL, TRUE);
+  if (EFI_ERROR (Status)) goto Cleanup;
+  Status = StartFile (L"\\DisplayEngine.efi", NULL, TRUE);
   if (EFI_ERROR (Status)) goto Cleanup;
   Status = CaptureBrowser ();
   if (EFI_ERROR (Status)) goto Cleanup;
@@ -263,7 +263,7 @@ Cleanup:
       if (Restored == EFI_NOT_FOUND) Restored = EFI_SUCCESS;
       if (EFI_ERROR (Restored)) {
         if (!EFI_ERROR (Status)) Status = Restored;
-        RetryRestore (L"会话", Restored);
+        RetryRestore (L"Zedk 会话恢复失败：%r。按任意键重试。\r\n", Restored);
       }
     } while (EFI_ERROR (Restored));
   }
@@ -271,7 +271,7 @@ Cleanup:
     Restored = RestoreBrowser (Drivers);
     if (EFI_ERROR (Restored)) {
       if (!EFI_ERROR (Status)) Status = Restored;
-      RetryRestore (L"浏览器协议", Restored);
+      RetryRestore (L"Zedk 浏览器协议恢复失败：%r。按任意键重试。\r\n", Restored);
     }
   } while (EFI_ERROR (Restored));
   if (Hii) {
@@ -289,11 +289,12 @@ Cleanup:
       Restored = RuntimeFontStop ();
       if (EFI_ERROR (Restored)) {
         if (!EFI_ERROR (Status)) Status = Restored;
-        RetryRestore (L"字体", Restored);
+        // The CJK font and width hook are already gone here.
+        RetryRestore (L"Zedk font restore failed: %r. Press any key to retry.\r\n", Restored);
       }
     } while (EFI_ERROR (Restored));
   }
-  if (EFI_ERROR (Status)) Print (L"Zedk 运行失败：%r\r\n", Status);
+  if (EFI_ERROR (Status)) Print (L"Zedk failed: %r\r\n", Status);
   if (Preview && !EFI_ERROR (Status)) gRT->ResetSystem (EfiResetShutdown, EFI_SUCCESS, 0, NULL);
   return Status;
 }

@@ -36,7 +36,7 @@ ReadString (
   ScreenSize = MAX (ZedkTextColumns (Prompt, MAX_UINTN) + 1, Maximum + 1);
   ScreenSize = MIN (ScreenSize, DimensionsWidth - 2);
   Columns = ScreenSize - 1;
-  View = AllocateZeroPool ((ScreenSize + 1) * sizeof (CHAR16));
+  View = AllocateZeroPool ((MAX (StrLen (StringPtr), MAX (Maximum, ScreenSize)) + 1) * sizeof (CHAR16));
   if (View == NULL) {
     return EFI_OUT_OF_RESOURCES;
   }

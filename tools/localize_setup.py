@@ -186,6 +186,10 @@ def main():
             continue
         if actual in record.get('legacy_localized', []):
             result = popup_ellipsis(text) if relative == DE + 'Popup.c' else translate_uni(text, catalog['uni'][relative])
+        elif relative == DE + 'InputHandler.c' and actual in record.get('previous_localized', []):
+            result = replace(text,
+                             '  View = AllocateZeroPool ((ScreenSize + 1) * sizeof (CHAR16));',
+                             '  View = AllocateZeroPool ((MAX (StrLen (StringPtr), MAX (Maximum, ScreenSize)) + 1) * sizeof (CHAR16));')
         elif actual in record['source']:
             result = localized(relative, text, catalog)
         else:

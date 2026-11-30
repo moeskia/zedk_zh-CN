@@ -16,12 +16,13 @@ try {
     $manifest = Join-Path $source 'SHA256SUMS.txt'
     if (-not (Test-Path -LiteralPath $manifest)) { throw '请先构建完整套件，缺少 target/suite/SHA256SUMS.txt。' }
     $source = (Resolve-Path -LiteralPath $source).Path
+    $sourcePrefix = $source.TrimEnd([IO.Path]::DirectorySeparatorChar, [IO.Path]::AltDirectorySeparatorChar) + [IO.Path]::DirectorySeparatorChar
     foreach ($line in Get-Content -LiteralPath $manifest) {
         if ($line -notmatch '^([0-9a-fA-F]{64})  (.+)$') { throw 'SHA256SUMS.txt 格式错误。' }
         $expected = $Matches[1]
         $relative = $Matches[2]
         $path = [IO.Path]::GetFullPath((Join-Path $source $relative))
-        if (-not $path.StartsWith($source + [IO.Path]::DirectorySeparatorChar, [StringComparison]::OrdinalIgnoreCase)) { throw '哈希清单包含越界路径。' }
+        if (-not $path.StartsWith($sourcePrefix, [StringComparison]::OrdinalIgnoreCase)) { throw '哈希清单包含越界路径。' }
         if (-not (Test-Path -LiteralPath $path -PathType Leaf) -or (Get-FileHash -LiteralPath $path -Algorithm SHA256).Hash -ne $expected) { throw "文件缺失或 SHA-256 不符：$relative" }
     }
     foreach ($name in @('ZedkLauncher.efi', 'UiApp.efi', 'DisplayEngine.efi', 'SetupBrowser.efi', 'Shell.efi', 'EFI/BOOT/BOOTX64.EFI')) {

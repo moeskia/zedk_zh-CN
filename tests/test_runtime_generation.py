@@ -73,6 +73,10 @@ class RuntimeGenerationTests(unittest.TestCase):
 
     def test_generated_font_covers_all_catalogs_and_native_output(self):
         required = set()
+        for table in (ROOT / "i18n").rglob("*.csv"):
+            with table.open(encoding="utf-8-sig", newline="") as handle:
+                for row in csv.DictReader(handle):
+                    required.update(ord(ch) for ch in row.get("translation", "") if ord(ch) >= 0x80)
         for catalog in (ROOT / "i18n").glob("native-*.json"):
             for text in generator.strings(json.loads(generator.read_text(catalog))):
                 required.update(ord(ch) for ch in text if ord(ch) >= 0x80)
@@ -83,6 +87,20 @@ class RuntimeGenerationTests(unittest.TestCase):
         present = codes(ROOT / "src/efi/Zedk/Localization/Generated/FontData.c")
         missing = sorted(required - present)
         self.assertFalse(missing, "regenerate fonts after translation: " + ", ".join(f"U+{code:04X}" for code in missing[:32]))
+
+    def test_oem_csv_change_requires_font_regeneration(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            edk, _ = self.fixture(root)
+            output = root / "src/efi/Zedk/Localization/Generated"
+            with patch.object(generator, "ROOT", root), patch.object(generator, "OUT", output):
+                generator.generate([edk], [])
+            with patch(__name__ + ".ROOT", root):
+                self.test_generated_font_covers_all_catalogs_and_native_output()
+                with (root / "i18n/oem/a.csv").open("a", encoding="utf-8", newline="") as handle:
+                    csv.writer(handle).writerow(("test", 3, "New glyph", "麤"))
+                with self.assertRaisesRegex(AssertionError, r"U\+9EA4"):
+                    self.test_generated_font_covers_all_catalogs_and_native_output()
 
     def test_runtime_has_no_legacy_slot_or_binary_patch_dependency(self):
         source = "\n".join(path.read_text(encoding="utf-8")

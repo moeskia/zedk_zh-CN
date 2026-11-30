@@ -71,7 +71,7 @@ CbsSetupDxeRMB,0x9210,0x9210,67,No help string,无帮助说明,
 CbsSetupDxeRMB,0x9210,0x9210,68,Enhanced REP MOVSB/STOSB,增强 REP MOVSB/STOSB,
 CbsSetupDxeRMB,0x9210,0x9210,69,No help string,无帮助说明,
 CbsSetupDxeRMB,0x9210,0x9210,70,IBS hardware workaround,IBS 硬件规避选项,
-CbsSetupDxeRMB,0x9210,0x9210,71,"Set if using IBS execution sampling without software workaround for erratum 1,285. May impact performance.",在不使用软件规避方案时启用 IBS 执行采样；可能影响性能。,
+CbsSetupDxeRMB,0x9210,0x9210,71,"Set if using IBS execution sampling without software workaround for erratum 1,285. May impact performance.",使用 IBS 执行采样且未采用勘误 1285 的软件规避方案时，应启用此硬件规避选项。可能影响性能。,
 CbsSetupDxeRMB,0x9210,0x9210,72,OC Mode,超频模式,
 CbsSetupDxeRMB,0x9210,0x9210,73,No help string,无帮助说明,
 CbsSetupDxeRMB,0x9210,0x9210,74,Normal Operation,正常运行,
@@ -93,7 +93,7 @@ Custom - customize this Pstate, applicable only if PcdOcDisable=FALSE
 WARNING - DAMAGE CAUSED BY USE OF YOUR AMD PROCESSOR OUTSIDE OF SPECIFICATION OR IN EXCESS OF FACTORY SETTINGS ARE NOT COVERED UNDER YOUR AMD PRODUCT WARRANTY AND MAY NOT BE COVERED BY YOUR SYSTEM MANUFACTURER'S WARRANTY.
 Operating your AMD processor outside of specification or in excess of factory settings, including but not limited to overclocking, may damage or shorten the life of your processor or other system components, create system instabilities (e.g., data loss and corrupted images) and in extreme cases may result in total system failure. AMD does not provide support or service for issues or damages related to use of an AMD processor outside of processor specifications or in excess of factory settings.
 ","禁用：禁用此 P-state
-自定义：自定义此 P-state。
+自定义：自定义此 P-state，仅在 PcdOcDisable=FALSE 时适用。
 
 警告：处理器超规格运行可能造成损坏。
 请注意，相关损坏可能不在保修范围内。

@@ -17,4 +17,5 @@ if [[ -z "$container" ]]; then
   echo 'No container runtime found. Use ./scripts/suite.sh on a prepared Linux host.' >&2
   exit 1
 fi
-exec "$container" run --rm --volume "$(pwd):/zedk" alpine:3.23 /zedk/scripts/build-alpine.sh "$@"
+baseDir=$(pwd)
+exec "$container" run --rm --volume "$baseDir:$baseDir" alpine:3.23 "$baseDir/scripts/build-alpine.sh" "$@"
