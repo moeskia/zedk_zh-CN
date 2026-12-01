@@ -20,7 +20,16 @@ unset WORKSPACE EDK_TOOLS_PATH CONF_PATH
 set +u
 . ./edksetup.sh
 set -u
-export PACKAGES_PATH=$edkDir:$baseDir/src/efi
+packagePath=$(python3 -c 'import os; print(os.pathsep)')
+if [[ $packagePath == \; ]]; then
+  export WORKSPACE="$(cygpath -m "$edkDir")"
+  export EDK_TOOLS_PATH="$(cygpath -m "$edkDir/BaseTools")"
+  export CONF_PATH="$(cygpath -m "$edkDir/Conf")"
+  packagePath="$(cygpath -m "$edkDir");$(cygpath -m "$baseDir/src/efi")"
+else
+  packagePath="$edkDir:$baseDir/src/efi"
+fi
+export PACKAGES_PATH=$packagePath
 if [[ $(uname -m) != x86_64 ]]; then
   export GCC5_BIN=x86_64-elf-
 fi

@@ -75,7 +75,7 @@ static void uninstall(EFI_HANDLE ImageHandle, EFI_GUID *guid) {
 	Status = gBS->OpenProtocol(Handle, guid, &Interface, ImageHandle, NULL, EFI_OPEN_PROTOCOL_GET_PROTOCOL);
 	ASSERT_EFI_ERROR (Status);
 	if (EFI_ERROR(Status)) {
-		Print(L"Could not OpenProtocol %u: %r\n", Index, Status);
+		Print(L"无法打开协议 %u：%r\n", Index, Status);
 		continue;
 	}
 

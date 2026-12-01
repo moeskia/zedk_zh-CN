@@ -143,6 +143,54 @@ static EFI_STATUS RuntimeRawGetString(CONST EFI_HII_STRING_PROTOCOL *self, const
     return read(self, language, handle, id, text, size, font);
 }
 
+static EFI_STATUS RuntimeReadNativeChinese(CONST EFI_HII_STRING_PROTOCOL *self, EFI_HII_GET_STRING read,
+                                           EFI_HII_HANDLE handle, UINT16 id,
+                                           CHAR16 *text, UINTN *size, EFI_FONT_INFO **font)
+{
+    UINTN nativeSize = 0;
+    EFI_FONT_INFO *nativeFont = 0;
+    CHAR16 *nativeText = 0;
+    EFI_STATUS status = read(self, "zh-CN", handle, id, 0, &nativeSize, 0);
+    if (status != EFI_BUFFER_TOO_SMALL) return status;
+    if (nativeSize < sizeof(CHAR16) || nativeSize % sizeof(CHAR16)) return EFI_COMPROMISED_DATA;
+    status = gRuntimeBs->AllocatePool(EfiBootServicesData, nativeSize, (void **)&nativeText);
+    if (EFI_ERROR(status)) return status;
+    UINTN units = 0, required = 0;
+    for (UINTN pass = 0; pass < (font ? 2 : 1); pass++) {
+        UINTN readSize = nativeSize;
+        status = read(self, "zh-CN", handle, id, nativeText, &readSize, pass ? &nativeFont : 0);
+        if (EFI_ERROR(status)) goto done;
+        if (readSize < sizeof(CHAR16) || readSize > nativeSize || readSize % sizeof(CHAR16) ||
+            nativeText[readSize / sizeof(CHAR16) - 1]) {
+            status = EFI_COMPROMISED_DATA;
+            goto done;
+        }
+        units = readSize / sizeof(CHAR16) - 1;
+        UINTN cleanUnits = 0;
+        for (UINTN index = 0; index < units; index++)
+            if (nativeText[index] != 0xFFF0 && nativeText[index] != 0xFFF1) cleanUnits++;
+        required = (cleanUnits + 1) * sizeof(CHAR16);
+        if (*size < required) {
+            *size = required;
+            status = EFI_BUFFER_TOO_SMALL;
+            goto done;
+        }
+    }
+    UINTN output = 0;
+    for (UINTN index = 0; index < units; index++) {
+        if (nativeText[index] == 0xFFF0 || nativeText[index] == 0xFFF1) continue;
+        text[output++] = nativeText[index];
+    }
+    text[output] = CHAR_NULL;
+    *size = required;
+    if (font) { *font = nativeFont; nativeFont = 0; }
+    status = EFI_SUCCESS;
+done:
+    if (nativeFont) gRuntimeBs->FreePool(nativeFont);
+    gRuntimeBs->FreePool(nativeText);
+    return status;
+}
+
 static CHAR16 RuntimeSourceUnit(const CHAR16 **source)
 {
     CHAR16 unit = *(*source)++;
@@ -205,7 +253,7 @@ static EFI_STATUS EFIAPI RuntimeReadGetString(CONST EFI_HII_STRING_PROTOCOL *sel
         return read(self, language, handle, id, text, size, font);
     gRuntimeReadBusy = TRUE;
     if (id > 1 && RuntimeOwnedHandle(handle)) {
-        EFI_STATUS native = read(self, "zh-CN", handle, id, text, size, font);
+        EFI_STATUS native = RuntimeReadNativeChinese(self, read, handle, id, text, size, font);
         if (native != EFI_NOT_FOUND && native != EFI_INVALID_LANGUAGE) {
             gRuntimeReadBusy = FALSE;
             return native;

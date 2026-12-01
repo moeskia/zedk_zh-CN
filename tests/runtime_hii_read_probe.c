@@ -10,6 +10,8 @@ static EFI_HII_STRING_PROTOCOL strings;
 static EFI_HII_DATABASE_PROTOCOL database;
 static UINTN allocations, frees, failSize, rawReads, writes;
 static BOOLEAN failFont, reenter, changeOnFont, nativeLanguage, failUnregister;
+static const CHAR16 *nativeValue;
+static UINTN nativeFault, nativeFontReads;
 
 static UINTN TextBytes(const CHAR16 *text)
 {
@@ -48,9 +50,26 @@ static EFI_STATUS EFIAPI Read(const void *self, const CHAR8 *language, EFI_HANDL
     rawReads++;
     if (!self || !language || !handle || !id || !size || (!text && *size)) return EFI_INVALID_PARAMETER;
     if (nativeLanguage && !strcmp((const char *)language, "zh-CN")) {
-        const CHAR16 native[] = L"\x4e2d\x6587";
-        if (*size < sizeof(native)) { *size = sizeof(native); return EFI_BUFFER_TOO_SMALL; }
-        memcpy(text, native, sizeof(native)); *size = sizeof(native); return EFI_SUCCESS;
+        const CHAR16 native[] = L"\xFFF1\x4e2d\x6587\xFFF0";
+        const CHAR16 *value = nativeValue ? nativeValue : native;
+        UINTN required = TextBytes(value);
+        if (!*size && nativeFault <= 2 && nativeFault) {
+            *size = nativeFault == 1 ? 3 : 0;
+            return EFI_BUFFER_TOO_SMALL;
+        }
+        if (*size < required) { *size = required; return EFI_BUFFER_TOO_SMALL; }
+        if (font) {
+            nativeFontReads++;
+            EFI_STATUS status = Allocate(EfiBootServicesData, 32, font);
+            if (EFI_ERROR(status)) return status;
+            if (failFont) return EFI_OUT_OF_RESOURCES;
+        }
+        memcpy(text, value, required);
+        *size = required;
+        if (nativeFault == 3) *size = required - 1;
+        if (nativeFault == 4) *size = required + sizeof(CHAR16);
+        if (nativeFault == 5) text[required / sizeof(CHAR16) - 1] = 'X';
+        return EFI_SUCCESS;
     }
     if (strcmp((const char *)language, "en-US")) return EFI_INVALID_LANGUAGE;
     if (id != currentId) return EFI_NOT_FOUND;
@@ -191,11 +210,11 @@ int main(void)
     CheckRead(ram->Translation);
     Source(57, L":");
     const RT_TRANSLATION *colon = RuntimeLookupText(currentId, current);
-    assert(colon && TextBytes(colon->Translation) > TextBytes(current));
+    assert(colon && colon->Translation[0] == 0xFF1A && colon->Translation[1] == 0);
     CheckRead(colon->Translation);
     CHAR16 untouched[8];
     memset(untouched, 0x44, sizeof(untouched));
-    UINTN tooSmall = TextBytes(current), before = allocations - frees;
+    UINTN tooSmall = TextBytes(current) - sizeof(CHAR16), before = allocations - frees;
     UINTN allocationsBefore = allocations, readsBefore = rawReads;
     void *font = (void *)0xAABB;
     failFont = TRUE;
@@ -299,6 +318,43 @@ int main(void)
     size = sizeof(output);
     assert(strings.GetString(&strings, (const CHAR8 *)"en-US", (EFI_HANDLE)1, currentId, output, &size, NULL) == EFI_SUCCESS);
     assert(size == 6 && RuntimeTextEqual(output, L"\x4e2d\x6587"));
+    CheckRead(L"\x4e2d\x6587");
+    before = allocations - frees;
+    font = (void *)0xAABB;
+    failFont = TRUE;
+    UINTN fontReadsBefore = nativeFontReads;
+    size = 0;
+    assert(strings.GetString(&strings, (const CHAR8 *)"en-US", (EFI_HANDLE)1, currentId, NULL, &size, &font) == EFI_BUFFER_TOO_SMALL);
+    assert(size == 6 && font == (void *)0xAABB && nativeFontReads == fontReadsBefore);
+    output[0] = 0x4444;
+    size = 4;
+    assert(strings.GetString(&strings, (const CHAR8 *)"en-US", (EFI_HANDLE)1, currentId, output, &size, &font) == EFI_BUFFER_TOO_SMALL);
+    assert(size == 6 && output[0] == 0x4444 && font == (void *)0xAABB && nativeFontReads == fontReadsBefore);
+    size = sizeof(output);
+    assert(strings.GetString(&strings, (const CHAR8 *)"en-US", (EFI_HANDLE)1, currentId, output, &size, &font) == EFI_OUT_OF_RESOURCES);
+    assert(output[0] == 0x4444 && font == (void *)0xAABB && allocations - frees == before);
+    failFont = FALSE;
+    for (nativeFault = 1; nativeFault <= 5; nativeFault++) {
+        size = sizeof(output);
+        assert(strings.GetString(&strings, (const CHAR8 *)"en-US", (EFI_HANDLE)1, currentId, output, &size, &font) == EFI_COMPROMISED_DATA);
+        assert(output[0] == 0x4444 && font == (void *)0xAABB && allocations - frees == before);
+    }
+    nativeFault = 0;
+    CHAR16 longNative[RUNTIME_SOURCE_BYTES / sizeof(CHAR16) + 8];
+    CHAR16 longOutput[sizeof(longNative) / sizeof(*longNative)];
+    UINTN longUnits = sizeof(longNative) / sizeof(*longNative);
+    for (UINTN index = 0; index < longUnits; index++) longNative[index] = 0x4E2D;
+    longNative[0] = 0xFFF1; longNative[longUnits - 2] = 0xFFF0; longNative[longUnits - 1] = 0;
+    nativeValue = longNative;
+    size = 0;
+    assert(strings.GetString(&strings, (const CHAR8 *)"en-US", (EFI_HANDLE)1, currentId, NULL, &size, NULL) == EFI_BUFFER_TOO_SMALL);
+    assert(size == sizeof(longNative) - 2 * sizeof(CHAR16) && size > RUNTIME_SOURCE_BYTES);
+    size = sizeof(longOutput);
+    assert(strings.GetString(&strings, (const CHAR8 *)"en-US", (EFI_HANDLE)1, currentId, longOutput, &size, NULL) == EFI_SUCCESS);
+    assert(size == sizeof(longNative) - 2 * sizeof(CHAR16) && TextBytes(longOutput) == size);
+    for (UINTN index = 0; index < longUnits - 3; index++) assert(longOutput[index] == 0x4E2D);
+    assert(allocations - frees == before);
+    nativeValue = NULL;
     nativeLanguage = FALSE;
     CheckRead(ram->Translation);
     failUnregister = TRUE;

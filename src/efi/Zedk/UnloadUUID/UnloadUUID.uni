@@ -3,5 +3,11 @@
   Copyright 2026 Christian Kohlschuetter
 **/
 
+#langdef zh-CN "简体中文"
+
 #string STR_MODULE_ABSTRACT    #language en-US "UnloadUUID application"
+#language zh-CN "UnloadUUID 应用"
+
 #string STR_MODULE_DESCRIPTION #language en-US "Unloads certain drivers by UUID"
+#language zh-CN "通过 UUID 卸载某些驱动程序"
+

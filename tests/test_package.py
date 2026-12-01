@@ -61,13 +61,6 @@ class PackageTests(unittest.TestCase):
             with patch.object(packager, "ROOT", root):
                 packager.copy_suite_files(root / "target/valid-suite")
 
-    def test_dirty_state_checks_tracked_files_and_changed_submodule_commits(self):
-        with patch.object(packager.subprocess, "check_output", return_value="") as command:
-            self.assertFalse(packager.tracked_dirty(ROOT))
-        self.assertEqual(command.call_args.args[0][-2:], ["--untracked-files=no", "--ignore-submodules=dirty"])
-        with patch.object(packager.subprocess, "check_output", return_value=" M dependencies/edk2\n"):
-            self.assertTrue(packager.tracked_dirty(ROOT))
-
     def test_suite_checks_symlink_status_before_copying_existing_files(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

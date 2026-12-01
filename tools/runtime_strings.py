@@ -7,7 +7,12 @@ import uuid
 from collections import defaultdict
 from pathlib import Path
 
-from uefi_text import console_text
+from uefi_text import NARROW_CHAR, WIDE_CHAR
+
+
+def hii_text(text: str) -> str:
+    """Keep EDK II console width directives out of HII string packages."""
+    return text.replace(NARROW_CHAR, "").replace(WIDE_CHAR, "")
 
 LANGUAGE_NAMES = frozenset(("English", "Standard English"))
 
@@ -23,12 +28,13 @@ def translation_rows(tables: list[Path]):
                 if "module" not in row or "string_id" not in row:
                     continue
                 source, translation = row["source_text"], row["translation"]
+                translation = hii_text(translation)
                 if not source.strip() or not translation.strip():
                     continue
                 string_id = int(row["string_id"])
                 if not 0 < string_id <= 0xFFFF or "\0" in source or "\0" in translation:
                     raise ValueError(f"invalid HII string in {table}: {string_id}")
-                yield string_id, source, console_text(translation)
+                yield string_id, source, hii_text(translation)
 
 
 def load_translations(tables: list[Path]) -> tuple[list[tuple[int, str, str]], list[tuple[int, str]]]:
@@ -49,7 +55,7 @@ def load_source_translations(tables: list[Path], native_pairs: list[tuple[str, s
     for source, translation in native_pairs or []:
         if not source.strip() or "\0" in source or "\0" in translation:
             raise ValueError("invalid native exact-source fallback")
-        mappings[normalize_source(source)].add(console_text(translation))
+        mappings[normalize_source(source)].add(hii_text(translation))
     ambiguous = sorted(source for source, values in mappings.items() if len(values) != 1)
     # Include unchanged entries in ambiguity detection; dropping them can invent a safe fallback.
     result = sorted(((source, next(iter(values))) for source, values in mappings.items()
@@ -71,13 +77,16 @@ def write_header(rows: list[tuple[int, str, str]], output: Path,
                  scoped_pairs: list[tuple[str, str, str]] | None = None) -> None:
     if not rows:
         raise ValueError("no runtime translations")
+    rows = [(string_id, source, hii_text(translation)) for string_id, source, translation in rows]
+    source_rows = [(source, hii_text(translation)) for source, translation in source_rows or []]
+    native_pairs = [(source, hii_text(translation)) for source, translation in native_pairs or []]
+    scoped_pairs = [(guid, source, hii_text(translation)) for guid, source, translation in scoped_pairs or []]
     output.parent.mkdir(parents=True, exist_ok=True)
     source_keys = {(normalize_source(source), translation) for _, source, translation in rows}
     source_values = defaultdict(set)
     for source, translation in source_keys:
         source_values[source].add(translation)
-    native_keys = {(normalize_source(source), console_text(translation))
-                   for source, translation in native_pairs or []}
+    native_keys = {(normalize_source(source), translation) for source, translation in native_pairs}
     synthetic = []
     for source, translation in source_rows or []:
         key = normalize_source(source), translation
@@ -96,7 +105,7 @@ def write_header(rows: list[tuple[int, str, str]], output: Path,
     for guid, source, translated in scoped_pairs or []:
         if not source.strip() or "\0" in source or "\0" in translated:
             raise ValueError("invalid package-scoped source translation")
-        scoped_values[str(uuid.UUID(guid)), normalize_source(source)].add(console_text(translated))
+        scoped_values[str(uuid.UUID(guid)), normalize_source(source)].add(translated)
     scoped_rows = [(guid, source, next(iter(values))) for (guid, source), values in scoped_values.items()
                    if len(values) == 1 and source not in LANGUAGE_NAMES and
                    normalize_source(next(iter(values))) != source]

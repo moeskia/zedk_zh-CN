@@ -87,6 +87,13 @@ class RuntimeGenerationTests(unittest.TestCase):
         present = codes(ROOT / "src/efi/Zedk/Localization/Generated/FontData.c")
         missing = sorted(required - present)
         self.assertFalse(missing, "regenerate fonts after translation: " + ", ".join(f"U+{code:04X}" for code in missing[:32]))
+        runtime = (ROOT / "src/efi/Zedk/Localization/Generated/RuntimeStrings.h").read_text(encoding="ascii")
+        self.assertNotIn("\\xfff0", runtime)
+        self.assertNotIn("\\xfff1", runtime)
+
+    def test_unloaduuid_package_is_in_generated_owned_guids(self):
+        owned = (ROOT / "src/efi/Zedk/Localization/Generated/OwnedGuids.h").read_text(encoding="ascii")
+        self.assertIn("0x80e3f56,0xec77,0x461b,{0x9f,0xe5,0x6f,0xda,0xa4,0xa2,0x14,0xb1}", owned)
 
     def test_oem_csv_change_requires_font_regeneration(self):
         with tempfile.TemporaryDirectory() as directory:

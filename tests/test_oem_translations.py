@@ -6,8 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
-from runtime_strings import load_source_translations
-from uefi_text import console_text
+from runtime_strings import hii_text, load_source_translations
 
 
 class OemTranslationTests(unittest.TestCase):
@@ -24,7 +23,7 @@ class OemTranslationTests(unittest.TestCase):
         self.assertTrue(rows)
         self.assertEqual({row["translation"] for row in rows}, {"不保存并退出"})
         fallbacks, _ = load_source_translations(self.tables)
-        self.assertEqual(dict(fallbacks)["Exit Without Saving"], console_text("不保存并退出"))
+        self.assertEqual(dict(fallbacks)["Exit Without Saving"], hii_text("不保存并退出"))
 
     def test_usb_controller_and_port_numbers_are_preserved(self):
         checked = 0

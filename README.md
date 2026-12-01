@@ -10,7 +10,7 @@
 
 ## 实机使用
 
-1. 从本项目构建产物中取得 `zedk.zip`，解压**整个压缩包内容**到 FAT32 U 盘根目录。应保留 `EFI/BOOT/BOOTX64.EFI`、根目录所有 EFI、脚本及许可文件。不要只复制启动文件。
+1. 从本项目构建产物中取得 `zedk.zip`，解压**整个压缩包内容**到 FAT32 U 盘根目录。应保留 `EFI/BOOT/BOOTX64.EFI`、根目录所有 EFI 和 `.nsh` 脚本。不要只复制启动文件。
 2. 使用固件启动菜单选择 U 盘的 UEFI 启动项。本项目未提供受信任的 Secure Boot 签名，需要设备允许启动这些 EFI。
 3. 默认进入中文 Setup；选择“UEFI Shell”进入命令行，输入 `exit` 返回 Setup。“继续”结束本次会话并将控制权交回固件。
 4. 已在其他 UEFI Shell 中时，可先切换到 U 盘，再执行 `ZedkLauncher.efi`。直接运行 `UiApp.efi` 不会建立完整的字体与汉化会话。
@@ -58,7 +58,7 @@ cd zedk_zh-CN
 
 构建依次检验源码提交，应用资源与源码补丁，重新生成完整字库，运行回归测试，然后编译和打包。补丁重复执行须保持幂等；源码基线不符、资源缺失或占位符损坏均导致失败。DisplayEngine 使用独立的固定输出目录，不受 Git `-dirty` 后缀影响。
 
-产物为 `target/suite/`、`target/zedk.zip` 与 `target/zedk.zip.sha256`。套件中的 `SHA256SUMS.txt` 校验每个分发文件，`source-versions.json` 记录依赖提交及汉化输入哈希。GitHub Actions 构建结果位于本仓库 Actions 页的 `zedk-zh-CN-x64` 附件。
+产物为 `target/suite/`、`target/zedk.zip` 与 `target/zedk.zip.sha256`。套件中的 `SHA256SUMS.txt` 校验每个分发文件。GitHub Actions 构建结果位于本仓库 Actions 页的 `zedk-zh-CN-x64` 附件。
 
 `prepared_worktree_dirty` 如实记录源码准备后的已跟踪文件状态；FTDI、UnloadUUID 等源码应用汉化后，该值可以为 `true`。它忽略子模块内部工作树改动，但不忽略子模块提交变化。固定源码、Rust 和 crate 版本及 ZIP 文件顺序、时间戳有助于重复构建；Alpine 镜像、系统软件包和 GCC 未锁定到精确二进制，因此不承诺跨环境逐字节一致。
 
@@ -66,7 +66,13 @@ cd zedk_zh-CN
 
 ## QEMU 预览
 
-Windows 安装 QEMU 和配套的 `OVMF_CODE_4M.fd`、`OVMF_VARS_4M.fd` 后，运行构建套件里的 `Start-Zedk-Preview.cmd`。也可以在源码目录执行：
+Windows 安装 QEMU 和配套的 `OVMF_CODE_4M.fd`、`OVMF_VARS_4M.fd` 后，在解压后的套件根目录运行：
+
+```powershell
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Start-Zedk-Preview.ps1
+```
+
+也可以在源码目录执行：
 
 ```powershell
 ./tools/Start-Zedk-Preview.ps1 -QemuPath 'D:/msys64/ucrt64/bin/qemu-system-x86_64.exe'
@@ -78,10 +84,11 @@ Windows 安装 QEMU 和配套的 `OVMF_CODE_4M.fd`、`OVMF_VARS_4M.fd` 后，运
 
 ### 原 BIOS 的 CBS/PBS 只读回放
 
-标准构建与公开分发不需要 BIOS。只有此预览模式需要本机 Python 3。解压正式 ZIP 后，在其根目录安装提取依赖，然后双击 `Start-OEM-Forms-Preview.cmd` 选择原版 BIOS：
+标准构建与公开分发不需要 BIOS。只有此预览模式需要本机 Python 3。解压正式 ZIP 后，在其根目录安装提取依赖，再运行预览脚本选择原版 BIOS：
 
 ```powershell
 python -m pip install uefi_firmware==1.17
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Start-Zedk-Preview.ps1 -OemForms
 ```
 
 从源码目录运行时使用：
@@ -122,7 +129,7 @@ SHA-256 e0e2c51da5b47b19809867339d331a341de84e5443b39870c4936ea0cab0454e
 
 ## 验证与预览图
 
-已完成固定源码 RELEASE 构建，Windows 两套 Python 与独立 WSL 各运行 96 项测试（94 项通过、2 项按环境或私有数据条件跳过）。本轮 QEMU 回归覆盖 F9/F10、Shell 输入残留、宽度标记文件、编辑器单键确认、帮助遮罩、根目录预览脚本和会话清理。此前 CBS/PBS 只读回放记录保留；本轮未重跑私有 BIOS 回放。
+已完成固定源码 RELEASE 构建；完整测试运行 98 项，96 项通过，2 项因缺少私有 BIOS和Windows符号链接权限而跳过。本轮 QEMU 回归覆盖控制台混排宽度、行尾换行、底部滚屏、帮助文字完整输出、Shell 输入残留、编辑器单键确认和最终 ZIP 预览。此前 CBS/PBS 只读回放记录保留；本轮未重跑私有 BIOS 回放。
 
 本次源码移植产物仍待实机测试。回放不代表完整 OEM BIOS 启动，也不验证真实变量值或硬件回调。Shell 译文经过结构检查和重点复核，专业说明仍可继续校订。详细环境、日志结果和限制见 [验证记录](docs/VALIDATION.md)。
 

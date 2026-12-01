@@ -30,7 +30,7 @@ GLOBAL_REMOVE_IF_UNREFERENCED EFI_COMPONENT_NAME2_PROTOCOL gUsbSerialComponentNa
 // Driver name string table
 //
 GLOBAL_REMOVE_IF_UNREFERENCED EFI_UNICODE_STRING_TABLE mUsbSerialDriverNameTable[] = {
-  { "eng;en", L"FTDI-232 USB Serial Driver" },
+  { "eng;en", L"FTDI-232 USB 串口驱动" },
   { NULL , NULL }
 };
 

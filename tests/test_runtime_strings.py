@@ -9,10 +9,36 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 
 from runtime_strings import c_string, load_source_translations, load_translations, write_header
-from uefi_text import console_text
+from runtime_strings import hii_text
 
 
 class RuntimeStringTests(unittest.TestCase):
+    def test_hii_dictionary_removes_console_width_controls(self):
+        self.assertEqual(hii_text("\ufff1菜单\ufff0"), "菜单")
+        rows = [(1, "Source", "\ufff1菜单\ufff0")]
+        native_pairs = [("Native", "\ufff1设备\ufff0")]
+        scoped_pairs = [("12345678-1234-5678-9abc-123456789abc", "Scoped", "\ufff1启动\ufff0")]
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory) / "runtime_strings.h"
+            write_header(rows, output, [("Native", "\ufff1设备\ufff0")], native_pairs, scoped_pairs)
+            header = output.read_text(encoding="ascii")
+        self.assertNotIn("\\xfff0", header)
+        self.assertNotIn("\\xfff1", header)
+        self.assertIn(c_string("菜单"), header)
+        self.assertIn(c_string("设备"), header)
+        self.assertIn(c_string("启动"), header)
+
+    def test_width_controls_only_translation_is_treated_as_empty(self):
+        with tempfile.TemporaryDirectory() as directory:
+            table = Path(directory) / "strings.csv"
+            with table.open("w", encoding="utf-8", newline="") as handle:
+                writer = csv.writer(handle)
+                writer.writerow(["module", "string_id", "source_text", "translation"])
+                writer.writerow(["A", 2, "Menu item", "\ufff1\ufff0"])
+            rows, ambiguous = load_translations([table])
+        self.assertEqual(rows, [])
+        self.assertEqual(ambiguous, [])
+
     def test_global_fallback_uses_all_rows_and_preserves_exact_source(self):
         with tempfile.TemporaryDirectory() as directory:
             table = Path(directory) / "strings.csv"
@@ -34,7 +60,7 @@ class RuntimeStringTests(unittest.TestCase):
                 ])
             rows, _ = load_translations([table])
             source_rows, ambiguous = load_source_translations([table])
-        self.assertIn((8, "Confirm", console_text("确认")), rows)
+        self.assertIn((8, "Confirm", hii_text("确认")), rows)
         self.assertEqual(ambiguous, ["AHCI", "Confirm"])
         mapping = dict(source_rows)
         self.assertNotIn("Confirm", mapping)
@@ -43,9 +69,9 @@ class RuntimeStringTests(unittest.TestCase):
         self.assertNotIn("Standard English", mapping)
         self.assertNotIn("Unchanged", mapping)
         self.assertNotIn("Text", mapping)
-        self.assertEqual(mapping["Text "], console_text("文本 "))
+        self.assertEqual(mapping["Text "], hii_text("文本 "))
         self.assertNotIn("Text\r\nNext", mapping)
-        self.assertEqual(mapping["Text\nNext"], console_text("文本\r\n下一行"))
+        self.assertEqual(mapping["Text\nNext"], hii_text("文本\r\n下一行"))
         self.assertEqual(sum(source == "Text " for source, _ in source_rows), 1)
 
     def test_source_newlines_fold_without_hiding_translation_conflicts(self):
@@ -67,24 +93,24 @@ class RuntimeStringTests(unittest.TestCase):
             rows, id_ambiguous = load_translations([table])
             source_rows, ambiguous = load_source_translations([table])
         self.assertFalse(id_ambiguous)
-        self.assertIn((3, "Line\r\nNext", console_text("第一行\n下一行")), rows)
-        self.assertIn((4, "Line\rNext", console_text("第一行\n下一行")), rows)
+        self.assertIn((3, "Line\r\nNext", hii_text("第一行\n下一行")), rows)
+        self.assertIn((4, "Line\rNext", hii_text("第一行\n下一行")), rows)
         self.assertEqual(ambiguous, ["Warning\nDetail"])
         mapping = dict(source_rows)
-        self.assertEqual(mapping["Line\nNext"], console_text("第一行\n下一行"))
-        self.assertEqual(mapping["Line\nNext "], console_text("另一项"))
-        self.assertEqual(mapping["line\nNext"], console_text("小写项"))
+        self.assertEqual(mapping["Line\nNext"], hii_text("第一行\n下一行"))
+        self.assertEqual(mapping["Line\nNext "], hii_text("另一项"))
+        self.assertEqual(mapping["line\nNext"], hii_text("小写项"))
         self.assertNotIn("Warning\nDetail", mapping)
         self.assertNotIn("Keep\nSame", mapping)
         self.assertEqual(sum(source == "Line\nNext" for source, _ in source_rows), 1)
 
     def test_source_index_folds_newlines_for_order_and_buffer_size(self):
-        rows = [(1, "A\v", console_text("甲")),
-                (2, "A\r\nZ", console_text("乙")),
-                (3, "B\nZ\nQ", console_text("丙"))]
-        source_rows = [("A\v", console_text("甲")),
-                       ("A\nZ", console_text("乙")),
-                       ("B\nZ\nQ", console_text("丙"))]
+        rows = [(1, "A\v", hii_text("甲")),
+                (2, "A\r\nZ", hii_text("乙")),
+                (3, "B\nZ\nQ", hii_text("丙"))]
+        source_rows = [("A\v", hii_text("甲")),
+                       ("A\nZ", hii_text("乙")),
+                       ("B\nZ\nQ", hii_text("丙"))]
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory) / "runtime_strings.h"
             write_header(rows, output, source_rows)
@@ -96,12 +122,12 @@ class RuntimeStringTests(unittest.TestCase):
         self.assertIn(c_string("A\r\nZ"), header)
 
     def test_global_index_uses_utf16_order_and_exact_translations(self):
-        source_rows = [("\ue000", console_text("甲")),
-                       ("\U00010000", console_text("乙")),
-                       ("Menu", console_text("菜单"))]
-        rows = [(1, "Menu", console_text("菜单")),
-                (2, "\ue000", console_text("甲")),
-                (3, "\U00010000", console_text("乙"))]
+        source_rows = [("\ue000", hii_text("甲")),
+                       ("\U00010000", hii_text("乙")),
+                       ("Menu", hii_text("菜单"))]
+        rows = [(1, "Menu", hii_text("菜单")),
+                (2, "\ue000", hii_text("甲")),
+                (3, "\U00010000", hii_text("乙"))]
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory) / "runtime_strings.h"
             write_header(rows, output, source_rows)
@@ -110,11 +136,11 @@ class RuntimeStringTests(unittest.TestCase):
         self.assertEqual([int(value) for value in re.findall(r"\d+", index_body)], [0, 2, 1])
         self.assertIn("#define RUNTIME_SOURCE_COUNT 3", header)
         self.assertIn("#define RUNTIME_SOURCE_BYTES 10", header)
-        self.assertIn("#define RUNTIME_TRANSLATION_BYTES 10", header)
+        self.assertIn("#define RUNTIME_TRANSLATION_BYTES 6", header)
         self.assertEqual(c_string("\U00010000"), r'L"\xd800\xdc00"')
 
     def test_legacy_writer_does_not_infer_fallback_from_filtered_rows(self):
-        rows = [(2, "Confirm", console_text("确认"))]
+        rows = [(2, "Confirm", hii_text("确认"))]
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory) / "runtime_strings.h"
             write_header(rows, output)
@@ -123,15 +149,15 @@ class RuntimeStringTests(unittest.TestCase):
         self.assertIn("#define RUNTIME_SOURCE_COUNT 0", header)
 
     def test_header_rejects_bad_global_fallbacks(self):
-        rows = [(2, "Text", console_text("文本")),
-                (3, "English", console_text("英语"))]
+        rows = [(2, "Text", hii_text("文本")),
+                (3, "English", hii_text("英语"))]
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory) / "runtime_strings.h"
             for source_rows in [
-                    [("Unknown", console_text("未知"))],
-                    [("Text", console_text("错误"))],
-                    [("Text", console_text("文本"))] * 2,
-                    [("English", console_text("英语"))]]:
+                    [("Unknown", hii_text("未知"))],
+                    [("Text", hii_text("错误"))],
+                    [("Text", hii_text("文本"))] * 2,
+                    [("English", hii_text("英语"))]]:
                 with self.subTest(source_rows=source_rows), self.assertRaises(ValueError):
                     write_header(rows, output, source_rows)
 
@@ -156,7 +182,7 @@ class RuntimeStringTests(unittest.TestCase):
             write_header(rows, output, source_rows, [("Generic Label", "通用菜单")])
             header = output.read_text(encoding="ascii")
         mapping = dict(source_rows)
-        self.assertEqual(mapping["Generic Label"], console_text("通用菜单"))
+        self.assertEqual(mapping["Generic Label"], hii_text("通用菜单"))
         self.assertNotIn("Conflict", mapping)
         self.assertNotIn("Unchanged Token", mapping)
         self.assertIn("Conflict", ambiguous)
@@ -184,17 +210,17 @@ class RuntimeStringTests(unittest.TestCase):
                 ])
             rows, ambiguous = load_translations([table])
         self.assertEqual(ambiguous, [(2, "Confirm")])
-        self.assertIn((3, "Confirm", console_text("确认")), rows)
-        self.assertIn((4, "Text ", console_text("文本 ")), rows)
-        self.assertIn((5, "Text\r\nNext", console_text("文本\r\n下一行")), rows)
+        self.assertIn((3, "Confirm", hii_text("确认")), rows)
+        self.assertIn((4, "Text ", hii_text("文本 ")), rows)
+        self.assertIn((5, "Text\r\nNext", hii_text("文本\r\n下一行")), rows)
 
     def test_device_list_mappings_and_header(self):
         rows, ambiguous = load_translations(sorted((ROOT / "i18n/oem").glob("*.csv")))
         mapping = {(string_id, source): translation for string_id, source, translation in rows}
         self.assertIn((1, "English"), ambiguous)
-        self.assertEqual(mapping[2, "RAM Disk Configuration"], console_text("RAM 磁盘配置"))
+        self.assertEqual(mapping[2, "RAM Disk Configuration"], hii_text("RAM 磁盘配置"))
         self.assertEqual(mapping[3, "Press <Enter> to add/remove RAM disks."],
-                         console_text("按 <Enter> 添加或移除 RAM 磁盘。"))
+                         hii_text("按 <Enter> 添加或移除 RAM 磁盘。"))
         self.assertNotIn((2, "RAM Disk Configuration "), mapping)
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory) / "runtime_strings.h"
@@ -209,10 +235,10 @@ class RuntimeStringTests(unittest.TestCase):
         rows, _ = load_translations(tables)
         source_rows, ambiguous = load_source_translations(tables)
         mapping = dict(source_rows)
-        self.assertEqual(mapping["RAM Disk Configuration"], console_text("RAM 磁盘配置"))
+        self.assertEqual(mapping["RAM Disk Configuration"], hii_text("RAM 磁盘配置"))
         self.assertEqual(mapping["Press <Enter> to add/remove RAM disks."],
-                         console_text("按 <Enter> 添加或移除 RAM 磁盘。"))
-        self.assertEqual(mapping["AMD CBS Setup Page"], console_text("AMD CBS 设置页"))
+                         hii_text("按 <Enter> 添加或移除 RAM 磁盘。"))
+        self.assertEqual(mapping["AMD CBS Setup Page"], hii_text("AMD CBS 设置页"))
         self.assertNotIn("English", mapping)
         self.assertNotIn("Standard English", mapping)
         self.assertIn("English", ambiguous)

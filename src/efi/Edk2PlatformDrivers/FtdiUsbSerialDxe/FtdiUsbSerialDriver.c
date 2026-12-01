@@ -1980,14 +1980,14 @@ UsbSerialDriverBindingStart (
     "eng",
     gUsbSerialComponentName.SupportedLanguages,
     &UsbSerialDevice->ControllerNameTable,
-    L"FTDI USB Serial Adapter",
+    L"FTDI USB 串口适配器",
     TRUE
     );
   AddUnicodeString2 (
     "en",
     gUsbSerialComponentName2.SupportedLanguages,
     &UsbSerialDevice->ControllerNameTable,
-    L"FTDI USB Serial Adapter",
+    L"FTDI USB 串口适配器",
     FALSE
     );
 
