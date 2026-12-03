@@ -12,4 +12,3 @@
 *.efi binary
 *.hex.gz binary
 src/suite/*-warning.txt binary
-src/suite/readme-zedk.txt binary
