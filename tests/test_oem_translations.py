@@ -47,3 +47,9 @@ class OemTranslationTests(unittest.TestCase):
         self.assertTrue(rows)
         for row in rows:
             self.assertIn("仅在 PcdOcDisable=FALSE 时适用", row["translation"])
+
+    def test_pbs_retimer_labels_use_hardware_terminology(self):
+        labels = {row["source_text"]: row["translation"] for row in self.rows
+                  if row.get("module") == "AmdPbsSetupDxe"}
+        self.assertEqual(labels["Re-timer"], "重定时器")
+        self.assertEqual(labels["Re-timer1"], "重定时器1")

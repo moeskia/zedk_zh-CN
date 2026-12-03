@@ -1,4 +1,4 @@
-﻿module,source_package,target_package,string_id,source_text,translation,note
+module,source_package,target_package,string_id,source_text,translation,note
 CbsSetupDxeRMB,0x9210,0x9210,841,No help string,无帮助说明,
 CbsSetupDxeRMB,0x9210,0x9210,842,HID2 Spi Speed6 N,HID2 SPI 速度 6 N,
 CbsSetupDxeRMB,0x9210,0x9210,843,Spi Speed6 = 200Mhz/HID2 Spi Speed6 N,SPI 速度 6 = 200 MHz / HID2 SPI 速度 6 N,
@@ -7,7 +7,7 @@ CbsSetupDxeRMB,0x9210,0x9210,845,Spi Speed7 = 200Mhz/HID2 Spi Speed7 N,SPI 速�
 CbsSetupDxeRMB,0x9210,0x9210,846,System Configuration,系统配置,
 CbsSetupDxeRMB,0x9210,0x9210,847,"Warning: Select System Configuration may cause the system to hang, as some System Configuration may not be supported by your OPN.
 ","警告：选择系统配置可能导致系统挂起，因为某些系统配置可能不受当前 OPN 支持。
-",
+这是处理器或主板相关的固件参数，适用范围由平台实现决定；不确定时保持自动或默认值。",
 CbsSetupDxeRMB,0x9210,0x9210,848,15W,15W,
 CbsSetupDxeRMB,0x9210,0x9210,849,28W,28W,
 CbsSetupDxeRMB,0x9210,0x9210,850,30W,30W,
@@ -19,8 +19,7 @@ CbsSetupDxeRMB,0x9210,0x9210,855,Sustained Power Limit,持续功耗限制,
 CbsSetupDxeRMB,0x9210,0x9210,856,Sustained Power Limit,持续功耗限制,
 CbsSetupDxeRMB,0x9210,0x9210,857,PPT Control,PPT 控制,
 CbsSetupDxeRMB,0x9210,0x9210,858,"Auto = Use the default PPT Limits
-Manual = User can set customized PPT Limits","自动：使用默认 PPT 限制。
-手动：用户可设置自定义 PPT 限制。",
+Manual = User can set customized PPT Limits",自动使用平台默认 PPT 限制；手动可指定值。手动提高限制可能增加持续功耗与温度，不确定时使用自动。,
 CbsSetupDxeRMB,0x9210,0x9210,859,Fast PPT Limit,快速 PPT 限制,
 CbsSetupDxeRMB,0x9210,0x9210,860,Fast PPT Limit [mW],快速 PPT 限制 [mW],
 CbsSetupDxeRMB,0x9210,0x9210,861,Slow PPT Limit,慢速 PPT 限制,
@@ -29,34 +28,28 @@ CbsSetupDxeRMB,0x9210,0x9210,863,Slow PPT Time Constant,慢速 PPT 时间常数,
 CbsSetupDxeRMB,0x9210,0x9210,864,Slow PPT Time Constant [seconds],慢速 PPT 时间常数 [秒],
 CbsSetupDxeRMB,0x9210,0x9210,865,STAPM Control,STAPM 控制,
 CbsSetupDxeRMB,0x9210,0x9210,866,"Auto = Use the default STAPM settings
-Manual = User can set customized STAPM settings","自动：使用默认 STAPM 设置。
-手动：用户可设置自定义 STAPM 设置。",
+Manual = User can set customized STAPM settings",自动使用平台默认 STAPM（皮肤温度感知功耗管理）策略；手动可覆盖参数。手动值影响温控/功耗策略，普通使用保持自动。,
 CbsSetupDxeRMB,0x9210,0x9210,867,System Temperature Tracking,系统温度跟踪,
 CbsSetupDxeRMB,0x9210,0x9210,868,"0 = System Temperature Tracking disabled
-1 = System Temperature Tracking enabled","0 = 禁用系统温度跟踪
-1 = 启用系统温度跟踪",
+1 = System Temperature Tracking enabled",控制是否启用系统温度跟踪。此功能参与平台热管理；关闭后策略可能不再依据系统温度变化，通常保持默认。,
 CbsSetupDxeRMB,0x9210,0x9210,869,STAPM Boost Override,STAPM Boost 覆盖,
 CbsSetupDxeRMB,0x9210,0x9210,870,"1 = use value in STAPM_BOOST
-0 = use SMU FW default","1 = 使用 STAPM_BOOST 的值
-0 = 使用 SMU 固件默认值",
+0 = use SMU FW default",选择 STAPM Boost 采用的数值来源：1 使用本表设置值，0 使用 SMU 固件默认值。无平台调校要求时保持默认。,
 CbsSetupDxeRMB,0x9210,0x9210,871,STAPM Boost,STAPM 加速,
 CbsSetupDxeRMB,0x9210,0x9210,872,"0 = STAPM Boost Disabled
-1 = STAPM Boost Enabled","0 = 禁用 STAPM Boost
-1 = 启用 STAPM Boost",
+1 = STAPM Boost Enabled",启用或禁用 STAPM Boost 功能。此设置会改变平台功耗管理策略；不确定时保持默认。,
 CbsSetupDxeRMB,0x9210,0x9210,873,Tskin Time Constant,Tskin 时间常数,
 CbsSetupDxeRMB,0x9210,0x9210,874,Tskin time constant [seconds],Tskin 时间常数 [秒],
 CbsSetupDxeRMB,0x9210,0x9210,875,Thermal Control,热管理控制,
 CbsSetupDxeRMB,0x9210,0x9210,876,"Auto = Use the default TctlMax
-Manual = User can set customized TctlMax","自动：使用默认 TctlMax。
-手动：用户可设置自定义 TctlMax。",
+Manual = User can set customized TctlMax",自动使用平台默认最高温度；手动可指定 TctlMax。该值影响处理器热管理阈值，降低会更早限制性能，普通使用保持自动。,
 CbsSetupDxeRMB,0x9210,0x9210,877,TjMax,TjMax,
-CbsSetupDxeRMB,0x9210,0x9210,878,Maximum operating temperature ['C] (IRM limit will be enforced),最高工作温度 [°C]（将强制执行 IRM 限制）,
+CbsSetupDxeRMB,0x9210,0x9210,878,Maximum operating temperature ['C] (IRM limit will be enforced),设置最高工作温度上限（°C），固件会强制执行 IRM 限制。仅按设备厂商规格设置；降低上限可能使处理器更早降频。,
 CbsSetupDxeRMB,0x9210,0x9210,879,TDC Control,TDC 控制,
 CbsSetupDxeRMB,0x9210,0x9210,880,"Auto = Use the default TDC limits
-Manual = User can set customized TDC limits","自动：使用默认 TDC 限制。
-手动：用户可设置自定义 TDC 限制。",
+Manual = User can set customized TDC limits",自动使用平台默认 TDC 电流限制；手动可指定值。手动提高限制可能增加供电负荷与温度，普通使用保持自动。,
 CbsSetupDxeRMB,0x9210,0x9210,881,TDC_VDDCR_VDD,TDC_VDDCR_VDD,
-CbsSetupDxeRMB,0x9210,0x9210,882,VDDCR_VDD TDC Limit [mA] (IRM limit will be enforced),VDDCR_VDD TDC 限制 [mA]（将强制执行 IRM 限制）,
+CbsSetupDxeRMB,0x9210,0x9210,882,VDDCR_VDD TDC Limit [mA] (IRM limit will be enforced),设置 VDDCR_VDD 热约束电流（TDC）上限。手动提高会放宽热约束并可能增加功耗/温度；保持自动，除非按平台规格调校。,
 CbsSetupDxeRMB,0x9210,0x9210,883,TDC_VDDCR_SOC,TDC_VDDCR_SOC,
 CbsSetupDxeRMB,0x9210,0x9210,884,VDDCR_SOC TDC Limit [mA],VDDCR_SOC TDC 限制 [mA],
 CbsSetupDxeRMB,0x9210,0x9210,885,TDC_VDDCR_GFX,TDC_VDDCR_GFX,
@@ -65,36 +58,32 @@ CbsSetupDxeRMB,0x9210,0x9210,887,TDC_VDDCR_CVIP,TDC_VDDCR_CVIP,
 CbsSetupDxeRMB,0x9210,0x9210,888,VDDCR_CVIP TDC Limit [mA],VDDCR_CVIP TDC 限制 [mA],
 CbsSetupDxeRMB,0x9210,0x9210,889,EDC Control,EDC 控制,
 CbsSetupDxeRMB,0x9210,0x9210,890,"Auto = Use the default EDC limits
-Manual = User can set customized EDC limits","自动：使用默认 EDC 限制。
-手动：用户可设置自定义 EDC 限制。",
+Manual = User can set customized EDC limits",自动使用平台默认 EDC 电流限制；手动可指定值。手动提高限制可能增加瞬时供电负荷与温度，普通使用保持自动。,
 CbsSetupDxeRMB,0x9210,0x9210,891,EDC_VDDCR_VDD,EDC_VDDCR_VDD,
-CbsSetupDxeRMB,0x9210,0x9210,892,VDDCR_VDD EDC Limit [mA]  (IRM limit will be enforced),VDDCR_VDD EDC 限制 [mA]（将强制执行 IRM 限制）,
+CbsSetupDxeRMB,0x9210,0x9210,892,VDDCR_VDD EDC Limit [mA]  (IRM limit will be enforced),设置 VDDCR_VDD 电气约束电流（EDC）上限。手动提高会放宽瞬时电流约束，可能增加供电负荷；普通使用保持自动。,
 CbsSetupDxeRMB,0x9210,0x9210,893,EDC_VDDCR_SOC,EDC_VDDCR_SOC,
-CbsSetupDxeRMB,0x9210,0x9210,894,VDDCR_SOC EDC Limit [mA  (IRM limit will be enforced),VDDCR_SOC EDC 限制 [mA]（将强制执行 IRM 限制）,
+CbsSetupDxeRMB,0x9210,0x9210,894,VDDCR_SOC EDC Limit [mA  (IRM limit will be enforced),设置 VDDCR_SOC 电气约束电流（EDC）上限。手动提高会放宽 SoC 瞬时电流约束；请遵循平台规格，普通使用保持默认。,
 CbsSetupDxeRMB,0x9210,0x9210,895,EDC_VDDCR_GFX,EDC_VDDCR_GFX,
-CbsSetupDxeRMB,0x9210,0x9210,896,VDDCR_GFX EDC Limit [mA (IRM limit will be enforced),VDDCR_GFX EDC 限制 [mA]（将强制执行 IRM 限制）,
+CbsSetupDxeRMB,0x9210,0x9210,896,VDDCR_GFX EDC Limit [mA (IRM limit will be enforced),设置 VDDCR_GFX 电气约束电流（EDC）上限。手动提高可能增加图形核心供电负荷；请遵循平台规格，普通使用保持默认。,
 CbsSetupDxeRMB,0x9210,0x9210,897,PSI3 Control,PSI3 控制,
 CbsSetupDxeRMB,0x9210,0x9210,898,"Auto = Use the default PSI3 limits
-Manual = User can set customized PSI3 limits","自动：使用默认 PSI3 限制。
-手动：用户可设置自定义 PSI3 限制。",
+Manual = User can set customized PSI3 limits",自动使用平台默认 PSI3 限制；手动可指定值。此项属于电源管理配置，普通使用保持自动。,
 CbsSetupDxeRMB,0x9210,0x9210,899,PSI3_VDDCR_VDD,PSI3_VDDCR_VDD,
-CbsSetupDxeRMB,0x9210,0x9210,900,VDDCR_VDD PSI3 Limit [mA] (IRM limit will be enforced),VDDCR_VDD PSI3 限制 [mA]（将强制执行 IRM 限制）,
+CbsSetupDxeRMB,0x9210,0x9210,900,VDDCR_VDD PSI3 Limit [mA] (IRM limit will be enforced),设置 VDDCR_VDD 的 PSI3 电流限制。该参数参与供电策略；单位和平台范围按固件配置，普通使用保持默认。,
 CbsSetupDxeRMB,0x9210,0x9210,901,PSI3_VDDCR_GFX,PSI3_VDDCR_GFX,
-CbsSetupDxeRMB,0x9210,0x9210,902,VDDCR_GFX PSI3 Limit [mA] (IRM limit will be enforced),VDDCR_GFX PSI3 限制 [mA]（将强制执行 IRM 限制）,
+CbsSetupDxeRMB,0x9210,0x9210,902,VDDCR_GFX PSI3 Limit [mA] (IRM limit will be enforced),设置 VDDCR_GFX 的 PSI3 电流限制。该参数参与供电策略；单位和平台范围按固件配置，普通使用保持默认。,
 CbsSetupDxeRMB,0x9210,0x9210,903,PROCHOT Control,PROCHOT 控制,
 CbsSetupDxeRMB,0x9210,0x9210,904,"Auto = Use the default PROCHOT deassertion ramp time
-Manual = User can set customized PROCHOT deassertion ramp time","自动：使用默认 PROCHOT 解除斜率时间。
-手动：用户可设置自定义 PROCHOT 解除斜率时间。",
+Manual = User can set customized PROCHOT deassertion ramp time",自动使用平台默认 PROCHOT 解除斜率；手动可指定时长。修改影响热/功耗限制解除后的恢复速度，普通使用保持自动。,
 CbsSetupDxeRMB,0x9210,0x9210,905,PROCHOT Deassertion Ramp Time,PROCHOT 解除斜率时间,
-CbsSetupDxeRMB,0x9210,0x9210,906,PROCHOT deassertion ramp time [ms] (IRM limit will be enforced),PROCHOT 解除斜率时间 [ms]（将强制执行 IRM 限制）,
+CbsSetupDxeRMB,0x9210,0x9210,906,PROCHOT deassertion ramp time [ms] (IRM limit will be enforced),设置 PROCHOT 解除斜率时间（ms）。修改影响限制解除后的恢复过程；仅按平台规格调校，普通使用保持默认。,
 CbsSetupDxeRMB,0x9210,0x9210,907,STT Control,STT 控制,
 CbsSetupDxeRMB,0x9210,0x9210,908,"Auto = Use the default STT controller settings
-Manual = User can set customized STT controller settings","自动：使用默认 STT 控制器设置。
-手动：用户可设置自定义 STT 控制器设置。",
+Manual = User can set customized STT controller settings",自动使用平台默认 STT 控制器；手动可覆盖。此控制器参与温度/功耗调节，普通使用保持自动。,
 CbsSetupDxeRMB,0x9210,0x9210,909,STT_PCB_SENSOR_COUNT,STT_PCB_SENSOR_COUNT,
 CbsSetupDxeRMB,0x9210,0x9210,910,No help string,无帮助说明,
 CbsSetupDxeRMB,0x9210,0x9210,911,STT_MIN_POWER_LIMIT,STT_MIN_POWER_LIMIT,
-CbsSetupDxeRMB,0x9210,0x9210,912,Specifies the minimum sustained power that the APU power is allowed to reduce to in mWatts.,指定允许 APU 功耗降低到的最低持续功耗（mW）。,
+CbsSetupDxeRMB,0x9210,0x9210,912,Specifies the minimum sustained power that the APU power is allowed to reduce to in mWatts.,设置 APU 可降低到的最低持续功耗（mW）。提高下限会限制功耗下降空间，可能影响温度与续航；不确定时保持默认。,
 CbsSetupDxeRMB,0x9210,0x9210,913,STT_M1,STT_M1,
 CbsSetupDxeRMB,0x9210,0x9210,914,Signed Q6.10 encoding,有符号 Q6.10 编码,
 CbsSetupDxeRMB,0x9210,0x9210,915,STT_M2,STT_M2,
@@ -125,20 +114,17 @@ CbsSetupDxeRMB,0x9210,0x9210,939,STT_ERROR_RATE_COEFF,STT_ERROR_RATE_COEFF,
 CbsSetupDxeRMB,0x9210,0x9210,940,No help string,无帮助说明,
 CbsSetupDxeRMB,0x9210,0x9210,941,Fan Control,风扇控制,
 CbsSetupDxeRMB,0x9210,0x9210,942,"Auto = Use the default fan controller settings
-Manual = User can set customized fan controller settings","自动：使用默认风扇控制器设置。
-手动：用户可设置自定义风扇控制器设置。",
+Manual = User can set customized fan controller settings",自动使用平台默认风扇控制器；手动可自定义。自定义会改变风扇响应与噪声，普通使用保持自动。,
 CbsSetupDxeRMB,0x9210,0x9210,943,Force PWM Control,强制 PWM 控制,
 CbsSetupDxeRMB,0x9210,0x9210,944,"Unforce = Do not force the fan PWM
-Force = Force the fan PWM to the use specified value","取消强制：不强制风扇 PWM。
-强制：强制风扇 PWM 使用指定值。",
+Force = Force the fan PWM to the use specified value",取消强制时由默认风扇策略控制；强制时使用指定 PWM。强制值不合适可能影响散热或噪声，普通使用取消强制。,
 CbsSetupDxeRMB,0x9210,0x9210,945,Force,强制,
 CbsSetupDxeRMB,0x9210,0x9210,946,Unforce,取消强制,
 CbsSetupDxeRMB,0x9210,0x9210,947,Force PWM,强制 PWM,
 CbsSetupDxeRMB,0x9210,0x9210,948,Specify the PWM to force the fan to [0-100],指定要强制使用的风扇 PWM 值 [0–100],
 CbsSetupDxeRMB,0x9210,0x9210,949,Fan Table Control,风扇表控制,
 CbsSetupDxeRMB,0x9210,0x9210,950,"Auto = Use the default fan table
-Manual = User can set customized fan table","自动：使用默认风扇表。
-手动：用户可设置自定义风扇表。",
+Manual = User can set customized fan table",自动使用平台默认风扇温度/转速曲线；手动可自定义。曲线会影响散热和噪声，应使用设备厂商校准值。,
 CbsSetupDxeRMB,0x9210,0x9210,951,Low Temperature,低温,
 CbsSetupDxeRMB,0x9210,0x9210,952,Low Temperature ['C],低温 [°C],
 CbsSetupDxeRMB,0x9210,0x9210,953,Medium Temperature,中温,
@@ -165,19 +151,18 @@ CbsSetupDxeRMB,0x9210,0x9210,970,"0 => Negative
 1 ⇒ 正",
 CbsSetupDxeRMB,0x9210,0x9210,971,VDDP Voltage Control,VDDP 电压控制,
 CbsSetupDxeRMB,0x9210,0x9210,972,"Auto = Use default VDDP voltage
-Manual = User can set custom VDDP voltage","自动：使用默认 VDDP 电压。
-手动：用户可设置自定义 VDDP 电压。",
+Manual = User can set custom VDDP voltage",自动使用平台默认 VDDP 电压；手动可覆盖。仅按内存/平台规格调整，错误电压可能造成不稳定，普通使用保持自动。,
 CbsSetupDxeRMB,0x9210,0x9210,973,VDDP Voltage,VDDP 电压,
-CbsSetupDxeRMB,0x9210,0x9210,974,Specify the target VDDP voltage [mV],指定目标 VDDP 电压 [mV],
+CbsSetupDxeRMB,0x9210,0x9210,974,Specify the target VDDP voltage [mV],设置目标 VDDP 电压（mV）。该电压关联内存 PHY；超出平台规格可能造成内存不稳定，普通使用保持默认。,
 CbsSetupDxeRMB,0x9210,0x9210,975,VDDM Voltage Control,VDDM 电压控制,
 CbsSetupDxeRMB,0x9210,0x9210,976,"Auto = Use default VDDM voltage
-Manual = User can set custom VDDM voltage","自动：使用默认 VDDM 电压。
-手动：用户可设置自定义 VDDM 电压。",
+Manual = User can set custom VDDM voltage",自动使用平台默认 VDDM 电压；手动可覆盖。该项依内存平台设计而定，非必要保持自动。,
 CbsSetupDxeRMB,0x9210,0x9210,977,VDDM Voltage,VDDM 电压,
-CbsSetupDxeRMB,0x9210,0x9210,978,Specify the target VDDM voltage [mV],指定目标 VDDM 电压 [mV],
+CbsSetupDxeRMB,0x9210,0x9210,978,Specify the target VDDM voltage [mV],设置目标 VDDM 电压（mV）。电压须符合内存与平台规格；错误设置可能导致不稳定，普通使用保持默认。,
 CbsSetupDxeRMB,0x9210,0x9210,979,SmartShift Control,SmartShift 控制,
 CbsSetupDxeRMB,0x9210,0x9210,980,Zstates (Z9 and Z10),Z 状态（Z9 和 Z10）,
-CbsSetupDxeRMB,0x9210,0x9210,981,Enable = Enable the feature : Disable = Disable the feature,启用：启用该功能；禁用：禁用该功能。,
+CbsSetupDxeRMB,0x9210,0x9210,981,Enable = Enable the feature : Disable = Disable the feature,"启用：启用该功能；禁用：禁用该功能。
+这是处理器或主板相关的固件参数，适用范围由平台实现决定；不确定时保持自动或默认值。",
 CbsSetupDxeRMB,0x9210,0x9210,982,SmartShift Control,SmartShift 控制,
 CbsSetupDxeRMB,0x9210,0x9210,983,No help string,无帮助说明,
 CbsSetupDxeRMB,0x9210,0x9210,984,SmartShift Enable,启用 SmartShift,
@@ -195,20 +180,15 @@ Disable : Disable RMPC function
 Auto : Keep default behavior
 
 This option is for test purpose only,
-NOT FOR PRODUCTION!!!","控制 RPMC 的使用。
-启用：启用 RPMC 功能。
-禁用：禁用 RPMC 功能。
-自动：保持默认行为。
-
-此选项仅用于测试，
-不得用于生产环境！",
+NOT FOR PRODUCTION!!!",仅用于测试的 RPMC 功能开关；源固件明确标注不得用于生产环境。普通用户不要更改，保持自动。,
 CbsSetupDxeRMB,0x9210,0x9210,994,Firmware Anti-rollback (FAR),固件防回滚（FAR）,
 CbsSetupDxeRMB,0x9210,0x9210,995,ABL Console Out Control,ABL 控制台输出控制,
 CbsSetupDxeRMB,0x9210,0x9210,996,"Enable : Enable ConsoleOut Function for ABL
 Disable : Disable ConsoleOut Function for ABL
 Auto : Keep default behavior","启用：启用 ABL 的 ConsoleOut 功能。
 禁用：禁用 ABL 的 ConsoleOut 功能。
-自动：保持默认行为。",
+自动：保持默认行为。
+这是处理器或主板相关的固件参数，适用范围由平台实现决定；不确定时保持自动或默认值。",
 CbsSetupDxeRMB,0x9210,0x9210,997,ABL Console Out Serial Port,ABL 控制台输出串口,
 CbsSetupDxeRMB,0x9210,0x9210,998,Specifies the type of console output serial port.,指定控制台输出串口的类型。,
 CbsSetupDxeRMB,0x9210,0x9210,999,LPC UART,LPC UART,
@@ -236,7 +216,8 @@ Several major controls are listed below:
 3. 粗略调试消息（例如 Rank 信息）
 4. 阶段完成
 5. 断言消息
-6. 仅固件完成消息",
+6. 仅固件完成消息
+这是处理器或主板相关的固件参数，适用范围由平台实现决定；不确定时保持自动或默认值。",
 CbsSetupDxeRMB,0x9210,0x9210,1011,Maximal debug messages,最大调试消息,
 CbsSetupDxeRMB,0x9210,0x9210,1012,Detailed debug message,详细调试消息,
 CbsSetupDxeRMB,0x9210,0x9210,1013,Coarse debug message,粗略调试消息,
@@ -248,46 +229,33 @@ CbsSetupDxeRMB,0x9210,0x9210,1018,"If set to Disable, AGESA will delete EFI vari
 If set to Enable, AGESA will set EFI variable 'BuiltAsSecuredCorePC' to non-zero value
 If 'BuiltAsSecuredCorePC' set to non-zero, it will identify a device as Secure-core PC
 More detials refer to 'Secured-Core PC Identifier' in MSFT document.
-If set to Auto, ignore, AGESA will do nothing","若设为“禁用”，AGESA 会在检测到 EFI 变量 BuiltAsSecuredCorePC 时将其删除。
-若设为“启用”，AGESA 会将 EFI 变量 BuiltAsSecuredCorePC 设为非零值。
-若 BuiltAsSecuredCorePC 为非零值，系统将识别为安全核心 PC。
-更多详情请参阅 MSFT 文档中的“Secured-Core PC Identifier”。
-若设为“自动”，AGESA 将忽略该项且不执行任何操作。",
+If set to Auto, ignore, AGESA will do nothing",此项设置 EFI 变量 BuiltAsSecuredCorePC，供系统识别设备是否标记为 Secured-core PC。它不等同于开启整套安全功能；普通使用按操作系统/整机厂要求设置。,
 CbsSetupDxeRMB,0x9210,0x9210,1019,Pluton (HSP) Options,Pluton（HSP）选项,
 CbsSetupDxeRMB,0x9210,0x9210,1020,AIM-T Options,AIM-T 选项,
 CbsSetupDxeRMB,0x9210,0x9210,1021,Intrusion Detection,入侵检测,
 CbsSetupDxeRMB,0x9210,0x9210,1022,Mixed DIMM config extended NUMA domain,混合 DIMM 配置扩展 NUMA 域,
-CbsSetupDxeRMB,0x9210,0x9210,1023,Mixed DIMM config extended NUMA domain in SRAT that contain only non-interleaving memory region but no processor.,SRAT 中的混合 DIMM 配置扩展 NUMA 域，该域仅包含非交错内存区域而不包含处理器。,
+CbsSetupDxeRMB,0x9210,0x9210,1023,Mixed DIMM config extended NUMA domain in SRAT that contain only non-interleaving memory region but no processor.,"SRAT 中的混合 DIMM 配置扩展 NUMA 域，该域仅包含非交错内存区域而不包含处理器。
+这是处理器或主板相关的固件参数，适用范围由平台实现决定；不确定时保持自动或默认值。",
 CbsSetupDxeRMB,0x9210,0x9210,1024,FAR enforcement state,FAR 强制状态,
 CbsSetupDxeRMB,0x9210,0x9210,1025,"Enabled = FAR is permanently enforced in the CPU, the system can only boot from BIOS with update to date firmware stack as defined by SPL table. 
-Disabled  = FAR is NOT enforced in the CPU","启用 = FAR 在 CPU 中永久强制执行，系统只能从 BIOS 启动；BIOS 必须包含 SPL 表定义的最新固件栈。
-禁用 = FAR 不在 CPU 中强制执行。",
+Disabled  = FAR is NOT enforced in the CPU",启用会在 CPU 中永久强制固件防回滚（FAR），并要求 BIOS 固件栈不低于 SPL 表要求；旧版 BIOS 可能因此无法启动。仅在设备厂商制定防回滚升级策略时启用。,
 CbsSetupDxeRMB,0x9210,0x9210,1026,SPL value in the CPU fuse,CPU 熔丝中的 SPL 值,
-CbsSetupDxeRMB,0x9210,0x9210,1027,The current SPL value in the CPU fuse which is converted from fuse bitmask,当前 CPU 熔丝中的 SPL 值，由熔丝位掩码转换得到。,
+CbsSetupDxeRMB,0x9210,0x9210,1027,The current SPL value in the CPU fuse which is converted from fuse bitmask,只读显示 CPU 熔丝中的当前 SPL 值。该值反映处理器防回滚版本状态；此处不是普通可调参数。,
 CbsSetupDxeRMB,0x9210,0x9210,1028,SPL value in the SPL table,SPL 表中的 SPL 值,
-CbsSetupDxeRMB,0x9210,0x9210,1029,"if Initial SPL value is set to 0, the SPL fuse in the CPU will be upgraded to the SPL value in the SPL table at next boot.",如果初始 SPL 值为 0，则下次启动时会将 CPU 中的 SPL 熔丝更新为 SPL 表中的 SPL 值。,
+CbsSetupDxeRMB,0x9210,0x9210,1029,"if Initial SPL value is set to 0, the SPL fuse in the CPU will be upgraded to the SPL value in the SPL table at next boot.",若初始 SPL 为 0，下次启动会将 CPU SPL 熔丝更新为 SPL 表中的值。该熔丝更新可能影响后续可启动固件版本；仅按厂商升级流程操作。,
 CbsSetupDxeRMB,0x9210,0x9210,1030,Initial SPL value for FAR,FAR 的初始 SPL 值,
 CbsSetupDxeRMB,0x9210,0x9210,1031,"Initial SPL value is only applicable when FAR switch is enabled.
 
 0 = initial SPL value is not set, SPL fuse will always follow the SPL value in the SPL table.
 
-Not 0 = if FAR has been enforced, BIOS will keep SPL fuse as it is. otherwise,  BIOS will enforce FAR and set SPL fuse to this initial SPL value.","初始 SPL 值仅在启用 FAR 开关时适用。
-
-0 = 未设置初始 SPL 值，SPL 熔丝始终跟随 SPL 表中的 SPL 值。
-
-非 0 = 若 FAR 已强制执行，BIOS 保持 SPL 熔丝不变；否则 BIOS 将强制执行 FAR，并把 SPL 熔丝设为该初始 SPL 值。",
+Not 0 = if FAR has been enforced, BIOS will keep SPL fuse as it is. otherwise,  BIOS will enforce FAR and set SPL fuse to this initial SPL value.",仅在启用 FAR 时适用。非 0 初始值可能写入 CPU 熔丝并影响可启动的 BIOS 版本；这是防回滚配置，普通使用不要更改。,
 CbsSetupDxeRMB,0x9210,0x9210,1032,FAR Switch,FAR 开关,
 CbsSetupDxeRMB,0x9210,0x9210,1033,"Enabled  = if initial SPL value is 0, and FAR is NOT enforced, BIOS will enforce FAR and set SPL fuse to SPL value in the SPL table.
         if initial SPL value is 0, and FAR is enforced, BIOS will update SPL fuse to SPL value in the SPL table.
      if initial SPL value is not 0, and FAR is NOT enforced, BIOS will enforce FAR and set SPL fuse to initial SPL value.
      if initial SPL value is not 0, and FAR is enforced, BIOS will keep SPL fuse as it is.
 
-Disabled = BIOS will NOT change FAR enforcement state and NOT set SPL fuse.","启用 = 若初始 SPL 值为 0 且 FAR 未强制执行，BIOS 将强制执行 FAR，并把 SPL 熔丝设为 SPL 表中的值。
-若初始 SPL 值为 0 且 FAR 已强制执行，BIOS 将把 SPL 熔丝更新为 SPL 表中的值。
-若初始 SPL 值非 0 且 FAR 未强制执行，BIOS 将强制执行 FAR，并把 SPL 熔丝设为初始 SPL 值。
-若初始 SPL 值非 0 且 FAR 已强制执行，BIOS 保持 SPL 熔丝不变。
-
-禁用 = BIOS 不改变 FAR 强制状态，也不设置 SPL 熔丝。",
+Disabled = BIOS will NOT change FAR enforcement state and NOT set SPL fuse.",启用时可能强制 FAR 并更新 CPU SPL 熔丝；此类更改会限制之后可启动的 BIOS 版本。仅由整机厂/管理员按固件发布策略配置。,
 CbsSetupDxeRMB,0x9210,0x9210,1034,Pluton (HSP) X86 Firmware Support,Pluton（HSP）x86 固件支持,
 CbsSetupDxeRMB,0x9210,0x9210,1035,"Enable/Disable X86 firmware HSP related code path, including AGESA HSP module, SBIOS HSP related drivers.
 Auto - Depends on PcdAmdHspCoreEnable build value
@@ -296,18 +264,13 @@ NOTE: This option will NOT put HSP hardware in disable state, to disable HSP har
 // EntryValue[36] = 0: Enable, HSP core is enabled.
 // EntryValue[36] = 1: Disable, HSP core is disabled then PSP will gate the HSP clock, no further PSP to HSP commands. System will boot without HSP.
 
- ","启用或禁用 x86 固件 HSP 相关代码路径，包括 AGESA HSP 模块和 SBIOS HSP 相关驱动。
-自动：取决于 PcdAmdHspCoreEnable 构建值。
-注意：PSP 目录项 0xB 的 BIT36 具有最高优先级。
-注意：此选项不会将 HSP 硬件置于禁用状态；如需禁用 HSP 硬件，需将 PSP 目录项 0xB 的 BIT36 设为 1。
-// EntryValue[36] = 0：启用，HSP 核心已启用。
-// EntryValue[36] = 1：禁用，HSP 核心已禁用，随后 PSP 会关闭 HSP 时钟，不再发送 PSP 到 HSP 的命令。系统将在无 HSP 的情况下启动。
-
-",
+ ",控制 x86 固件的 HSP 代码路径；它本身不会禁用 HSP 硬件，源说明指出需另改 PSP 目录项 BIT36。此为平台安全/固件配置，普通使用保持默认。,
 CbsSetupDxeRMB,0x9210,0x9210,1036,Pluton (HSP) UART,Pluton（HSP）UART,
-CbsSetupDxeRMB,0x9210,0x9210,1037,"HSP Firmware will print debug information to FCH UART, select to enable/disable this function, By default it will be disabled.",HSP 固件会向 FCH UART 输出调试信息；选择以启用或禁用此功能。默认禁用。,
+CbsSetupDxeRMB,0x9210,0x9210,1037,"HSP Firmware will print debug information to FCH UART, select to enable/disable this function, By default it will be disabled.","HSP 固件会向 FCH UART 输出调试信息；选择以启用或禁用此功能。默认禁用。
+这是处理器或主板相关的固件参数，适用范围由平台实现决定；不确定时保持自动或默认值。",
 CbsSetupDxeRMB,0x9210,0x9210,1038,Pluton (HSP) UART Port,Pluton（HSP）UART 端口,
-CbsSetupDxeRMB,0x9210,0x9210,1039,"HSP Firmware will print debug information to FCH UART, select which FCH UART port to use. If auto selected, UART2 will be used",HSP 固件会向 FCH UART 输出调试信息；选择要使用的 FCH UART 端口。若选择自动，将使用 UART2。,
+CbsSetupDxeRMB,0x9210,0x9210,1039,"HSP Firmware will print debug information to FCH UART, select which FCH UART port to use. If auto selected, UART2 will be used","HSP 固件会向 FCH UART 输出调试信息；选择要使用的 FCH UART 端口。若选择自动，将使用 UART2。
+这是处理器或主板相关的固件参数，适用范围由平台实现决定；不确定时保持自动或默认值。",
 CbsSetupDxeRMB,0x9210,0x9210,1040,UART 0,UART 0,
 CbsSetupDxeRMB,0x9210,0x9210,1041,UART 1,UART 1,
 CbsSetupDxeRMB,0x9210,0x9210,1042,UART 2,UART 2,
@@ -324,69 +287,62 @@ CbsSetupDxeRMB,0x9210,0x9210,1052,Pluton (HSP) ACPI Fence Enable,启用 Pluton�
 CbsSetupDxeRMB,0x9210,0x9210,1053,"HSP ACPI fence enable/disable, 0: PCI Fence, 1: ACPI Fence
 This for debug only, no need to set in production.
 If set to Auto, ACPI Fence will be set by default except RMB A0
-","HSP ACPI Fence 启用/禁用；0：PCI Fence；1：ACPI Fence。
-此项仅用于调试，无需在生产环境中设置。
-若设为自动，除 RMB A0 外将默认启用 ACPI Fence。
-",
+",HSP ACPI Fence 仅供调试，源固件明确说明无需在生产环境设置；普通用户保持自动。,
 CbsSetupDxeRMB,0x9210,0x9210,1054,AGESA MPM support,AGESA MPM 支持,
-CbsSetupDxeRMB,0x9210,0x9210,1055,"Only works on the platform which is AIM-T capable, turn off all MPM related feature for both wired KVM and wireless manageability",仅适用于支持 AIM-T 的平台；关闭有线 KVM 和无线可管理性相关的全部 MPM 功能。,
+CbsSetupDxeRMB,0x9210,0x9210,1055,"Only works on the platform which is AIM-T capable, turn off all MPM related feature for both wired KVM and wireless manageability","仅适用于支持 AIM-T 的平台；关闭有线 KVM 和无线可管理性相关的全部 MPM 功能。
+这是处理器或主板相关的固件参数，适用范围由平台实现决定；不确定时保持自动或默认值。",
 CbsSetupDxeRMB,0x9210,0x9210,1056,KVM for Wired Manageability,有线可管理性 KVM,
-CbsSetupDxeRMB,0x9210,0x9210,1057,"Only works on the platform which is AIM-T capable, Switch to turn off Wired KVM",仅适用于支持 AIM-T 的平台；用于关闭有线 KVM。,
+CbsSetupDxeRMB,0x9210,0x9210,1057,"Only works on the platform which is AIM-T capable, Switch to turn off Wired KVM","仅适用于支持 AIM-T 的平台；用于关闭有线 KVM。
+这是处理器或主板相关的固件参数，适用范围由平台实现决定；不确定时保持自动或默认值。",
 CbsSetupDxeRMB,0x9210,0x9210,1058,Wireless Manageability,无线可管理性,
-CbsSetupDxeRMB,0x9210,0x9210,1059,"Only works on the platform which is AIM-T capable, Turn off All WirelessManageability related functions: KVM, TCR, PLDM, ALERT",仅适用于支持 AIM-T 的平台；关闭无线可管理性相关的全部功能：KVM、TCR、PLDM、ALERT。,
+CbsSetupDxeRMB,0x9210,0x9210,1059,"Only works on the platform which is AIM-T capable, Turn off All WirelessManageability related functions: KVM, TCR, PLDM, ALERT","仅适用于支持 AIM-T 的平台；关闭无线可管理性相关的全部功能：KVM、TCR、PLDM、ALERT。
+这是处理器或主板相关的固件参数，适用范围由平台实现决定；不确定时保持自动或默认值。",
 CbsSetupDxeRMB,0x9210,0x9210,1060,KVM for Wireless Manageability,无线可管理性 KVM,
-CbsSetupDxeRMB,0x9210,0x9210,1061,"Only works on the platform which is AIM-T capable , Switch to turn off Wireless KVM",仅适用于支持 AIM-T 的平台；用于关闭无线 KVM。,
+CbsSetupDxeRMB,0x9210,0x9210,1061,"Only works on the platform which is AIM-T capable , Switch to turn off Wireless KVM","仅适用于支持 AIM-T 的平台；用于关闭无线 KVM。
+这是处理器或主板相关的固件参数，适用范围由平台实现决定；不确定时保持自动或默认值。",
 CbsSetupDxeRMB,0x9210,0x9210,1062,MPM attribute control,MPM 属性控制,
-CbsSetupDxeRMB,0x9210,0x9210,1063,Used to control the active behavior of Wireless Manageability and KVM for Wired Manageability options,用于控制无线可管理性和有线可管理性 KVM 选项的活动行为。,
+CbsSetupDxeRMB,0x9210,0x9210,1063,Used to control the active behavior of Wireless Manageability and KVM for Wired Manageability options,"用于控制无线可管理性和有线可管理性 KVM 选项的活动行为。
+这是处理器或主板相关的固件参数，适用范围由平台实现决定；不确定时保持自动或默认值。",
 CbsSetupDxeRMB,0x9210,0x9210,1064,TCR for Wireless Manageability,无线可管理性 TCR,
 CbsSetupDxeRMB,0x9210,0x9210,1065,"Only works on the platform which is AIM-T capable 
 Switch for MPM Text console redirection
 ","仅适用于支持 AIM-T 的平台。
 用于切换 MPM 文本控制台重定向。
-",
+这是处理器或主板相关的固件参数，适用范围由平台实现决定；不确定时保持自动或默认值。",
 CbsSetupDxeRMB,0x9210,0x9210,1066,Intrusion Detection Control,入侵检测控制,
-CbsSetupDxeRMB,0x9210,0x9210,1067,"Intrusion Detection settings should be configured by system administrator only, please input correct password.to show related settings",入侵检测设置只能由系统管理员配置，请输入正确密码以显示相关设置。,
+CbsSetupDxeRMB,0x9210,0x9210,1067,"Intrusion Detection settings should be configured by system administrator only, please input correct password.to show related settings",此页仅供系统管理员配置入侵检测策略。设置会影响检测、记录、TPM 清除或强制关机行为；普通用户不要更改。,
 CbsSetupDxeRMB,0x9210,0x9210,1068,Intrusion Detection Enable,启用入侵检测,
 CbsSetupDxeRMB,0x9210,0x9210,1069,"Control Intrusion detection feature enablement
 
 Enabled=Intrusion detection feature is enabled
-Disabled=Intrusion detection feature is disabled","控制入侵检测功能是否启用。
-
-启用 = 已启用入侵检测功能。
-禁用 = 已禁用入侵检测功能。",
+Disabled=Intrusion detection feature is disabled",启用或禁用机箱/平台入侵检测。启用后可执行本页配置的记录、TPM 处理或关机动作；按组织安全策略设置。,
 CbsSetupDxeRMB,0x9210,0x9210,1070,Log Intrusion Event,记录入侵事件,
 CbsSetupDxeRMB,0x9210,0x9210,1071,"Intrusion event should be logged or not when intrusion is detected
 
 Enabled=System will log intrusion event when intrusion is detected
-Disabled=System will not log intrusion event when intrusion is detected","检测到入侵时是否记录入侵事件。
-
-启用 = 检测到入侵时记录事件。
-禁用 = 检测到入侵时不记录事件。",
+Disabled=System will not log intrusion event when intrusion is detected",控制检测到入侵时是否记录事件。关闭可使该事件不被记录；需按管理员审计要求设置。,
 CbsSetupDxeRMB,0x9210,0x9210,1072,Clear TPM,清除 TPM,
 CbsSetupDxeRMB,0x9210,0x9210,1073,"TPM should be cleared or not when intrusion is detected
 
 Enabled=System will clear TPM when intrusion is detected
-Disabled=System will not clear TPM when intrusion is detected","检测到入侵时是否清除 TPM。
-
-启用 = 检测到入侵时清除 TPM。
-禁用 = 检测到入侵时不清除 TPM。",
+Disabled=System will not clear TPM when intrusion is detected",控制检测到入侵时是否清除 TPM。清除会删除 TPM 中关联密钥，可能使 TPM 保护的登录凭据或数据不可用；启用前确认恢复方式与管理员策略。,
 CbsSetupDxeRMB,0x9210,0x9210,1074,Power Off System,关闭系统电源,
 CbsSetupDxeRMB,0x9210,0x9210,1075,"System will be powered off forcibly or not when intrusion is detected
 
 Enabled=System will be powered off forcibly when intrusion is detected
-Disabled=System will not be powered off forcibly when intrusion is detected","检测到入侵时是否强制关闭系统。
-
-启用 = 检测到入侵时强制关闭系统。
-禁用 = 检测到入侵时不强制关闭系统。",
+Disabled=System will not be powered off forcibly when intrusion is detected",控制检测到入侵时是否强制关机。启用可能在触发时立即中断当前操作；按管理员安全策略设置。,
 CbsSetupDxeRMB,0x9210,0x9210,1076,PROM21 Chipset PCIe Port Configuration Options,PROM21 芯片组 PCIe 端口配置选项,
 CbsSetupDxeRMB,0x9210,0x9210,1077,PROM21 Chipset SATA Configuration Options,PROM21 芯片组 SATA 配置选项,
 CbsSetupDxeRMB,0x9210,0x9210,1078,PROM21 Chipset USB Configuration Options,PROM21 芯片组 USB 配置选项,
 CbsSetupDxeRMB,0x9210,0x9210,1079,PROM21L.1/2/3 USB Port Configuration Options,PROM21L.1/2/3 USB 端口配置选项,
 CbsSetupDxeRMB,0x9210,0x9210,1080,PROM21L.4 USB Port Configuration Options,PROM21L.4 USB 端口配置选项,
-CbsSetupDxeRMB,0x9210,0x9210,1081,Secondary PROM21 Chipset PCIe Port Configuration Options,第二 PROM21 芯片组 PCIe 端口配置选项,
-CbsSetupDxeRMB,0x9210,0x9210,1082,Secondary PROM21 Chipset SATA Configuration Options,第二 PROM21 芯片组 SATA 配置选项,
+CbsSetupDxeRMB,0x9210,0x9210,1081,Secondary PROM21 Chipset PCIe Port Configuration Options,"第二 PROM21 芯片组 PCIe 端口配置选项
+这是处理器或主板相关的固件参数，适用范围由平台实现决定；不确定时保持自动或默认值。",
+CbsSetupDxeRMB,0x9210,0x9210,1082,Secondary PROM21 Chipset SATA Configuration Options,"第二 PROM21 芯片组 SATA 配置选项
+更改会影响 SATA 控制器或端口的枚举与访问；若系统磁盘依赖此控制器，设置不匹配可能无法启动。",
 CbsSetupDxeRMB,0x9210,0x9210,1083,Secondary PROM21 Chipset USB Configuration Options,第二 PROM21 芯片组 USB 配置选项,
-CbsSetupDxeRMB,0x9210,0x9210,1084,Secondary PROM21L.1/2/3 USB Port Configuration Options,第二 PROM21L.1/2/3 USB 端口配置选项,
+CbsSetupDxeRMB,0x9210,0x9210,1084,Secondary PROM21L.1/2/3 USB Port Configuration Options,"第二 PROM21L.1/2/3 USB 端口配置选项
+这是处理器或主板相关的固件参数，适用范围由平台实现决定；不确定时保持自动或默认值。",
 CbsSetupDxeRMB,0x9210,0x9210,1085,Secondary PROM21L.4 USB Port Configuration Options,第二 PROM21L.4 USB 端口配置选项,
 CbsSetupDxeRMB,0x9210,0x9210,1086,PCIe Port 0,PCIe 端口 0,
 CbsSetupDxeRMB,0x9210,0x9210,1087,Enable/Disable Switch Downstream Port 0,启用或禁用交换芯片下行端口 0,
@@ -414,12 +370,10 @@ CbsSetupDxeRMB,0x9210,0x9210,1108,PCIe Port 11,PCIe 端口 11,
 CbsSetupDxeRMB,0x9210,0x9210,1109,Enable/Disable Switch Downstream Port 11,启用或禁用交换芯片下行端口 11,
 CbsSetupDxeRMB,0x9210,0x9210,1110,PCIe Port 12,PCIe 端口 12,
 CbsSetupDxeRMB,0x9210,0x9210,1111,"Enable/Disable Switch Downstream Port 12
-(Note: Disable this port will also disable USB xHCI controller.)","启用或禁用交换芯片下行端口 12
-（注意：禁用此端口也会禁用 USB xHCI 控制器。）",
+(Note: Disable this port will also disable USB xHCI controller.)",启用或禁用交换芯片下行端口 12。禁用会同时关闭 USB xHCI 控制器，使相关 USB 端口不可用。,
 CbsSetupDxeRMB,0x9210,0x9210,1112,PCIe Port 13,PCIe 端口 13,
 CbsSetupDxeRMB,0x9210,0x9210,1113,"Enable/Disable Switch Downstream Port 13
-(Note: Disable this port will also disable SATA AHCI controller.)","启用或禁用交换芯片下行端口 13
-（注意：禁用此端口也会禁用 SATA AHCI 控制器。）",
+(Note: Disable this port will also disable SATA AHCI controller.)",启用或禁用交换芯片下行端口 13。禁用会同时关闭 SATA AHCI 控制器，使相关 SATA 设备不可用。,
 CbsSetupDxeRMB,0x9210,0x9210,1114,SATA Mode,SATA 模式,
 CbsSetupDxeRMB,0x9210,0x9210,1115,SATA Port 0,SATA 端口 0,
 CbsSetupDxeRMB,0x9210,0x9210,1116,AHCI SATA port 0 enable ,启用 AHCI SATA 端口 0,

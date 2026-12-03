@@ -1,4 +1,4 @@
-﻿module,source_package,target_package,string_id,source_text,translation,note
+module,source_package,target_package,string_id,source_text,translation,note
 CbsSetupDxeRMB,0x9210,0x9210,1,English,简体中文,
 CbsSetupDxeRMB,0x9210,0x9210,2,,,
 CbsSetupDxeRMB,0x9210,0x9210,3,AMD CBS,AMD CBS,
@@ -19,12 +19,14 @@ CbsSetupDxeRMB,0x9210,0x9210,17,Performance,性能,
 CbsSetupDxeRMB,0x9210,0x9210,18,Prefetcher settings,预取器设置,
 CbsSetupDxeRMB,0x9210,0x9210,19,Core Watchdog,核心看门狗,
 CbsSetupDxeRMB,0x9210,0x9210,20,RedirectForReturnDis,返回地址重定向控制,
-CbsSetupDxeRMB,0x9210,0x9210,21,"From a workaround for GCC/C000005 issue for XV Core on CZ A0, setting MSRC001_1029 Decode Configuration (DE_CFG) bit 14 [DecfgNoRdrctForReturns] to 1",为解决 GCC/C000005 问题，在 CZ A0 的 XV Core 上设置 MSRC001_1029 解码配置（DE_CFG）第 14 位为 1。,
+CbsSetupDxeRMB,0x9210,0x9210,21,"From a workaround for GCC/C000005 issue for XV Core on CZ A0, setting MSRC001_1029 Decode Configuration (DE_CFG) bit 14 [DecfgNoRdrctForReturns] to 1","为解决 GCC/C000005 问题，在 CZ A0 的 XV Core 上设置 MSRC001_1029 解码配置（DE_CFG）第 14 位为 1。
+这是处理器或主板相关的固件参数，适用范围由平台实现决定；不确定时保持自动或默认值。",
 CbsSetupDxeRMB,0x9210,0x9210,22,Auto,自动,
 CbsSetupDxeRMB,0x9210,0x9210,23,1,1,
 CbsSetupDxeRMB,0x9210,0x9210,24,0,0,
 CbsSetupDxeRMB,0x9210,0x9210,25,Platform First Error Handling,平台优先错误处理,
-CbsSetupDxeRMB,0x9210,0x9210,26,"Enable/disable PFEH, cloak individual banks, and mask deferred error interrupts from each bank.",启用或禁用 PFEH、隐藏各个寄存器组，并屏蔽延迟错误中断。,
+CbsSetupDxeRMB,0x9210,0x9210,26,"Enable/disable PFEH, cloak individual banks, and mask deferred error interrupts from each bank.","启用或禁用 PFEH、隐藏各个寄存器组，并屏蔽延迟错误中断。
+此项属于硬件错误处理/诊断路径；更改会改变错误传播或恢复行为，普通使用保持默认。",
 CbsSetupDxeRMB,0x9210,0x9210,27,Enabled,启用,
 CbsSetupDxeRMB,0x9210,0x9210,28,Disabled,禁用,
 CbsSetupDxeRMB,0x9210,0x9210,29,Core Performance Boost,核心性能提升,
@@ -32,38 +34,45 @@ CbsSetupDxeRMB,0x9210,0x9210,30,Disable CPB,禁用 CPB,
 CbsSetupDxeRMB,0x9210,0x9210,31,Global C-state Control,全局 C-state 控制,
 CbsSetupDxeRMB,0x9210,0x9210,32,"Controls IO based C-state generation and DF C-states.
 There is another DF Cstate option which will be synchronized with this option if DF Cstate option is auto.","控制 IO 的 C-state 生成和 DF C-state。
-另一项 DF C-state 在自动时与此项同步。",
+另一项 DF C-state 在自动时与此项同步。
+此项影响处理器/互连空闲时的低功耗状态；关闭可能增加空闲功耗，通常保持自动。",
 CbsSetupDxeRMB,0x9210,0x9210,33,Opcache grayout flag,Opcache 灰显标志,
 CbsSetupDxeRMB,0x9210,0x9210,34,No help string,无帮助说明,
 CbsSetupDxeRMB,0x9210,0x9210,35,Display,显示,
 CbsSetupDxeRMB,0x9210,0x9210,36,Opcache Control,Opcache 控制,
 CbsSetupDxeRMB,0x9210,0x9210,37,Enables or disables the Opcache,启用或禁用 Opcache,
 CbsSetupDxeRMB,0x9210,0x9210,38,SEV ASID Count,SEV ASID 数量,
-CbsSetupDxeRMB,0x9210,0x9210,39,"This fields specifies the maximum valid ASID, which affects the maximum system physical address space. 16TB of physical address space is available for systems that support 253 ASIDs, while 8TB of physical address space is available for systems that support 509 ASIDs.",指定有效 ASID 最大值，并影响系统物理地址空间：253 个 ASID 支持 16 TB，509 个 ASID 支持 8 TB。,
+CbsSetupDxeRMB,0x9210,0x9210,39,"This fields specifies the maximum valid ASID, which affects the maximum system physical address space. 16TB of physical address space is available for systems that support 253 ASIDs, while 8TB of physical address space is available for systems that support 509 ASIDs.","指定有效 ASID 最大值，并影响系统物理地址空间：253 个 ASID 支持 16 TB，509 个 ASID 支持 8 TB。
+这是处理器或主板相关的固件参数，适用范围由平台实现决定；不确定时保持自动或默认值。",
 CbsSetupDxeRMB,0x9210,0x9210,40,253 ASIDs,253个 ASID,
 CbsSetupDxeRMB,0x9210,0x9210,41,509 ASIDs,509个 ASID,
 CbsSetupDxeRMB,0x9210,0x9210,42,SEV-ES ASID Space Limit Control,SEV-ES ASID 空间上限控制,
 CbsSetupDxeRMB,0x9210,0x9210,43,No help string,无帮助说明,
 CbsSetupDxeRMB,0x9210,0x9210,44,Manual,手动,
 CbsSetupDxeRMB,0x9210,0x9210,45,SEV-ES ASID Space Limit,SEV-ES ASID 空间上限,
-CbsSetupDxeRMB,0x9210,0x9210,46,"SEV VMs using ASIDs below the SEV-ES ASID Space Limit must enable the SEV-ES feature. ASIDs from SEV-ES ASID Space Limit to (SEV ASID Count + 1) can only be used with SEV VMs. If this field is set to (SEV ASID Count + 1), all ASIDs are forced to be SEV-ES ASIDs. Hence, the valid values for this field is 1 - (SEV ASID Count + 1)",低于 SEV-ES ASID 空间上限的虚拟机必须启用 SEV-ES；有效值为 1 至（SEV ASID 数量 + 1）。,
+CbsSetupDxeRMB,0x9210,0x9210,46,"SEV VMs using ASIDs below the SEV-ES ASID Space Limit must enable the SEV-ES feature. ASIDs from SEV-ES ASID Space Limit to (SEV ASID Count + 1) can only be used with SEV VMs. If this field is set to (SEV ASID Count + 1), all ASIDs are forced to be SEV-ES ASIDs. Hence, the valid values for this field is 1 - (SEV ASID Count + 1)","低于 SEV-ES ASID 空间上限的虚拟机必须启用 SEV-ES；有效值为 1 至（SEV ASID 数量 + 1）。
+这是处理器或主板相关的固件参数，适用范围由平台实现决定；不确定时保持自动或默认值。",
 CbsSetupDxeRMB,0x9210,0x9210,47,Streaming Stores Control,流式写入控制,
-CbsSetupDxeRMB,0x9210,0x9210,48,Enables or disables the streaming stores functionality,启用或禁用流式存储功能。,
+CbsSetupDxeRMB,0x9210,0x9210,48,Enables or disables the streaming stores functionality,"启用或禁用流式存储功能。
+这是处理器或主板相关的固件参数，适用范围由平台实现决定；不确定时保持自动或默认值。",
 CbsSetupDxeRMB,0x9210,0x9210,49,Local APIC Mode,本地 APIC 模式,
 CbsSetupDxeRMB,0x9210,0x9210,50,No help string,无帮助说明,
 CbsSetupDxeRMB,0x9210,0x9210,51,Compatibility,兼容性,
 CbsSetupDxeRMB,0x9210,0x9210,52,xAPIC,xAPIC,
 CbsSetupDxeRMB,0x9210,0x9210,53,x2APIC,x2APIC,
 CbsSetupDxeRMB,0x9210,0x9210,54,ACPI _CST C1 Declaration,ACPI _CST C1 声明,
-CbsSetupDxeRMB,0x9210,0x9210,55,Determines whether or not to declare the C1 state to the OS.,确定是否向操作系统声明 C1 状态。,
+CbsSetupDxeRMB,0x9210,0x9210,55,Determines whether or not to declare the C1 state to the OS.,"确定是否向操作系统声明 C1 状态。
+这是处理器或主板相关的固件参数，适用范围由平台实现决定；不确定时保持自动或默认值。",
 CbsSetupDxeRMB,0x9210,0x9210,56,MCA error thresh enable,MCA 错误阈值启用选项,
 CbsSetupDxeRMB,0x9210,0x9210,57,Enable MCA error thresholding.,启用 MCA 错误阈值检测。,
 CbsSetupDxeRMB,0x9210,0x9210,58,False,假,
 CbsSetupDxeRMB,0x9210,0x9210,59,True,真,
 CbsSetupDxeRMB,0x9210,0x9210,60,MCA error thresh count,MCA 错误阈值计数,
-CbsSetupDxeRMB,0x9210,0x9210,61,Effective error threshold count = 4095(0xFFF) - <this value> (e.g. the default value of 0xFF5 results in a threshold of 10).,实际错误阈值 = 4095(0xFFF) - 此值；例如 0xFF5 对应阈值 10。,
+CbsSetupDxeRMB,0x9210,0x9210,61,Effective error threshold count = 4095(0xFFF) - <this value> (e.g. the default value of 0xFF5 results in a threshold of 10).,"实际错误阈值 = 4095(0xFFF) - 此值；例如 0xFF5 对应阈值 10。
+此项属于硬件错误处理/诊断路径；更改会改变错误传播或恢复行为，普通使用保持默认。",
 CbsSetupDxeRMB,0x9210,0x9210,62,SMU and PSP Debug Mode,SMU 和 PSP 调试模式,
-CbsSetupDxeRMB,0x9210,0x9210,63,"When this option is enabled, specific uncorrected errors detected by the PSP FW or SMU FW will hang and not reset the system",启用后，PSP 或 SMU 固件检测到特定未更正错误时，系统将挂起而不会重置。,
+CbsSetupDxeRMB,0x9210,0x9210,63,"When this option is enabled, specific uncorrected errors detected by the PSP FW or SMU FW will hang and not reset the system","启用后，PSP 或 SMU 固件检测到特定未更正错误时，系统将挂起而不会重置。
+这是处理器或主板相关的固件参数，适用范围由平台实现决定；不确定时保持自动或默认值。",
 CbsSetupDxeRMB,0x9210,0x9210,64,PPIN Opt-in,设置项,
 CbsSetupDxeRMB,0x9210,0x9210,65,Turn on PPIN feature,启用 PPIN 功能,
 CbsSetupDxeRMB,0x9210,0x9210,66,Fast Short REP MOVSB,快速短 REP MOVSB,
@@ -71,7 +80,8 @@ CbsSetupDxeRMB,0x9210,0x9210,67,No help string,无帮助说明,
 CbsSetupDxeRMB,0x9210,0x9210,68,Enhanced REP MOVSB/STOSB,增强 REP MOVSB/STOSB,
 CbsSetupDxeRMB,0x9210,0x9210,69,No help string,无帮助说明,
 CbsSetupDxeRMB,0x9210,0x9210,70,IBS hardware workaround,IBS 硬件规避选项,
-CbsSetupDxeRMB,0x9210,0x9210,71,"Set if using IBS execution sampling without software workaround for erratum 1,285. May impact performance.",使用 IBS 执行采样且未采用勘误 1285 的软件规避方案时，应启用此硬件规避选项。可能影响性能。,
+CbsSetupDxeRMB,0x9210,0x9210,71,"Set if using IBS execution sampling without software workaround for erratum 1,285. May impact performance.","使用 IBS 执行采样且未采用勘误 1285 的软件规避方案时，应启用此硬件规避选项。可能影响性能。
+这是处理器或主板相关的固件参数，适用范围由平台实现决定；不确定时保持自动或默认值。",
 CbsSetupDxeRMB,0x9210,0x9210,72,OC Mode,超频模式,
 CbsSetupDxeRMB,0x9210,0x9210,73,No help string,无帮助说明,
 CbsSetupDxeRMB,0x9210,0x9210,74,Normal Operation,正常运行,
@@ -97,7 +107,7 @@ Operating your AMD processor outside of specification or in excess of factory se
 
 警告：处理器超规格运行可能造成损坏。
 请注意，相关损坏可能不在保修范围内。
-",
+这是处理器或主板相关的固件参数，适用范围由平台实现决定；不确定时保持自动或默认值。",
 CbsSetupDxeRMB,0x9210,0x9210,88,Custom,自定义,
 CbsSetupDxeRMB,0x9210,0x9210,89,Pstate0 Freq (MHz),Pstate0 频率 (MHz),
 CbsSetupDxeRMB,0x9210,0x9210,90,Specifies core frequency (MHz),指定核心频率（MHz）,
@@ -134,7 +144,8 @@ CbsSetupDxeRMB,0x9210,0x9210,120,162.56us,162.56us,
 CbsSetupDxeRMB,0x9210,0x9210,121,80.64us,80.64us,
 CbsSetupDxeRMB,0x9210,0x9210,122,39.68us,39.68us,
 CbsSetupDxeRMB,0x9210,0x9210,123,Core Watchdog Timer Severity,核心看门狗定时器严重性,
-CbsSetupDxeRMB,0x9210,0x9210,124,Specify the CPU watch dog timer severity (MSRC001_0074[CpuWdTmrCfgSeverity]).,指定 CPU 看门狗计时器严重性。,
+CbsSetupDxeRMB,0x9210,0x9210,124,Specify the CPU watch dog timer severity (MSRC001_0074[CpuWdTmrCfgSeverity]).,"指定 CPU 看门狗计时器严重性。
+这是处理器或主板相关的固件参数，适用范围由平台实现决定；不确定时保持自动或默认值。",
 CbsSetupDxeRMB,0x9210,0x9210,125,No Error,无错误,
 CbsSetupDxeRMB,0x9210,0x9210,126,Transparent,透明,
 CbsSetupDxeRMB,0x9210,0x9210,127,Corrected,已更正,
@@ -144,25 +155,32 @@ CbsSetupDxeRMB,0x9210,0x9210,130,Fatal,致命,
 CbsSetupDxeRMB,0x9210,0x9210,131,Scrubber,清理器,
 CbsSetupDxeRMB,0x9210,0x9210,132,Memory Addressing,内存寻址,
 CbsSetupDxeRMB,0x9210,0x9210,133,CC6 memory region encryption,CC6 内存区域加密,
-CbsSetupDxeRMB,0x9210,0x9210,134,Control whether or not the CC6 save/restore memory is encrypted,控制是否加密 CC6 保存与恢复内存区域。,
+CbsSetupDxeRMB,0x9210,0x9210,134,Control whether or not the CC6 save/restore memory is encrypted,"控制是否加密 CC6 保存与恢复内存区域。
+这是处理器或主板相关的固件参数，适用范围由平台实现决定；不确定时保持自动或默认值。",
 CbsSetupDxeRMB,0x9210,0x9210,135,Memory Clear,内存清除,
-CbsSetupDxeRMB,0x9210,0x9210,136,"When this feature is disabled, BIOS does not implement MemClear after memory training (only if non-ECC DIMMs are used).",禁用后，BIOS 在内存训练后不会执行 MemClear（仅适用于非 ECC DIMM）。,
+CbsSetupDxeRMB,0x9210,0x9210,136,"When this feature is disabled, BIOS does not implement MemClear after memory training (only if non-ECC DIMMs are used).","禁用后，BIOS 在内存训练后不会执行 MemClear（仅适用于非 ECC DIMM）。
+这是处理器或主板相关的固件参数，适用范围由平台实现决定；不确定时保持自动或默认值。",
 CbsSetupDxeRMB,0x9210,0x9210,137,Disable DF to external downstream IP SyncFloodPropagation,禁止 DF 向外部下游 IP 传播同步洪泛,
-CbsSetupDxeRMB,0x9210,0x9210,138,Disables Error propagation to UMC or any downstream slaves eg. FCH. Use this to avoid reset in failure scenario,禁用向 UMC 或下游从设备（如 FCH）传播错误，以避免故障时重置。,
+CbsSetupDxeRMB,0x9210,0x9210,138,Disables Error propagation to UMC or any downstream slaves eg. FCH. Use this to avoid reset in failure scenario,"禁用向 UMC 或下游从设备（如 FCH）传播错误，以避免故障时重置。
+此项属于硬件错误处理/诊断路径；更改会改变错误传播或恢复行为，普通使用保持默认。",
 CbsSetupDxeRMB,0x9210,0x9210,139,Sync flood disabled,同步洪泛传播已禁用,
 CbsSetupDxeRMB,0x9210,0x9210,140,Sync flood enabled,同步洪泛传播已启用,
 CbsSetupDxeRMB,0x9210,0x9210,141,Disable DF sync flood propagation,禁止 DF 同步洪泛传播,
 CbsSetupDxeRMB,0x9210,0x9210,142,"Control DF::PIEConfig[DisSyncFloodProp]
 Disables propagation from PIE to other DF components and eventually to SDP ports","控制 DF::PIEConfig[DisSyncFloodProp]。
-禁用 PIE 向其他 DF 组件及 SDP 端口传播。",
+禁用 PIE 向其他 DF 组件及 SDP 端口传播。
+此项属于硬件错误处理/诊断路径；更改会改变错误传播或恢复行为，普通使用保持默认。",
 CbsSetupDxeRMB,0x9210,0x9210,143,Freeze DF module queues on error,发生错误时冻结 DF 模块队列,
 CbsSetupDxeRMB,0x9210,0x9210,144,"Disabling this option sets DF:DfGlobalCtrl[DisImmSyncFloodOnFatalError]
 Enables freezing of all DF queues on error and also forces a sync flood on HWA even if MCAs are disabled","禁用此选项会设置 DF:DfGlobalCtrl[DisImmSyncFloodOnFatalError]。
-错误时冻结 DF 队列，即使 MCA 禁用也在 HWA 触发同步泛洪。",
+错误时冻结 DF 队列，即使 MCA 禁用也在 HWA 触发同步泛洪。
+此项属于硬件错误处理/诊断路径；更改会改变错误传播或恢复行为，普通使用保持默认。",
 CbsSetupDxeRMB,0x9210,0x9210,145,DF Cstates,DF C-state,
-CbsSetupDxeRMB,0x9210,0x9210,146,"When DF Cstate feature is enabled, FW programs the registers required to enable this feature is the DF HW. (For auto option, it means this option will synchronized with Global C State.)",启用 DF C-state 后，固件会配置 DF 硬件所需寄存器；自动模式与全局 C-state 同步。,
+CbsSetupDxeRMB,0x9210,0x9210,146,"When DF Cstate feature is enabled, FW programs the registers required to enable this feature is the DF HW. (For auto option, it means this option will synchronized with Global C State.)","启用 DF C-state 后，固件会配置 DF 硬件所需寄存器；自动模式与全局 C-state 同步。
+这是处理器或主板相关的固件参数，适用范围由平台实现决定；不确定时保持自动或默认值。",
 CbsSetupDxeRMB,0x9210,0x9210,147,DRAM scrub time,DRAM 巡检时间,
-CbsSetupDxeRMB,0x9210,0x9210,148,Provide a value that is the number of hours to scrub memory.,设置内存巡检间隔小时数。,
+CbsSetupDxeRMB,0x9210,0x9210,148,Provide a value that is the number of hours to scrub memory.,"设置内存巡检间隔小时数。
+这是处理器或主板相关的固件参数，适用范围由平台实现决定；不确定时保持自动或默认值。",
 CbsSetupDxeRMB,0x9210,0x9210,149,1 hour,1 小时,
 CbsSetupDxeRMB,0x9210,0x9210,150,4 hours,4 小时s,
 CbsSetupDxeRMB,0x9210,0x9210,151,8 hours,8 小时s,
@@ -174,19 +192,22 @@ CbsSetupDxeRMB,0x9210,0x9210,156,Control DF::RedirScrubCtrl[RedirScrubMode[1]],�
 CbsSetupDxeRMB,0x9210,0x9210,157,Redirect scrubber control,重定向巡检控制,
 CbsSetupDxeRMB,0x9210,0x9210,158,Control DF::RedirScrubCtrl[RedirScrubMode[0]],控制 DF::RedirScrubCtrl[RedirScrubMode[0]],
 CbsSetupDxeRMB,0x9210,0x9210,159,Redirect scrubber limit,重定向清理限制,
-CbsSetupDxeRMB,0x9210,0x9210,160,Controls the number of redirect scrubs allowed at any one time (DF::RedirScrubCtrl[RedirScrubReqLmt]),控制同时允许的重定向巡检数量。,
+CbsSetupDxeRMB,0x9210,0x9210,160,Controls the number of redirect scrubs allowed at any one time (DF::RedirScrubCtrl[RedirScrubReqLmt]),"控制同时允许的重定向巡检数量。
+这是处理器或主板相关的固件参数，适用范围由平台实现决定；不确定时保持自动或默认值。",
 CbsSetupDxeRMB,0x9210,0x9210,161,2,2,
 CbsSetupDxeRMB,0x9210,0x9210,162,4,4,
 CbsSetupDxeRMB,0x9210,0x9210,163,8,8,
 CbsSetupDxeRMB,0x9210,0x9210,164,Infinite,无限,
 CbsSetupDxeRMB,0x9210,0x9210,165,Memory interleaving size,内存交错粒度,
-CbsSetupDxeRMB,0x9210,0x9210,166,"Controls the memory interleaving size. The valid values are AUTO, 256 bytes, 512 bytes, 1 Kbytes or 2Kbytes. This determines the starting address of the interleave (bit 8, 9, 10 or 11).",控制内存交错大小：自动、 256 字节、 512 字节、 1 KB 或 2 KB。,
+CbsSetupDxeRMB,0x9210,0x9210,166,"Controls the memory interleaving size. The valid values are AUTO, 256 bytes, 512 bytes, 1 Kbytes or 2Kbytes. This determines the starting address of the interleave (bit 8, 9, 10 or 11).","控制内存交错大小：自动、 256 字节、 512 字节、 1 KB 或 2 KB。
+此项改变固件的内存地址布局；操作系统和平台对映射的支持需匹配，普通使用保持默认。",
 CbsSetupDxeRMB,0x9210,0x9210,167,256 Bytes,256 字节,
 CbsSetupDxeRMB,0x9210,0x9210,168,512 Bytes,512 字节,
 CbsSetupDxeRMB,0x9210,0x9210,169,1 KB,1 KB,
 CbsSetupDxeRMB,0x9210,0x9210,170,2 KB,2 KB,
 CbsSetupDxeRMB,0x9210,0x9210,171,DRAM map inversion,DRAM 地址映射反转,
-CbsSetupDxeRMB,0x9210,0x9210,172,Inverting the map will cause the highest memory channels to get assigned the lowest addresses in the system.,反转映射后，最高编号内存通道将分配最低地址。,
+CbsSetupDxeRMB,0x9210,0x9210,172,Inverting the map will cause the highest memory channels to get assigned the lowest addresses in the system.,"反转映射后，最高编号内存通道将分配最低地址。
+此项改变固件的内存地址布局；操作系统和平台对映射的支持需匹配，普通使用保持默认。",
 CbsSetupDxeRMB,0x9210,0x9210,173,DDR Options,DDR 选项,
 CbsSetupDxeRMB,0x9210,0x9210,174,LPDDR Options,LPDDR 选项,
 CbsSetupDxeRMB,0x9210,0x9210,175,DDR Timing Configuration,DDR 时序配置,
@@ -210,109 +231,160 @@ CbsSetupDxeRMB,0x9210,0x9210,192,"Specifies the memory target speed in MT/s. The
 The user input value will be rounded down to align with the stepping of 200MT/s.
 The Maximum speed defined in the JEDEC spec is 12000MT/s, any input value that is greater than 12000MT/s will be limited to 12000MT/s.","指定内存目标速度，单位 MT/s；有效值为 2000、2400 及 3200–12000 MT/s。
 输入值为十进制，并向下取整到 200 MT/s 步进。
-JEDEC 最高速度为 12000 MT/s，超过上限的输入将限制为 12000 MT/s。",
+JEDEC 最高速度为 12000 MT/s，超过上限的输入将限制为 12000 MT/s。
+提高目标速率可能导致内存训练失败或系统不稳定；仅使用内存与平台支持的值。",
 CbsSetupDxeRMB,0x9210,0x9210,193,DDR SPD Timing,DDR SPD 时序,
 CbsSetupDxeRMB,0x9210,0x9210,194,DDR Non-SPD Timing,DDR 非 SPD 时序,
 CbsSetupDxeRMB,0x9210,0x9210,195,Tcl Ctrl,Tcl Ctrl,
-CbsSetupDxeRMB,0x9210,0x9210,196,"Auto: Follow default setting, Manual: Manually specify",自动：使用默认设置；手动：自行指定,
+CbsSetupDxeRMB,0x9210,0x9210,196,"Auto: Follow default setting, Manual: Manually specify","自动：使用默认设置；手动：自行指定
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,197,Tcl,Tcl,
-CbsSetupDxeRMB,0x9210,0x9210,198,"Specifies the CAS Latency. Valid values: 0x16 ~ 0x40, stepping of 2. The value is in hex.",指定 CAS 延迟，有效值 0x16–0x40，步进 2。,
+CbsSetupDxeRMB,0x9210,0x9210,198,"Specifies the CAS Latency. Valid values: 0x16 ~ 0x40, stepping of 2. The value is in hex.","指定 CAS 延迟，有效值 0x16–0x40，步进 2。
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,199,Trcd Ctrl,Trcd Ctrl,
-CbsSetupDxeRMB,0x9210,0x9210,200,"Auto: Follow default setting, Manual: Manually specify",自动：使用默认设置；手动：自行指定,
+CbsSetupDxeRMB,0x9210,0x9210,200,"Auto: Follow default setting, Manual: Manually specify","自动：使用默认设置；手动：自行指定
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,201,Trcd,Trcd,
-CbsSetupDxeRMB,0x9210,0x9210,202,"Specifies the RAS# Active to CAS# Read Delay Time. Valid values: 0x8 ~ 0x3E, stepping of 2. The value is in hex.",设置 RAS# 激活到 CAS# 读取延迟时间。有效值：0x8～0x3E，步进为 2。数值为十六进制。,
+CbsSetupDxeRMB,0x9210,0x9210,202,"Specifies the RAS# Active to CAS# Read Delay Time. Valid values: 0x8 ~ 0x3E, stepping of 2. The value is in hex.","设置 RAS# 激活到 CAS# 读取延迟时间。有效值：0x8～0x3E，步进为 2。数值为十六进制。
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,203,Trp Ctrl,Trp Ctrl,
-CbsSetupDxeRMB,0x9210,0x9210,204,"Auto: Follow default setting, Manual: Manually specify",自动：使用默认设置；手动：自行指定,
+CbsSetupDxeRMB,0x9210,0x9210,204,"Auto: Follow default setting, Manual: Manually specify","自动：使用默认设置；手动：自行指定
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,205,Trp,Trp,
-CbsSetupDxeRMB,0x9210,0x9210,206,"Specifies Row Precharge Delay Time. Valid values: 0x8 ~ 0x3E, stepping of 2. The value is in hex.",设置行预充电延迟时间。有效值：0x8～0x3E，步进值为 2。输入值为十六进制。,
+CbsSetupDxeRMB,0x9210,0x9210,206,"Specifies Row Precharge Delay Time. Valid values: 0x8 ~ 0x3E, stepping of 2. The value is in hex.","设置行预充电延迟时间。有效值：0x8～0x3E，步进值为 2。输入值为十六进制。
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,207,Tras Ctrl,Tras Ctrl,
-CbsSetupDxeRMB,0x9210,0x9210,208,"Auto: Follow default setting, Manual: Manually specify",自动：使用默认设置；手动：自行指定,
+CbsSetupDxeRMB,0x9210,0x9210,208,"Auto: Follow default setting, Manual: Manually specify","自动：使用默认设置；手动：自行指定
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,209,Tras,Tras,
-CbsSetupDxeRMB,0x9210,0x9210,210,Specifies the Active to Precharge Delay Time. Valid values: 0x1E ~ 0x7E stepping of 2,设置激活到预充电延迟时间。有效值：0x1E～0x7E，步进为 2。,
+CbsSetupDxeRMB,0x9210,0x9210,210,Specifies the Active to Precharge Delay Time. Valid values: 0x1E ~ 0x7E stepping of 2,"设置激活到预充电延迟时间。有效值：0x1E～0x7E，步进为 2。
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,211,Trc Ctrl,Trc Ctrl,
-CbsSetupDxeRMB,0x9210,0x9210,212,"Auto: Follow default setting, Manual: Manually specify",自动：使用默认设置；手动：自行指定,
+CbsSetupDxeRMB,0x9210,0x9210,212,"Auto: Follow default setting, Manual: Manually specify","自动：使用默认设置；手动：自行指定
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,213,Trc,Trc,
-CbsSetupDxeRMB,0x9210,0x9210,214,Specifies Active to Active/Refresh Delay Time. Valid values: 0x20 ~ 0xFF. The value is in hex.,设置激活到激活/刷新延迟时间。有效值：0x20～0xFF。数值为十六进制。,
+CbsSetupDxeRMB,0x9210,0x9210,214,Specifies Active to Active/Refresh Delay Time. Valid values: 0x20 ~ 0xFF. The value is in hex.,"设置激活到激活/刷新延迟时间。有效值：0x20～0xFF。数值为十六进制。
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,215,Twr Ctrl,Twr Ctrl,
-CbsSetupDxeRMB,0x9210,0x9210,216,"Auto: Follow default setting, Manual: Manually specify",自动：使用默认设置；手动：自行指定,
+CbsSetupDxeRMB,0x9210,0x9210,216,"Auto: Follow default setting, Manual: Manually specify","自动：使用默认设置；手动：自行指定
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,217,Twr,Twr,
-CbsSetupDxeRMB,0x9210,0x9210,218,"Specifies the Minimum Write Recovery Time. Valid values: 0x30 ~ 0x60, stepping of 2. The value is in hex.",设置最小写入恢复时间。有效值：0x30～0x60，步进为 2。数值为十六进制。,
+CbsSetupDxeRMB,0x9210,0x9210,218,"Specifies the Minimum Write Recovery Time. Valid values: 0x30 ~ 0x60, stepping of 2. The value is in hex.","设置最小写入恢复时间。有效值：0x30～0x60，步进为 2。数值为十六进制。
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,219,Trfc1 Ctrl,Trfc1 Ctrl,
-CbsSetupDxeRMB,0x9210,0x9210,220,"Auto: Follow default setting, Manual: Manually specify",自动：使用默认设置；手动：自行指定,
+CbsSetupDxeRMB,0x9210,0x9210,220,"Auto: Follow default setting, Manual: Manually specify","自动：使用默认设置；手动：自行指定
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,221,Trfc1,Trfc1,
-CbsSetupDxeRMB,0x9210,0x9210,222,Specifies the Refresh Recovery Delay Time (tRFC1). Valid values 0x32 ~ 0xFFF. The value is in hex.,设置刷新恢复延迟时间（tRFC1）。有效值：0x32～0xFFF。数值为十六进制。,
+CbsSetupDxeRMB,0x9210,0x9210,222,Specifies the Refresh Recovery Delay Time (tRFC1). Valid values 0x32 ~ 0xFFF. The value is in hex.,"设置刷新恢复延迟时间（tRFC1）。有效值：0x32～0xFFF。数值为十六进制。
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,223,Trfc2 Ctrl,Trfc2 Ctrl,
-CbsSetupDxeRMB,0x9210,0x9210,224,"Auto: Follow default setting, Manual: Manually specify",自动：使用默认设置；手动：自行指定,
+CbsSetupDxeRMB,0x9210,0x9210,224,"Auto: Follow default setting, Manual: Manually specify","自动：使用默认设置；手动：自行指定
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,225,Trfc2,Trfc2,
-CbsSetupDxeRMB,0x9210,0x9210,226,Specifies the Refresh Recovery Delay Time (tRFC2).  Valid values: 0x32 ~ 0xFFF. The value is in hex.,设置刷新恢复延迟时间（tRFC2）。有效值：0x32～0xFFF。数值为十六进制。,
+CbsSetupDxeRMB,0x9210,0x9210,226,Specifies the Refresh Recovery Delay Time (tRFC2).  Valid values: 0x32 ~ 0xFFF. The value is in hex.,"设置刷新恢复延迟时间（tRFC2）。有效值：0x32～0xFFF。数值为十六进制。
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,227,TrfcSb Ctrl,TrfcSb Ctrl,
-CbsSetupDxeRMB,0x9210,0x9210,228,"Auto: Follow default setting, Manual: Manually specify",自动：使用默认设置；手动：自行指定,
+CbsSetupDxeRMB,0x9210,0x9210,228,"Auto: Follow default setting, Manual: Manually specify","自动：使用默认设置；手动：自行指定
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,229,TrfcSb,TrfcSb,
-CbsSetupDxeRMB,0x9210,0x9210,230,Specifies the Refresh Recovery Delay Time (tRFCSb). Valid values 0x32 ~ 0x7FF. The value is in hex.,设置刷新恢复延迟时间（tRFCSb）。有效值：0x32～0x7FF。数值为十六进制。,
+CbsSetupDxeRMB,0x9210,0x9210,230,Specifies the Refresh Recovery Delay Time (tRFCSb). Valid values 0x32 ~ 0x7FF. The value is in hex.,"设置刷新恢复延迟时间（tRFCSb）。有效值：0x32～0x7FF。数值为十六进制。
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,231,Trtp Ctrl,Trtp Ctrl,
-CbsSetupDxeRMB,0x9210,0x9210,232,"Auto: Follow default setting, Manual: Manually specify",自动：使用默认设置；手动：自行指定,
+CbsSetupDxeRMB,0x9210,0x9210,232,"Auto: Follow default setting, Manual: Manually specify","自动：使用默认设置；手动：自行指定
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,233,Trtp,Trtp,
-CbsSetupDxeRMB,0x9210,0x9210,234,Specifies the Read CAS# to Precharge command delay time. Valid values: 0x5 ~ 0x1F. The value is in hex.,设置 CAS# 读取到预充电命令的延迟时间。有效值：0x5～0x1F。数值为十六进制。,
+CbsSetupDxeRMB,0x9210,0x9210,234,Specifies the Read CAS# to Precharge command delay time. Valid values: 0x5 ~ 0x1F. The value is in hex.,"设置 CAS# 读取到预充电命令的延迟时间。有效值：0x5～0x1F。数值为十六进制。
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,235,TrrdL Ctrl,TrrdL Ctrl,
-CbsSetupDxeRMB,0x9210,0x9210,236,"Auto: Follow default setting, Manual: Manually specify",自动：使用默认设置；手动：自行指定,
+CbsSetupDxeRMB,0x9210,0x9210,236,"Auto: Follow default setting, Manual: Manually specify","自动：使用默认设置；手动：自行指定
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,237,TrrdL,TrrdL,
-CbsSetupDxeRMB,0x9210,0x9210,238,"Specifies the Activate to Activate Delay Time, same bank group(tRRD_L). Valid values: 0x4 ~ 0x20. The value is in hex.",设置同一存储体组内的激活到激活延迟时间（tRRD_L）。有效值：0x4～0x20。数值为十六进制。,
+CbsSetupDxeRMB,0x9210,0x9210,238,"Specifies the Activate to Activate Delay Time, same bank group(tRRD_L). Valid values: 0x4 ~ 0x20. The value is in hex.","设置同一存储体组内的激活到激活延迟时间（tRRD_L）。有效值：0x4～0x20。数值为十六进制。
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,239,TrrdS Ctrl,TrrdS Ctrl,
-CbsSetupDxeRMB,0x9210,0x9210,240,"Auto: Follow default setting, Manual: Manually specify",自动：使用默认设置；手动：自行指定,
+CbsSetupDxeRMB,0x9210,0x9210,240,"Auto: Follow default setting, Manual: Manually specify","自动：使用默认设置；手动：自行指定
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,241,TrrdS,TrrdS,
-CbsSetupDxeRMB,0x9210,0x9210,242,"Specifies the Activate to Activate Delay Time, different bank group(tRRD_S). Valid values: 0x4 ~ 0x14. The value is in hex.",设置不同存储体组间的激活到激活延迟时间（tRRD_S）。有效值：0x4～0x14。数值为十六进制。,
+CbsSetupDxeRMB,0x9210,0x9210,242,"Specifies the Activate to Activate Delay Time, different bank group(tRRD_S). Valid values: 0x4 ~ 0x14. The value is in hex.","设置不同存储体组间的激活到激活延迟时间（tRRD_S）。有效值：0x4～0x14。数值为十六进制。
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,243,Tfaw Ctrl,Tfaw Ctrl,
-CbsSetupDxeRMB,0x9210,0x9210,244,"Auto: Follow default setting, Manual: Manually specify",自动：使用默认设置；手动：自行指定,
+CbsSetupDxeRMB,0x9210,0x9210,244,"Auto: Follow default setting, Manual: Manually specify","自动：使用默认设置；手动：自行指定
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,245,Tfaw,Tfaw,
-CbsSetupDxeRMB,0x9210,0x9210,246,Specifies the Four Activate Window Time. Valid values: 0x14 ~ 0x50. The value is in hex.,设置四次激活窗口时间。有效值：0x14～0x50。数值为十六进制。,
+CbsSetupDxeRMB,0x9210,0x9210,246,Specifies the Four Activate Window Time. Valid values: 0x14 ~ 0x50. The value is in hex.,"设置四次激活窗口时间。有效值：0x14～0x50。数值为十六进制。
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,247,TwtrL Ctrl,TwtrL Ctrl,
-CbsSetupDxeRMB,0x9210,0x9210,248,"Auto: Follow default setting, Manual: Manually specify",自动：使用默认设置；手动：自行指定,
+CbsSetupDxeRMB,0x9210,0x9210,248,"Auto: Follow default setting, Manual: Manually specify","自动：使用默认设置；手动：自行指定
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,249,TwtrL,TwtrL,
-CbsSetupDxeRMB,0x9210,0x9210,250,"Specifies the Minimum Write to Read Time, the same bank group. Valid values: 0x8 ~ 0x30. The value is in hex.",设置同一存储体组内的最小写入到读取时间。有效值：0x8～0x30。数值为十六进制。,
+CbsSetupDxeRMB,0x9210,0x9210,250,"Specifies the Minimum Write to Read Time, the same bank group. Valid values: 0x8 ~ 0x30. The value is in hex.","设置同一存储体组内的最小写入到读取时间。有效值：0x8～0x30。数值为十六进制。
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,251,TwtrS Ctrl,TwtrS Ctrl,
-CbsSetupDxeRMB,0x9210,0x9210,252,"Auto: Follow default setting, Manual: Manually specify",自动：使用默认设置；手动：自行指定,
+CbsSetupDxeRMB,0x9210,0x9210,252,"Auto: Follow default setting, Manual: Manually specify","自动：使用默认设置；手动：自行指定
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,253,TwtrS,TwtrS,
-CbsSetupDxeRMB,0x9210,0x9210,254,"Specifies the Minimum Write to Read Time, different bank group. Valid values: 0x2 ~ 0x10. The value is in hex.",设置不同存储体组间的最小写入到读取时间。有效值：0x2～0x10。数值为十六进制。,
+CbsSetupDxeRMB,0x9210,0x9210,254,"Specifies the Minimum Write to Read Time, different bank group. Valid values: 0x2 ~ 0x10. The value is in hex.","设置不同存储体组间的最小写入到读取时间。有效值：0x2～0x10。数值为十六进制。
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,255,TrdrdScL Ctrl,TrdrdScL Ctrl,
-CbsSetupDxeRMB,0x9210,0x9210,256,"Auto: Follow default setting, Manual: Manually specify",自动：使用默认设置；手动：自行指定,
+CbsSetupDxeRMB,0x9210,0x9210,256,"Auto: Follow default setting, Manual: Manually specify","自动：使用默认设置；手动：自行指定
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,257,TrdrdScL,TrdrdScL,
-CbsSetupDxeRMB,0x9210,0x9210,258,"Specifies the CAS to CAS delay time, same bank group. Valid values: 0x1 ~ 0xF. The value is in hex.",设置同一存储体组内的 CAS 到 CAS 延迟时间。有效值：0x1～0xF。数值为十六进制。,
+CbsSetupDxeRMB,0x9210,0x9210,258,"Specifies the CAS to CAS delay time, same bank group. Valid values: 0x1 ~ 0xF. The value is in hex.","设置同一存储体组内的 CAS 到 CAS 延迟时间。有效值：0x1～0xF。数值为十六进制。
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,259,TrdrdSc Ctrl,TrdrdSc Ctrl,
-CbsSetupDxeRMB,0x9210,0x9210,260,"Auto: Follow default setting, Manual: Manually specify",自动：使用默认设置；手动：自行指定,
+CbsSetupDxeRMB,0x9210,0x9210,260,"Auto: Follow default setting, Manual: Manually specify","自动：使用默认设置；手动：自行指定
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,261,TrdrdSc,TrdrdSc,
-CbsSetupDxeRMB,0x9210,0x9210,262,Specifies the Read to Read turnaround timing in the same chipselect. Valid values: 0x1 ~ 0xF. The value is in hex.,设置同一片选内的读取到读取转换时序。有效值：0x1～0xF。数值为十六进制。,
+CbsSetupDxeRMB,0x9210,0x9210,262,Specifies the Read to Read turnaround timing in the same chipselect. Valid values: 0x1 ~ 0xF. The value is in hex.,"设置同一片选内的读取到读取转换时序。有效值：0x1～0xF。数值为十六进制。
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,263,TrdrdSd Ctrl,TrdrdSd Ctrl,
-CbsSetupDxeRMB,0x9210,0x9210,264,"Auto: Follow default setting, Manual: Manually specify",自动：使用默认设置；手动：自行指定,
+CbsSetupDxeRMB,0x9210,0x9210,264,"Auto: Follow default setting, Manual: Manually specify","自动：使用默认设置；手动：自行指定
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,265,TrdrdSd,TrdrdSd,
-CbsSetupDxeRMB,0x9210,0x9210,266,Specifies the Read to Read turnaround timing in the same DIMM. Valid values: 0x1 ~ 0xF. The value is in hex.,设置同一 DIMM 内的读取到读取转换时序。有效值：0x1～0xF。数值为十六进制。,
+CbsSetupDxeRMB,0x9210,0x9210,266,Specifies the Read to Read turnaround timing in the same DIMM. Valid values: 0x1 ~ 0xF. The value is in hex.,"设置同一 DIMM 内的读取到读取转换时序。有效值：0x1～0xF。数值为十六进制。
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,267,TrdrdDd Ctrl,TrdrdDd Ctrl,
-CbsSetupDxeRMB,0x9210,0x9210,268,"Auto: Follow default setting, Manual: Manually specify",自动：使用默认设置；手动：自行指定,
+CbsSetupDxeRMB,0x9210,0x9210,268,"Auto: Follow default setting, Manual: Manually specify","自动：使用默认设置；手动：自行指定
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,269,TrdrdDd,TrdrdDd,
-CbsSetupDxeRMB,0x9210,0x9210,270,Specifies the Read and Read turnaround timing in a different DIMM. Valid values: 0x1 ~ 0xF. The value is in hex.,设置不同 DIMM 间的读取到读取转换时序。有效值：0x1～0xF。数值为十六进制。,
+CbsSetupDxeRMB,0x9210,0x9210,270,Specifies the Read and Read turnaround timing in a different DIMM. Valid values: 0x1 ~ 0xF. The value is in hex.,"设置不同 DIMM 间的读取到读取转换时序。有效值：0x1～0xF。数值为十六进制。
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,271,TwrwrScL Ctrl,TwrwrScL Ctrl,
-CbsSetupDxeRMB,0x9210,0x9210,272,"Auto: Follow default setting, Manual: Manually specify",自动：使用默认设置；手动：自行指定,
+CbsSetupDxeRMB,0x9210,0x9210,272,"Auto: Follow default setting, Manual: Manually specify","自动：使用默认设置；手动：自行指定
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,273,TwrwrScL,TwrwrScL,
-CbsSetupDxeRMB,0x9210,0x9210,274,"Specifies the CAS to CAS Delay Time, same bank group. Valide values: 0x1 ~ 0x3F. The value is in hex.",设置同一存储体组内的 CAS 到 CAS 延迟时间。有效值：0x1～0x3F。数值为十六进制。,
+CbsSetupDxeRMB,0x9210,0x9210,274,"Specifies the CAS to CAS Delay Time, same bank group. Valide values: 0x1 ~ 0x3F. The value is in hex.","设置同一存储体组内的 CAS 到 CAS 延迟时间。有效值：0x1～0x3F。数值为十六进制。
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,275,TwrwrSc Ctrl,TwrwrSc Ctrl,
-CbsSetupDxeRMB,0x9210,0x9210,276,"Auto: Follow default setting, Manual: Manually specify",自动：使用默认设置；手动：自行指定,
+CbsSetupDxeRMB,0x9210,0x9210,276,"Auto: Follow default setting, Manual: Manually specify","自动：使用默认设置；手动：自行指定
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,277,TwrwrSc,TwrwrSc,
-CbsSetupDxeRMB,0x9210,0x9210,278,Specifies the Write to Write turnaround timing in the same chipselect. Valid values: 0x1 ~ 0xF. The value is in hex.,设置同一片选内的写入到写入转换时序。有效值：0x1～0xF。数值为十六进制。,
+CbsSetupDxeRMB,0x9210,0x9210,278,Specifies the Write to Write turnaround timing in the same chipselect. Valid values: 0x1 ~ 0xF. The value is in hex.,"设置同一片选内的写入到写入转换时序。有效值：0x1～0xF。数值为十六进制。
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,279,TwrwrSd Ctrl,TwrwrSd Ctrl,
-CbsSetupDxeRMB,0x9210,0x9210,280,"Auto: Follow default setting, Manual: Manually specify",自动：使用默认设置；手动：自行指定,
+CbsSetupDxeRMB,0x9210,0x9210,280,"Auto: Follow default setting, Manual: Manually specify","自动：使用默认设置；手动：自行指定
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,281,TwrwrSd,TwrwrSd,
-CbsSetupDxeRMB,0x9210,0x9210,282,Specifies the Write to Write turnaround timing in the same DIMM. Valid values: 0x1 ~ 0xF. The value is in hex.,设置同一 DIMM 内的写入到写入转换时序。有效值：0x1～0xF。数值为十六进制。,
+CbsSetupDxeRMB,0x9210,0x9210,282,Specifies the Write to Write turnaround timing in the same DIMM. Valid values: 0x1 ~ 0xF. The value is in hex.,"设置同一 DIMM 内的写入到写入转换时序。有效值：0x1～0xF。数值为十六进制。
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,283,TwrwrDd Ctrl,TwrwrDd Ctrl,
-CbsSetupDxeRMB,0x9210,0x9210,284,"Auto: Follow default setting, Manual: Manually specify",自动：使用默认设置；手动：自行指定,
+CbsSetupDxeRMB,0x9210,0x9210,284,"Auto: Follow default setting, Manual: Manually specify","自动：使用默认设置；手动：自行指定
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,285,TwrwrDd,TwrwrDd,
-CbsSetupDxeRMB,0x9210,0x9210,286,Specifies the Write to Write turnaround timing in a different DIMM. Valid values: 0x1 ~ 0xF. The value is in hex.,设置不同 DIMM 间的写入到写入转换时序。有效值：0x1～0xF。数值为十六进制。,
+CbsSetupDxeRMB,0x9210,0x9210,286,Specifies the Write to Write turnaround timing in a different DIMM. Valid values: 0x1 ~ 0xF. The value is in hex.,"设置不同 DIMM 间的写入到写入转换时序。有效值：0x1～0xF。数值为十六进制。
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,287,Twrrd Ctrl,Twrrd Ctrl,
-CbsSetupDxeRMB,0x9210,0x9210,288,"Auto: Follow default setting, Manual: Manually specify",自动：使用默认设置；手动：自行指定,
+CbsSetupDxeRMB,0x9210,0x9210,288,"Auto: Follow default setting, Manual: Manually specify","自动：使用默认设置；手动：自行指定
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,289,Twrrd,Twrrd,
-CbsSetupDxeRMB,0x9210,0x9210,290,Specifies the Write to Read turnaround timing. Valid values: 0x1 ~ 0xF. The value is in hex.,设置写入到读取转换时序。有效值：0x1～0xF。数值为十六进制。,
+CbsSetupDxeRMB,0x9210,0x9210,290,Specifies the Write to Read turnaround timing. Valid values: 0x1 ~ 0xF. The value is in hex.,"设置写入到读取转换时序。有效值：0x1～0xF。数值为十六进制。
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,291,Trdwr Ctrl,Trdwr Ctrl,
-CbsSetupDxeRMB,0x9210,0x9210,292,"Auto: Follow default setting, Manual: Manually specify",自动：使用默认设置；手动：自行指定,
+CbsSetupDxeRMB,0x9210,0x9210,292,"Auto: Follow default setting, Manual: Manually specify","自动：使用默认设置；手动：自行指定
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,293,Trdwr,Trdwr,
-CbsSetupDxeRMB,0x9210,0x9210,294,Specifies the Read to Write Turnaround Timing. Valid value: 0x1 ~ 0x1F. The value is in hex.,设置读取到写入转换时序。有效值：0x1～0x1F。数值为十六进制。,
+CbsSetupDxeRMB,0x9210,0x9210,294,Specifies the Read to Write Turnaround Timing. Valid value: 0x1 ~ 0x1F. The value is in hex.,"设置读取到写入转换时序。有效值：0x1～0x1F。数值为十六进制。
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,295,Processor CA drive strengths,处理器 CA 驱动强度,
 CbsSetupDxeRMB,0x9210,0x9210,296,Select the drive strength for all CA0-13 IOs,设置所有 CA0–CA13 IO 的驱动强度,
 CbsSetupDxeRMB,0x9210,0x9210,297,120.0 Ohm,120.0 欧姆,
@@ -348,10 +420,12 @@ CbsSetupDxeRMB,0x9210,0x9210,326,28.2 ohm,28.2 欧姆,
 CbsSetupDxeRMB,0x9210,0x9210,327,26.7 ohm,26.7 欧姆,
 CbsSetupDxeRMB,0x9210,0x9210,328,25.3 ohm,25.3 欧姆,
 CbsSetupDxeRMB,0x9210,0x9210,329,Dram DQ drive strengths,DRAM DQ 驱动强度,
-CbsSetupDxeRMB,0x9210,0x9210,330,Selects the Dram Pull-up and Pull-Down Output Driver Impedance for all DQ and DMI IOs,设置所有 DQ 和 DMI IO 的 DRAM 上拉与下拉输出驱动器阻抗,
+CbsSetupDxeRMB,0x9210,0x9210,330,Selects the Dram Pull-up and Pull-Down Output Driver Impedance for all DQ and DMI IOs,"设置所有 DQ 和 DMI IO 的 DRAM 上拉与下拉输出驱动器阻抗
+此项用于匹配内存信号特性；除非有平台/内存厂商给出的参数，否则保持默认。",
 CbsSetupDxeRMB,0x9210,0x9210,331,34 ohm,34 欧姆,
 CbsSetupDxeRMB,0x9210,0x9210,332,Dram ODT impedance RTT_NOM_WR,DRAM ODT 阻抗 RTT_NOM_WR,
-CbsSetupDxeRMB,0x9210,0x9210,333,Select the DRAMs On-die Termination impedance for RTT_NOM_WR,设置 RTT_NOM_WR 的 DRAM 片上终端阻抗,
+CbsSetupDxeRMB,0x9210,0x9210,333,Select the DRAMs On-die Termination impedance for RTT_NOM_WR,"设置 RTT_NOM_WR 的 DRAM 片上终端阻抗
+此项用于匹配内存信号特性；除非有平台/内存厂商给出的参数，否则保持默认。",
 CbsSetupDxeRMB,0x9210,0x9210,334,RTT_OFF,RTT_OFF,
 CbsSetupDxeRMB,0x9210,0x9210,335,RZQ (240),RZQ (240),
 CbsSetupDxeRMB,0x9210,0x9210,336,RZQ/2 (120),RZQ/2 (120),
@@ -361,13 +435,17 @@ CbsSetupDxeRMB,0x9210,0x9210,339,RZQ/5 (48),RZQ/5 (48),
 CbsSetupDxeRMB,0x9210,0x9210,340,RZQ/6 (40),RZQ/6 (40),
 CbsSetupDxeRMB,0x9210,0x9210,341,RZQ/7 (34),RZQ/7 (34),
 CbsSetupDxeRMB,0x9210,0x9210,342,Dram ODT impedance RTT_NOM_RD,DRAM ODT 阻抗 RTT_NOM_RD,
-CbsSetupDxeRMB,0x9210,0x9210,343,Select the DRAMs On-die Termination impedance for RTT_NOM_RD,设置 RTT_NOM_RD 的 DRAM 片上终端阻抗,
+CbsSetupDxeRMB,0x9210,0x9210,343,Select the DRAMs On-die Termination impedance for RTT_NOM_RD,"设置 RTT_NOM_RD 的 DRAM 片上终端阻抗
+此项用于匹配内存信号特性；除非有平台/内存厂商给出的参数，否则保持默认。",
 CbsSetupDxeRMB,0x9210,0x9210,344,Dram ODT impedance RTT_WR,DRAM ODT 阻抗 RTT_WR,
-CbsSetupDxeRMB,0x9210,0x9210,345,Select the DRAMs On-die Termination impedance for RTT_WR,设置 RTT_WR 的 DRAM 片上终端阻抗,
+CbsSetupDxeRMB,0x9210,0x9210,345,Select the DRAMs On-die Termination impedance for RTT_WR,"设置 RTT_WR 的 DRAM 片上终端阻抗
+此项用于匹配内存信号特性；除非有平台/内存厂商给出的参数，否则保持默认。",
 CbsSetupDxeRMB,0x9210,0x9210,346,Dram ODT impedance RTT_PARK,DRAM ODT 阻抗 RTT_PARK,
-CbsSetupDxeRMB,0x9210,0x9210,347,Select the DRAMs On-die Termination impedance for RTT_PARK,设置 RTT_PARK 的 DRAM 片上终端阻抗,
+CbsSetupDxeRMB,0x9210,0x9210,347,Select the DRAMs On-die Termination impedance for RTT_PARK,"设置 RTT_PARK 的 DRAM 片上终端阻抗
+此项用于匹配内存信号特性；除非有平台/内存厂商给出的参数，否则保持默认。",
 CbsSetupDxeRMB,0x9210,0x9210,348,Dram ODT impedance DQS_RTT_PARK,DRAM ODT 阻抗 DQS_RTT_PARK,
-CbsSetupDxeRMB,0x9210,0x9210,349,Select the DRAMs On-die Termination impedance for DQS_RTT_PARK,设置 DQS_RTT_PARK 的 DRAM 片上终端阻抗,
+CbsSetupDxeRMB,0x9210,0x9210,349,Select the DRAMs On-die Termination impedance for DQS_RTT_PARK,"设置 DQS_RTT_PARK 的 DRAM 片上终端阻抗
+此项用于匹配内存信号特性；除非有平台/内存厂商给出的参数，否则保持默认。",
 CbsSetupDxeRMB,0x9210,0x9210,350,DDR Power Options,DDR 电源 选项,
 CbsSetupDxeRMB,0x9210,0x9210,351,Power Down Enable,内存掉电模式启用,
 CbsSetupDxeRMB,0x9210,0x9210,352,Enable or disable DDR power down mode,启用或禁用 DDR 断电模式,
@@ -375,13 +453,15 @@ CbsSetupDxeRMB,0x9210,0x9210,353,Disable Memory Error Injection,禁用内存错�
 CbsSetupDxeRMB,0x9210,0x9210,354,True: UMC::CH::MiscCfg[DisErrInj]=1,真: UMC::CH::MiscCfg[DisErrInj]=1,
 CbsSetupDxeRMB,0x9210,0x9210,355,DDR ECC Configuration,DDR ECC 配置,
 CbsSetupDxeRMB,0x9210,0x9210,356,ECC,ECC,
-CbsSetupDxeRMB,0x9210,0x9210,357,Use this option to enable / disable ECC. Auto will set ECC to enable.,使用此选项启用或禁用 ECC。选择“自动”将启用 ECC。,
+CbsSetupDxeRMB,0x9210,0x9210,357,Use this option to enable / disable ECC. Auto will set ECC to enable.,"使用此选项启用或禁用 ECC。选择“自动”将启用 ECC。
+仅在内存与平台支持该功能时调整；禁用后可能失去相应的错误检测/纠正能力。",
 CbsSetupDxeRMB,0x9210,0x9210,358,TSME,TSME,
 CbsSetupDxeRMB,0x9210,0x9210,359,No help string,无帮助说明,
 CbsSetupDxeRMB,0x9210,0x9210,360,Data Scramble,数据扰码,
 CbsSetupDxeRMB,0x9210,0x9210,361,Data scrambling: DataScrambleEn,数据扰码：DataScrambleEn,
 CbsSetupDxeRMB,0x9210,0x9210,362,Chipselect Interleaving,片选交错,
-CbsSetupDxeRMB,0x9210,0x9210,363,Interleave memory blocks across the DRAM chip selects for node 0.,在节点 0 的 DRAM 片选之间交错内存块。,
+CbsSetupDxeRMB,0x9210,0x9210,363,Interleave memory blocks across the DRAM chip selects for node 0.,"在节点 0 的 DRAM 片选之间交错内存块。
+此项改变固件的内存地址布局；操作系统和平台对映射的支持需匹配，普通使用保持默认。",
 CbsSetupDxeRMB,0x9210,0x9210,364,Address Hash Bank,存储体地址哈希,
 CbsSetupDxeRMB,0x9210,0x9210,365,Enable or disable bank address hashing,启用或禁用存储体地址哈希,
 CbsSetupDxeRMB,0x9210,0x9210,366,Address Hash CS,CS 地址哈希,
@@ -398,29 +478,34 @@ Auto : default
 1 : Legacy PDA enumeration mode","指定 PDA 枚举模式。
 自动：默认值。
 0：连续切换 DQS 的 PDA 枚举模式。
-1：传统 PDA 枚举模式。",
+1：传统 PDA 枚举模式。
+这是处理器或主板相关的固件参数，适用范围由平台实现决定；不确定时保持自动或默认值。",
 CbsSetupDxeRMB,0x9210,0x9210,375,Toggling PDA enumeration mode,切换 PDA 枚举模式,
 CbsSetupDxeRMB,0x9210,0x9210,376,Legacy PDA enumeration mode,传统 PDA 枚举模式,
 CbsSetupDxeRMB,0x9210,0x9210,377,MBIST Enable,MBIST 启用,
 CbsSetupDxeRMB,0x9210,0x9210,378,Enable or disable Memory MBIST,启用或禁用 内存 MBIST,
 CbsSetupDxeRMB,0x9210,0x9210,379,MBIST Test Mode,MBIST 测试模式,
-CbsSetupDxeRMB,0x9210,0x9210,380,Select MBIST Test Mode -Interface Mode (Tests Single and Multiple CS transactions and Basic Connectivity) or Data Eye Mode (Measures Voltage vs. Timing),选择 MBIST 测试模式：接口模式（测试单个和多个 CS 事务及基本连通性）或数据眼图模式（测量电压与时序关系）。,
+CbsSetupDxeRMB,0x9210,0x9210,380,Select MBIST Test Mode -Interface Mode (Tests Single and Multiple CS transactions and Basic Connectivity) or Data Eye Mode (Measures Voltage vs. Timing),"选择 MBIST 测试模式：接口模式（测试单个和多个 CS 事务及基本连通性）或数据眼图模式（测量电压与时序关系）。
+这是内存诊断/训练参数；仅在运行对应测试时调整，日常使用保持默认。",
 CbsSetupDxeRMB,0x9210,0x9210,381,Interface Mode,接口模式,
 CbsSetupDxeRMB,0x9210,0x9210,382,Data Eye Mode,数据眼图模式,
 CbsSetupDxeRMB,0x9210,0x9210,383,Both,两者,
 CbsSetupDxeRMB,0x9210,0x9210,384,MBIST Aggressors,MBIST 干扰项,
 CbsSetupDxeRMB,0x9210,0x9210,385,Enable or disable MBIST Aggressor test,启用或禁用 MBIST 攻击者测试,
 CbsSetupDxeRMB,0x9210,0x9210,386,MBIST Per Bit Slave Die Reporting,MBIST 从属裸片逐位报告,
-CbsSetupDxeRMB,0x9210,0x9210,387,"Reports 2D Data Eye Results in ABL Log for each DQ, Chipselect, and Channel",在 ABL 日志中报告每个 DQ、片选和通道的 2D 数据眼图结果。,
+CbsSetupDxeRMB,0x9210,0x9210,387,"Reports 2D Data Eye Results in ABL Log for each DQ, Chipselect, and Channel","在 ABL 日志中报告每个 DQ、片选和通道的 2D 数据眼图结果。
+这是内存诊断/训练参数；仅在运行对应测试时调整，日常使用保持默认。",
 CbsSetupDxeRMB,0x9210,0x9210,388,DDR Data Eye,设置项,
 CbsSetupDxeRMB,0x9210,0x9210,389,Pattern Select,图样选择,
 CbsSetupDxeRMB,0x9210,0x9210,390,No help string,无帮助说明,
 CbsSetupDxeRMB,0x9210,0x9210,391,PRBS,PRBS,
 CbsSetupDxeRMB,0x9210,0x9210,392,SSO,SSO,
 CbsSetupDxeRMB,0x9210,0x9210,393,Pattern Length,图样长度,
-CbsSetupDxeRMB,0x9210,0x9210,394,This token helps to determine the pattern length. The possible options are N=3...12,此选项用于确定模式长度。可选值：N=3…12。,
+CbsSetupDxeRMB,0x9210,0x9210,394,This token helps to determine the pattern length. The possible options are N=3...12,"此选项用于确定模式长度。可选值：N=3…12。
+这是内存诊断/训练参数；仅在运行对应测试时调整，日常使用保持默认。",
 CbsSetupDxeRMB,0x9210,0x9210,395,Aggressor Channel,干扰通道,
-CbsSetupDxeRMB,0x9210,0x9210,396,"This helps read the aggressors channels. If it is enabled, you can read from one or more than one aggressor channel. The default is set to disabled.",此选项用于读取干扰通道。启用后可读取一个或多个干扰通道；默认禁用。,
+CbsSetupDxeRMB,0x9210,0x9210,396,"This helps read the aggressors channels. If it is enabled, you can read from one or more than one aggressor channel. The default is set to disabled.","此选项用于读取干扰通道。启用后可读取一个或多个干扰通道；默认禁用。
+这是内存诊断/训练参数；仅在运行对应测试时调整，日常使用保持默认。",
 CbsSetupDxeRMB,0x9210,0x9210,397,1 Aggressor Channel,1 个攻击通道,
 CbsSetupDxeRMB,0x9210,0x9210,398,3 Aggressor Channels,3 个干扰通道,
 CbsSetupDxeRMB,0x9210,0x9210,399,7 Aggressor Channels,7 个干扰通道,
@@ -438,7 +523,8 @@ CbsSetupDxeRMB,0x9210,0x9210,410,Active Memory Timing Settings,当前内存时�
 CbsSetupDxeRMB,0x9210,0x9210,411,Maximum Memory Data Clock Speed,最大内存数据时钟速度,
 CbsSetupDxeRMB,0x9210,0x9210,412,"Specifies the maximum memory target speed in MT/s.
 The system will automatically limit to the highest supported speed if user input exceeds the maximum supported speed.","指定最大内存目标速度（MT/s）。
-用户输入超过支持上限时，系统会自动限制为最高支持速度。",
+用户输入超过支持上限时，系统会自动限制为最高支持速度。
+提高目标速率可能导致内存训练失败或系统不稳定；仅使用内存与平台支持的值。",
 CbsSetupDxeRMB,0x9210,0x9210,413,3200MT/s,3200MT/s,
 CbsSetupDxeRMB,0x9210,0x9210,414,4267MT/s,4267MT/s,
 CbsSetupDxeRMB,0x9210,0x9210,415,5500MT/s,5500MT/s,

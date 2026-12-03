@@ -11,7 +11,7 @@
         },
         "STR_SECUREBOOT_HELP": {
           "source": "Press <Enter> to select Secure Boot options.",
-          "translation": "按 <Enter> 键选择安全启动选项。"
+          "translation": "进入此页可查看状态或管理密钥，本身不会改动设置。密钥变更会影响 EFI 启动文件的信任判断；不熟悉时请勿修改。"
         },
         "STR_NULL": {
           "source": "",
@@ -27,7 +27,7 @@
         },
         "STR_SECURE_BOOT_STATE_HELP": {
           "source": "Current Secure Boot state: enabled or disabled.",
-          "translation": "当前安全启动状态：已启用或已禁用。"
+          "translation": "仅显示当前安全启动状态，不会更改设置。"
         },
         "STR_SECURE_BOOT_STATE_CONTENT": {
           "source": " ",
@@ -39,11 +39,11 @@
         },
         "STR_SECURE_BOOT_HELP": {
           "source": "Enable/Disable the Secure Boot feature after platform reset",
-          "translation": "平台重置后启用或禁用安全启动功能。"
+          "translation": "设置重启后是否启用安全启动。启用时会验证 EFI 启动程序；密钥不信任或签名已撤销的程序可能无法启动。"
         },
         "STR_SECURE_RESET_TO_DEFAULTS_HELP": {
           "source": "Enroll keys with data from default variables",
-          "translation": "使用默认变量中的数据注册密钥"
+          "translation": "清除当前密钥并尝试恢复固件默认值；自定义信任项会丢失，可能改变哪些 EFI 系统可以启动。"
         },
         "STR_SECURE_RESET_TO_DEFAULTS": {
           "source": "Reset Secure Boot Keys",
@@ -51,7 +51,7 @@
         },
         "STR_RESET_TO_DEFAULTS_POPUP": {
           "source": "Secure Boot Keys & databases will be initialized from defaults.\r\n Are you sure?",
-          "translation": "安全启动密钥和数据库将使用默认值初始化。\r\n 确定要继续吗？"
+          "translation": "将清除当前安全启动密钥和数据库，并尝试恢复固件默认值；自定义信任项会丢失，某些 EFI 系统可能无法启动。\r\n 确定继续吗？"
         },
         "STR_SECURE_BOOT_ENROLL_SIGNATURE": {
           "source": "Enroll Signature",
@@ -83,11 +83,11 @@
         },
         "STR_SECURE_BOOT_DELETE_ALL_DATA_HELP": {
           "source": "All signature data will be deleted, no matter how many signature data have you checked.",
-          "translation": "无论已选中多少条签名数据，都将删除全部签名数据。"
+          "translation": "删除当前列表中的全部签名项，不受勾选状态影响。信任或撤销规则会改变；执行前确认当前数据库。"
         },
         "STR_SECURE_BOOT_DELETE_CHECK_DATA_HELP": {
           "source": "All checked signature data will be deleted.",
-          "translation": "删除所有已选中的签名数据。"
+          "translation": "仅删除已勾选的签名项。删除 DB 项可能影响启动信任；删除 DBX 项会改变撤销规则。"
         },
         "STR_SECURE_BOOT_SIGNATURE_GUID": {
           "source": "Signature GUID",
@@ -95,7 +95,7 @@
         },
         "STR_SECURE_BOOT_SIGNATURE_GUID_HELP": {
           "source": "Input digit character in 11111111-2222-3333-4444-1234567890ab format.",
-          "translation": "请输入 11111111-2222-3333-4444-1234567890ab 格式的数字字符。"
+          "translation": "填写此签名条目的所有者 GUID（用于记录条目归属，不代表证书或签名本身），格式为 8-4-4-4-12 位十六进制。"
         },
         "STR_SECURE_BOOT_ADD_SIGNATURE_FILE": {
           "source": "Enroll Signature Using File",
@@ -107,7 +107,7 @@
         },
         "STR_DBX_CERTIFICATE_FORMAT_HELP": {
           "source": "X509 DER-Cert enrolled. Select different option to enroll it into DBX.",
-          "translation": "X509 DER 证书已注册。请选择其他选项将其注册到 DBX。"
+          "translation": "选择写入 DBX 的证书表示形式。DBX 项会拒绝匹配的启动文件；仅导入已确认需要撤销的证书。"
         },
         "STR_DBX_CERTIFICATE_FORMAT_SHA256": {
           "source": "X509 CERT SHA256",
@@ -127,7 +127,7 @@
         },
         "STR_DBX_PE_IMAGE_FORMAT_HELP": {
           "source": "PE image enrolled. Use SHA256 hash to enroll it into DBX",
-          "translation": "PE 映像已注册。请使用 SHA256 哈希将其注册到 DBX。"
+          "translation": "当前文件是 EFI 可执行映像；此处将其 SHA-256 摘要加入 DBX，使匹配映像无法通过安全启动验证。"
         },
         "STR_DBX_PE_FORMAT_SHA256": {
           "source": "PE Image SHA256",
@@ -135,7 +135,7 @@
         },
         "STR_DBX_AUTH_2_FORMAT_HELP": {
           "source": "VARIABLE_AUTHENTICATION_2 binary enrolled. Use raw binary to enroll it into DBX",
-          "translation": "VARIABLE_AUTHENTICATION_2 二进制数据已注册。请使用原始二进制数据将其注册到 DBX。"
+          "translation": "当前选择的是认证变量原始数据。以此形式写入 DBX 会拒绝匹配的签名数据；确认来源和格式后再执行。"
         },
         "STR_DBX_AUTH_2_FORMAT": {
           "source": "VARIABLE_AUTHENTICATION_2",
@@ -147,7 +147,7 @@
         },
         "STR_CERTIFICATE_REVOCATION_TIME_HELP": {
           "source": "Input the revocation time of the certificate",
-          "translation": "输入证书的撤销时间"
+          "translation": "设置 DBX 中证书哈希的撤销生效时间；时间填错可能让本应拒绝的文件仍可启动，或提前拒绝有效文件。"
         },
         "STR_CERTIFICATE_REVOCATION_DATE_PROMPT": {
           "source": "  Revocation Date",
@@ -155,7 +155,7 @@
         },
         "STR_CERTIFICATE_REVOCATION_DATE_HELP": {
           "source": "Input the revocation date of the certificate",
-          "translation": "输入证书的撤销日期"
+          "translation": "设置 DBX 中证书哈希的撤销生效日期；日期填错可能让本应拒绝的文件仍可启动，或提前拒绝有效文件。"
         },
         "STR_ALWAYS_CERTIFICATE_REVOCATION_PROMPT": {
           "source": "Always Revocation",
@@ -163,7 +163,7 @@
         },
         "STR_ALWAYS_CERTIFICATE_REVOCATION_HELP": {
           "source": "Indicate whether the certificate is always revoked.",
-          "translation": "指定是否始终撤销此证书。"
+          "translation": "启用后不设置撤销时间，按始终撤销处理；证书匹配的 EFI 文件将被拒绝。"
         },
         "STR_SAVE_SIGNATURE_FILE": {
           "source": "Save Signature File",
@@ -187,7 +187,7 @@
         },
         "STR_SECURE_BOOT_MODE_HELP": {
           "source": "Secure Boot Mode: Custom Mode or Standard Mode",
-          "translation": "安全启动模式：自定义模式或标准模式"
+          "translation": "标准模式按标准流程管理密钥；自定义模式允许手动增删密钥。误改 PK 或签名列表可能关闭保护或阻止系统启动。"
         },
         "STR_STANDARD_MODE": {
           "source": "Standard Mode",
@@ -203,7 +203,7 @@
         },
         "STR_SECURE_BOOT_OPTION_HELP": {
           "source": "Enter into Custom Secure Boot Options Form",
-          "translation": "打开自定义安全启动选项表单"
+          "translation": "管理 PK、KEK、DB、DBX、DBT 等密钥和签名列表，控制 EFI 程序信任与时间戳验证；误改可能阻止启动。"
         },
         "STR_SECURE_BOOT_OPTION_TITLE": {
           "source": "Custom Secure Boot Options",
@@ -215,7 +215,7 @@
         },
         "STR_SECURE_BOOT_PK_OPTION_HELP": {
           "source": "Enroll/Delete PK",
-          "translation": "注册或删除 PK"
+          "translation": "PK 是平台信任根；删除会禁用安全启动。仅在准备重新注册密钥时操作。"
         },
         "STR_SECURE_BOOT_KEK_OPTION": {
           "source": "KEK Options",
@@ -223,7 +223,7 @@
         },
         "STR_SECURE_BOOT_KEK_OPTION_HELP": {
           "source": "Enroll/Delete KEK",
-          "translation": "注册或删除 KEK"
+          "translation": "KEK 授权更新 DB、DBX 等签名数据库。删除密钥可能使对应来源无法再更新这些列表。"
         },
         "STR_SECURE_BOOT_DB_OPTION": {
           "source": "DB Options",
@@ -231,7 +231,7 @@
         },
         "STR_SECURE_BOOT_DB_OPTION_HELP": {
           "source": "Enroll/Delete Signature",
-          "translation": "注册或删除签名"
+          "translation": "DB 列出允许启动的签名。删除当前系统启动文件所用签名，可能导致系统无法启动。"
         },
         "STR_SECURE_BOOT_DBX_OPTION": {
           "source": "DBX Options",
@@ -239,7 +239,7 @@
         },
         "STR_SECURE_BOOT_DBX_OPTION_HELP": {
           "source": "Enroll/Delete DBX",
-          "translation": "注册或删除 DBX"
+          "translation": "DBX 列出已撤销的签名。新增条目会拒绝对应 EFI 文件；误加可能阻止当前系统启动。"
         },
         "STR_SECURE_BOOT_DBT_OPTION": {
           "source": "DBT Options",
@@ -247,7 +247,7 @@
         },
         "STR_SECURE_BOOT_DBT_OPTION_HELP": {
           "source": "Enroll/Delete DBT",
-          "translation": "注册或删除 DBT"
+          "translation": "DBT 保存用于验证签名时间戳的证书。修改可能影响依赖时间戳的 EFI 签名验证。"
         },
         "STR_ENROLL_PK": {
           "source": "Enroll PK",
@@ -255,7 +255,7 @@
         },
         "STR_ENROLL_PK_HELP": {
           "source": "Enter into Enroll PK Form",
-          "translation": "打开 PK 注册表单"
+          "translation": "注册平台密钥 PK，用于授权管理密钥 KEK；更换错误密钥可能使你无法按原方式更新 KEK 和签名数据库。"
         },
         "STR_SAVE_PK_FILE": {
           "source": "Save PK file",
@@ -271,7 +271,7 @@
         },
         "STR_DELETE_PK_HELP": {
           "source": "Choose to Delete PK, Otherwise keep the PK",
-          "translation": "选择删除 PK，否则保留 PK"
+          "translation": "删除 PK 会禁用安全启动并进入密钥设置状态。仅在准备重建密钥链时确认删除。"
         },
         "STR_ENROLL_PK_TITLE": {
           "source": "Enroll PK",
@@ -283,7 +283,7 @@
         },
         "STR_ENROLL_KEK_HELP": {
           "source": "Enter into Enroll KEK Form",
-          "translation": "打开 KEK 注册表单"
+          "translation": "添加可授权更新安全启动签名数据库的 KEK。仅导入可信来源的密钥。"
         },
         "STR_DELETE_KEK": {
           "source": "Delete KEK",
@@ -291,7 +291,7 @@
         },
         "STR_DELETE_KEK_HELP": {
           "source": "Enter into Delete KEK Form",
-          "translation": "打开 KEK 删除表单"
+          "translation": "删除所选 KEK 会撤销其更新签名数据库的授权；确认不再需要该密钥后再操作。"
         },
         "STR_ENROLL_KEK_TITLE": {
           "source": "Enroll KEK",
@@ -307,7 +307,7 @@
         },
         "STR_FORM_ENROLL_KEK_FROM_FILE_TITLE_HELP": {
           "source": "Read the public key of KEK from file",
-          "translation": "从文件读取 KEK 公钥"
+          "translation": "从所选文件读取 KEK 公钥并加入密钥交换密钥列表；只选可信来源的证书文件。"
         },
         "STR_FILE_EXPLORER_TITLE@2": {
           "source": "File Explorer",
@@ -446,7 +446,7 @@
         },
         "STR_FORM_HELP": {
           "source": "List all the Driver Health instances to manage",
-          "translation": "列出所有可管理的驱动程序健康实例"
+          "translation": "列出固件报告需维护或修复的设备驱动。选择条目查看该驱动提供的修复或配置操作。"
         },
         "STR_NULL": {
           "source": "",
@@ -497,7 +497,7 @@
         },
         "STR_FORMSET_HELP": {
           "source": "Change various OVMF platform settings.",
-          "translation": "更改各项 OVMF 平台设置。"
+          "translation": "查看并调整 OVMF 图形控制台的下次启动分辨率；更改只影响该虚拟机固件显示。"
         },
         "STR_MAIN_FORM_TITLE": {
           "source": "OVMF Settings",
@@ -509,7 +509,7 @@
         },
         "STR_RES_CUR_HELP": {
           "source": "The preferred resolution of the Graphics Console at next boot. It might be unset, or even invalid (hence ignored) wrt. the video RAM size.",
-          "translation": "图形控制台下次启动时使用的首选分辨率。此值可能未设置，也可能无效（因此会被忽略）；具体取决于显存大小。"
+          "translation": "显示图形控制台当前记录的下次启动分辨率；只读。若显存不支持该模式，固件会忽略它。"
         },
         "STR_RES_NEXT": {
           "source": "Change Preferred Resolution for Next Boot",
@@ -517,7 +517,7 @@
         },
         "STR_RES_NEXT_HELP": {
           "source": "You can specify a new preference for the Graphics Console here. The list is filtered against the video RAM size.",
-          "translation": "可在此设置新的首选分辨率。列表会根据显存大小筛选。"
+          "translation": "选择图形控制台下次启动使用的分辨率。列表已按显存筛选；不确定时保留当前设置。"
         },
         "STR_SAVE_EXIT": {
           "source": "Commit Changes and Exit",
@@ -548,7 +548,7 @@
         },
         "STR_ISCSI_CONFIG_FORM_HELP": {
           "source": "Configure the iSCSI parameters.",
-          "translation": "配置 iSCSI 参数。"
+          "translation": "配置从网络 iSCSI 磁盘启动所需的发起端、目标地址、网络和身份验证参数；仅在使用 iSCSI 启动时更改。"
         },
         "STR_ISCSI_MAIN_FORM_TITLE": {
           "source": "iSCSI Configuration",
@@ -564,7 +564,7 @@
         },
         "STR_ISCSI_CONFIG_INIT_NAME_HELP": {
           "source": "The worldwide unique name of iSCSI Initiator. Only IQN format is accepted.",
-          "translation": "iSCSI 发起端的全球唯一名称。仅接受 IQN 格式。"
+          "translation": "设置 iSCSI 发起端的 IQN 唯一名称；须与存储端授权配置一致，否则目标可能拒绝连接。"
         },
         "STR_ISCSI_ATTEMPT_NAME": {
           "source": "iSCSI Attempt Name",
@@ -572,7 +572,7 @@
         },
         "STR_ISCSI_ATTEMPT_NAME_HELP": {
           "source": "The human name defined for this attempt.",
-          "translation": "为此尝试项定义的用户可读名称。"
+          "translation": "显示当前 iSCSI 连接方案的名称，仅用于识别；此处为只读。"
         },
         "STR_ISCSI_CONFIG_RETRY": {
           "source": "Connection Retry Count",
@@ -580,7 +580,7 @@
         },
         "STR_ISCSI_CONFIG_RETRY_HELP": {
           "source": "The minimum value is 0 and the maximum is 16. 0 means no retry.",
-          "translation": "最小值为 0，最大值为 16。0 表示不重试。"
+          "translation": "连接失败后的重试次数为 0 至 16；0 表示不重试。增加次数会延长网络启动等待时间。"
         },
         "STR_ISCSI_CONFIG_TIMEOUT": {
           "source": "Connection Establishing Timeout",
@@ -588,7 +588,7 @@
         },
         "STR_ISCSI_CONFIG_TIMEOUT_HELP": {
           "source": "The timeout value in milliseconds. The minimum value is 100 milliseconds and the maximum is 20 seconds.",
-          "translation": "超时值以毫秒为单位。最小值为 100 毫秒，最大值为 20 秒。"
+          "translation": "设置每次建立 iSCSI 连接的超时（100 毫秒至 20 秒）；网络较慢时可适当增加。"
         },
         "STR_ADD_ATTEMPT_ENTRY": {
           "source": "Add an Attempt",
@@ -604,7 +604,7 @@
         },
         "STR_DEL_ATTEMPT_ENTRY_HELP": {
           "source": "Delete one or more attempts",
-          "translation": "删除一个或多个尝试项"
+          "translation": "删除选中的 iSCSI 连接方案及其启动参数；若它是当前网络启动项，删除后将无法按该方案启动。"
         },
         "STR_ORDER_ATTEMPT_ENTRY": {
           "source": "Change Attempt Order",
@@ -616,7 +616,7 @@
         },
         "STR_ISCSI_MODE_HELP": {
           "source": "Disabled, Enabled, Enabled for MPIO",
-          "translation": "禁用、启用或为 MPIO 启用"
+          "translation": "禁用可停用该 iSCSI 方案；启用用于单路径启动，MPIO 用于配置了多路径存储的系统。"
         },
         "STR_ISCSI_MODE_DISABLED": {
           "source": "Disabled",
@@ -636,7 +636,7 @@
         },
         "STR_IP_MODE_HELP": {
           "source": "Initiator IP address is system assigned in IP6 mode. In Autoconfigure mode, iSCSI driver will attempt to connect iSCSI target via IPv4 stack, if failed then attempt IPv6 stack.",
-          "translation": "在 IP6 模式下，发起端 IP 地址由系统分配。在自动配置模式下，iSCSI 驱动程序会尝试通过 IPv4 协议栈连接目标；若失败，则会尝试 IPv6 协议栈。"
+          "translation": "选择 iSCSI 网络使用的 IP 协议。自动配置会先尝试 IPv4、再尝试 IPv6；需与网络及目标端配置相符。"
         },
         "STR_IP_MODE_IP4": {
           "source": "IP4",
@@ -656,7 +656,7 @@
         },
         "STR_AUTHEN_TYPE_HELP": {
           "source": "Authentication method: CHAP, Kerberos, or None",
-          "translation": "身份验证方式：CHAP、Kerberos 或无"
+          "translation": "选择目标支持的身份验证方式（此固件提供 CHAP 或无验证）；两端方式或凭据不匹配会导致连接失败。"
         },
         "STR_AUTHEN_TYPE_CHAP": {
           "source": "CHAP",
@@ -684,7 +684,7 @@
         },
         "STR_ISCSI_IP_ADDRESS_HELP": {
           "source": "Enter IP address in dotted-decimal notation.",
-          "translation": "请输入点分十进制格式的 IP 地址。"
+          "translation": "填写 IPv4 地址（点分十进制），需与当前网络的地址规划、子网和网关相符。"
         },
         "STR_ISCSI_TARGET_NAME": {
           "source": "  Target Name",
@@ -692,7 +692,7 @@
         },
         "STR_ISCSI_TARGET_NAME_HELP": {
           "source": "The worldwide unique name of the target. Only iqn. format is accepted.",
-          "translation": "目标的全球唯一名称。仅接受 iqn. 格式。"
+          "translation": "填写存储目标公布的 IQN 名称；名称不匹配时，发起端无法连接到预期磁盘。"
         },
         "STR_ISCSI_TARGET_ADDRESS": {
           "source": "  Target Address",
@@ -700,7 +700,7 @@
         },
         "STR_ISCSI_TARGET_ADDRESS_HELP": {
           "source": "Enter Target address in IPv4,IPv6 or URL format.You need to configure DNS server address in advance if input a URL string.",
-          "translation": "请输入 IPv4、IPv6 或 URL 格式的目标地址。如果输入 URL，请先配置 DNS 服务器地址。"
+          "translation": "填写存储目标的 IPv4、IPv6 地址或 URL；使用 URL 前配置 DNS。地址错误会导致网络启动失败。"
         },
         "STR_ISCSI_TARGET_PORT": {
           "source": "  Target Port",
@@ -712,7 +712,7 @@
         },
         "STR_ISCSI_BOOT_LUN_HELP": {
           "source": "Hexadecimal representation of the LU number. Examples are: 4752-3A4F-6b7e-2F99, 6734-9-156f-127, 4186-9",
-          "translation": "LU 编号的十六进制表示。示例：4752-3A4F-6b7e-2F99、6734-9-156f-127、4186-9"
+          "translation": "填写目标磁盘的 LUN 十六进制编号；须与存储端分配给此启动主机的编号一致。"
         },
         "STR_ISCSI_ENABLE_DHCP": {
           "source": "Enable DHCP",
@@ -728,7 +728,7 @@
         },
         "STR_CHAP_TYPE_HELP": {
           "source": "None, One way CHAP or mutual CHAP",
-          "translation": "无、单向 CHAP 或双向 CHAP"
+          "translation": "选择 CHAP 单向或双向验证；双向验证还需目标端提供反向凭据。两端设置不一致会连接失败。"
         },
         "STR_CHAP_TYPE_UNI": {
           "source": "One way",
@@ -748,7 +748,7 @@
         },
         "STR_ISCSI_CHAP_SECRET_HELP": {
           "source": "The minimum length is 12 bytes and the maximum length is 16 bytes.",
-          "translation": "最小长度为 12 字节，最大长度为 16 字节。"
+          "translation": "输入与目标端一致的 CHAP 密钥，长度为 12 至 16 字节；不匹配会导致身份验证失败。"
         },
         "STR_ISCSI_REVERSE_CHAP_NAME": {
           "source": "    Reverse CHAP Name",
@@ -768,7 +768,7 @@
         },
         "STR_SAVE_CHANGES_HELP": {
           "source": "Must reboot system manually for changes to take place.",
-          "translation": "必须手动重启系统后，更改才会生效。"
+          "translation": "保存 iSCSI 参数；按固件提示重启后生效。错误的网络或目标参数会使网络启动失败。"
         },
         "STR_NULL": {
           "source": "",
@@ -788,7 +788,7 @@
         },
         "STR_ISCSI_CONFIG_ISID_HELP": {
           "source": "OUI-format ISID in 6 bytes, default value are derived from MAC address. Only last 3 bytes are configurable. Example: update 0ABBCCDDEEFF to 0ABBCCF07901 by input F07901.",
-          "translation": "OUI 格式的 ISID，长度为 6 字节，默认值根据 MAC 地址生成。只能配置最后 3 个字节。例如，将 0ABBCCDDEEFF 更新为 0ABBCCF07901 时，请输入 F07901。"
+          "translation": "设置 iSCSI 会话标识 ISID 的末 3 字节，默认值由网卡 MAC 地址生成；仅在存储端要求特定标识时更改。"
         },
         "STR_ISCSI_MAC_PROMPT": {
           "source": "Configure the mac address for the attempt",
@@ -812,7 +812,7 @@
         },
         "STR_ISCSI_ISID_HELP": {
           "source": "The iSCSI ISID. Default value are derived from MAC address. Only last 3 bytes are configurable.",
-          "translation": "iSCSI ISID。默认值根据 MAC 地址生成。只能配置最后 3 个字节。"
+          "translation": "显示或设置 iSCSI 会话标识 ISID；默认基于 MAC 地址。只有存储端有特定要求时才改末 3 字节。"
         }
       },
       "package_guid": "4b47d616-a8d6-4552-9d44-ccad2e0f4cf9",

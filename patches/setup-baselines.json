@@ -44,10 +44,14 @@
         "aeabf131b06c1b27455ada4d6ca515e28bee102e2f20fb49bdfdc430ffe3b6db"
       ],
       "localized": [
-        "83c6dd02990c80318fbfbee0e268994fe3dd9f981259ada961becd0db8c93763"
+        "fb6fcc9081d1fac3292e8135199db371f6646c887bc88450ffb3d798e1941941"
       ],
       "legacy_localized": [
-        "0b4e7f6b5415d5577268ab7ec14ee2536138071aa3c56b62e410099f921d3146"
+        "0b4e7f6b5415d5577268ab7ec14ee2536138071aa3c56b62e410099f921d3146",
+        "a1d99dd26e0361366d62b0facef826923619d687745ced84b32bce8ea1f3da16"
+      ],
+      "previous_localized": [
+        "83c6dd02990c80318fbfbee0e268994fe3dd9f981259ada961becd0db8c93763"
       ]
     },
     "MdeModulePkg/Application/UiApp/UiApp.inf": {
@@ -85,10 +89,14 @@
         "f7b198f60224709bde51f6608528289272d1331e0587647014f631c00b0bec34"
       ],
       "localized": [
-        "2cff5cd21fd4c154ef242f8869328fa529b115d0b7c0b36ed150afa51fa2e854"
+        "0400fc07b0c5bcf96aad7468d4c4b9432e841908ea388661b8a0507e3f103ef1"
       ],
       "legacy_localized": [
-        "de8ca9a1faab1b19942b0939351a4009d37e4b1b237dc093836ca1b13af567c2"
+        "de8ca9a1faab1b19942b0939351a4009d37e4b1b237dc093836ca1b13af567c2",
+        "595f3f94f7680297018ef8e49116a10a79668cc6c53af6138eaf8d6ad879bf06"
+      ],
+      "previous_localized": [
+        "2cff5cd21fd4c154ef242f8869328fa529b115d0b7c0b36ed150afa51fa2e854"
       ]
     },
     "MdeModulePkg/Library/BootMaintenanceManagerUiLib/BootMaintenanceManagerUiLib.uni": {
@@ -115,6 +123,9 @@
         "74d77e957c998d7d8ba14343fd6aed465f466d0028f3c8a84c54b3f46518edc0"
       ],
       "localized": [
+        "86a001d3f614bf79fd3844bc23ae12750f5a820cc4503b29a3a8a60beebebe49"
+      ],
+      "previous_localized": [
         "2ce5e290df26577c1c0656c62aecb9b5935ef6de1303c4e0b1f7124802ded753"
       ]
     },
@@ -166,10 +177,14 @@
         "7db6b0d5fc160afdaa154a7ddda402531f4754d67818cd7b60350c88edbc4bad"
       ],
       "localized": [
-        "dcb7e99c968641f677cbbb9ba9379bca32b9ae33f9f7305d377be11372ae2f25"
+        "e501891043d6eb61d07883aec39e188188fb570c4b328743350ec9874326e26d"
       ],
       "legacy_localized": [
-        "88f67378e38585bb0a3b6098ceea3a931781a89c021dc005776abe9b62265237"
+        "88f67378e38585bb0a3b6098ceea3a931781a89c021dc005776abe9b62265237",
+        "c80b0ee6e8a3442c780c072885224d3417fbc62d1977681a96ecf27c12437a1c"
+      ],
+      "previous_localized": [
+        "dcb7e99c968641f677cbbb9ba9379bca32b9ae33f9f7305d377be11372ae2f25"
       ]
     },
     "MdeModulePkg/Library/DeviceManagerUiLib/DeviceManagerUiLib.uni": {
@@ -188,6 +203,9 @@
         "400f7d6610e64c47df5c81eba50dca34d3820a5dd69c1b779eaa4e7e60183633"
       ],
       "localized": [
+        "8d3b606b0273851f2b383d6516861d599c175c3038bea7a28ed46280c41c4477"
+      ],
+      "previous_localized": [
         "fc4a1bd089fc24846d32453077c83c20404d60d5a3b73b0b2bca57d8311b0806"
       ]
     },
@@ -207,10 +225,14 @@
         "cdcfe5420a9d38983c2299b6b0e090fdda7e1df568f9d7253c1a53817232fe09"
       ],
       "localized": [
-        "3f63e7b5fe7bc22eb83ef0ca2729ed2426ab591701a5efcb8d53dccafbf785ef"
+        "87cd5520f052002abda37216f9ba77184ca4db42ac99c2fa660480df1f643e3f"
       ],
       "legacy_localized": [
-        "7a8d6c362fffcab621fbf0d7b796971e298849ca9008f938e37681d45d9a7d44"
+        "7a8d6c362fffcab621fbf0d7b796971e298849ca9008f938e37681d45d9a7d44",
+        "34700870fbc0988f28e8d6577e4127d8eb6bfff428c9b4a011b9535487b726b4"
+      ],
+      "previous_localized": [
+        "3f63e7b5fe7bc22eb83ef0ca2729ed2426ab591701a5efcb8d53dccafbf785ef"
       ]
     },
     "MdeModulePkg/Universal/DisplayEngineDxe/DisplayEngine.uni": {
@@ -241,6 +263,10 @@
         "70173daf2e5b37e916ff1ad177029f0f14b194be4ea17037af69ef475a6f251e"
       ],
       "localized": [
+        "390d02fa06dceecd18196b65d30b2daec260f9e569854742af0d00961cf8a018",
+        "d5035bc26e312aa474f35470478fdb1a8f2ec33308392ac5b95248a38447896a"
+      ],
+      "previous_localized": [
         "38d0309036cac2a226ee5e4ff17c43d7dc52a9133f7f0daacc83eaf31ccb7fc9",
         "adde5f2dabc77638c3f8e2f0f69a46e663064be22caca5fb3e998eda04a3eea5"
       ]
@@ -270,8 +296,8 @@
         "3354fc3005eceeb624c5a9ae7e23de209d838d58a0495d9cb661564b5ca6ebdc"
       ],
       "localized": [
-        "b263b8b866edd7b25639c2a2252e5c63adc0e5a8315e00c6a0c1c8899ad97f38",
-        "fb7604fd9968941da185a26fec002567715e6d36d5b987331551e2624da340b2"
+        "fb7604fd9968941da185a26fec002567715e6d36d5b987331551e2624da340b2",
+        "b263b8b866edd7b25639c2a2252e5c63adc0e5a8315e00c6a0c1c8899ad97f38"
       ],
       "previous_localized": [
         "9471ac874aa5e5e23a69d637f0d1dc77419fcd225fa48e596d61ce9ea9802cac",
@@ -320,11 +346,36 @@
       "legacy_localized": [
         "8b882b90306845d06a027a02a2c915e5df7b94ebbf1972616cc511fcff363940"
       ]
+    },
+    "MdeModulePkg/Library/BootMaintenanceManagerUiLib/BootMaintenanceManager.vfr": {
+      "source": [
+        "890c942bdca32dc75e3a6f77621985eeba83b06840f9cb1c255ee8bda3165d55"
+      ],
+      "localized": [
+        "3b975a51754ae60ab8156f66b72a38d4a7028b69cc5bec1825a11455d1abb05f"
+      ]
+    },
+    "MdeModulePkg/Library/BootMaintenanceManagerUiLib/UpdatePage.c": {
+      "source": [
+        "ddf534a5d665f6a83dc9d0757854887909f0df6049062dee136006e49345e0d2"
+      ],
+      "localized": [
+        "42b5006bf391cbe7363afd25468bd68510d7181c61fe2f06562db9194821a860"
+      ]
+    },
+    "MdeModulePkg/Library/FileExplorerLib/FileExplorerVfr.vfr": {
+      "source": [
+        "9fc2f15498ddaca9b86b9ee7f732c6afa1a3cf0187d29639eb10a295c6b931b2"
+      ],
+      "localized": [
+        "9d7b28e0042d454378e992350431bbe90df1298bb9c990b2da9c7aef40cadb44"
+      ]
     }
   },
   "headers": {
     "MdeModulePkg/Application/UiApp/ZedkUiSession.h": "patches/setup-session.h",
     "MdeModulePkg/Universal/DisplayEngineDxe/ZedkSetupText.h": "patches/setup-text.h",
-    "MdeModulePkg/Library/CustomizedDisplayLib/ZedkSetupText.h": "patches/setup-text.h"
+    "MdeModulePkg/Library/CustomizedDisplayLib/ZedkSetupText.h": "patches/setup-text.h",
+    "MdeModulePkg/Universal/DisplayEngineDxe/ZedkSetupHelp.h": "patches/setup-help.h"
   }
 }

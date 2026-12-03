@@ -28,6 +28,12 @@ class RuntimeGenerationTests(unittest.TestCase):
             writer.writerow(("module", "string_id", "source_text", "translation"))
             writer.writerow(("test", 2, "Chinese", "中"))
         (root / "i18n/native-test.json").write_text(json.dumps({"translation": "龙", "literals": ["兔"]}), encoding="utf-8")
+        (root / "i18n/oem/contextual-help.json").write_text(json.dumps({
+            "firmware": {"image_version": "test", "bios_sha256": "0" * 64},
+            "entries": [{"formset_guid": "12345678-1234-5678-9abc-def012345678",
+                          "question_id": 1, "translation": "龙"}],
+        }), encoding="utf-8")
+        (root / "i18n/native-context-help.json").write_text(json.dumps({"entries": []}), encoding="utf-8")
         (root / "src/suite").mkdir(parents=True)
         (root / "src/native.c").write_text('CHAR16 *Text = L"狮";', encoding="utf-8")
         (root / "src/suite/test.nsh").write_text("echo 猫\n", encoding="utf-16")
@@ -80,6 +86,10 @@ class RuntimeGenerationTests(unittest.TestCase):
         for catalog in (ROOT / "i18n").glob("native-*.json"):
             for text in generator.strings(json.loads(generator.read_text(catalog))):
                 required.update(ord(ch) for ch in text if ord(ch) >= 0x80)
+        for entry in generator.load_entries(ROOT / "i18n/oem/contextual-help.json", ROOT / "i18n/native-context-help.json")[1]:
+            required.update(ord(ch) for ch in entry["translation"] if ord(ch) >= 0x80)
+        for text in generator.FALLBACK_HELP.values():
+            required.update(ord(ch) for ch in text if ord(ch) >= 0x80)
         for source in (ROOT / "src").rglob("*"):
             if source.suffix.lower() in (".c", ".h", ".nsh", ".txt", ".rs"):
                 required.update(ord(ch) for ch in generator.read_text(source) if ord(ch) >= 0x80)

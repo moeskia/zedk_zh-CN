@@ -244,6 +244,31 @@ static const RT_TRANSLATION *RuntimeLookupHandleText(EFI_HII_HANDLE handle, UINT
     return RuntimeLookupText(id, source);
 }
 
+static BOOLEAN RuntimeFormatPbsFirmwareBytes(EFI_HII_HANDLE handle, UINT16 id, const CHAR16 *source, CHAR16 *output)
+{
+    static CONST EFI_GUID pbs = {0xb863b959,0x0ec6,0x4033,{0x99,0xc1,0x8f,0xd8,0x9f,0x04,0x02,0x22}};
+    static CONST CHAR16 hex[] = L"0123456789ABCDEF";
+    UINTN count;
+    BOOLEAN binary = FALSE;
+    if (id == 384 || id == 394) count = 4;
+    else if (id == 386 || id == 396) count = 8;
+    else return FALSE;
+    for (UINTN index = 0; index < count; index++) {
+        if (!source[index] || source[index] > 0xFF) return FALSE;
+        if (source[index] < 0x20 || source[index] > 0x7E) binary = TRUE;
+    }
+    if (source[count] || !binary) return FALSE;
+    RT_OWNED *item = RuntimePackageInfo(handle);
+    if (!item || !item->PackageGuidValid || !CompareGuid(&item->PackageGuid, &pbs)) return FALSE;
+    // PBS uses %c for these EC bytes, including unavailable values such as 0xFF.
+    for (UINTN index = 0; index < count; index++) {
+        output[index * 3] = hex[source[index] >> 4];
+        output[index * 3 + 1] = hex[source[index] & 0xF];
+        output[index * 3 + 2] = index + 1 == count ? CHAR_NULL : '.';
+    }
+    return TRUE;
+}
+
 static EFI_STATUS EFIAPI RuntimeReadGetString(CONST EFI_HII_STRING_PROTOCOL *self, const CHAR8 *language, EFI_HANDLE handle,
                                               UINT16 id, CHAR16 *text, UINTN *size, EFI_FONT_INFO **font)
 {
@@ -269,7 +294,10 @@ static EFI_STATUS EFIAPI RuntimeReadGetString(CONST EFI_HII_STRING_PROTOCOL *sel
     }
     if (status != EFI_SUCCESS || sourceSize < sizeof(CHAR16) || sourceSize > RUNTIME_SOURCE_BYTES ||
         sourceSize % sizeof(CHAR16) || gRuntimeReadText[sourceSize / sizeof(CHAR16) - 1]) goto original;
-    const RT_TRANSLATION *entry = RuntimeLookupHandleText(handle, id, gRuntimeReadText);
+    CHAR16 firmwareText[24];
+    RT_TRANSLATION firmwareEntry = {id, 0, firmwareText};
+    BOOLEAN firmwareBytes = RuntimeFormatPbsFirmwareBytes(handle, id, gRuntimeReadText, firmwareText);
+    const RT_TRANSLATION *entry = firmwareBytes ? &firmwareEntry : RuntimeLookupHandleText(handle, id, gRuntimeReadText);
     if (!entry) goto original;
     UINTN length = 0;
     while (entry->Translation[length]) length++;
@@ -289,8 +317,12 @@ static EFI_STATUS EFIAPI RuntimeReadGetString(CONST EFI_HII_STRING_PROTOCOL *sel
             return status;
         }
         if (status != EFI_SUCCESS || sourceSize < sizeof(CHAR16) || sourceSize > RUNTIME_SOURCE_BYTES ||
-            sourceSize % sizeof(CHAR16) || gRuntimeReadText[sourceSize / sizeof(CHAR16) - 1] ||
-            RuntimeLookupHandleText(handle, id, gRuntimeReadText) != entry) goto original;
+            sourceSize % sizeof(CHAR16) || gRuntimeReadText[sourceSize / sizeof(CHAR16) - 1]) goto original;
+        if (firmwareBytes) {
+            CHAR16 latest[24];
+            if (!RuntimeFormatPbsFirmwareBytes(handle, id, gRuntimeReadText, latest) ||
+                !RuntimeTextEqual(latest, firmwareText)) goto original;
+        } else if (RuntimeLookupHandleText(handle, id, gRuntimeReadText) != entry) goto original;
     }
     gRuntimeBs->CopyMem(text, (void *)entry->Translation, required);
     *size = required;

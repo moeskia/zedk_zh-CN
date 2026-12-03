@@ -11,6 +11,7 @@ from pathlib import Path
 
 from runtime_strings import load_source_translations, load_translations, write_header
 from native_hii_catalog import load_catalogs
+from setup_help import FALLBACK_HELP, load_entries, render_header
 from unifont_bitmap import load_glyphs, narrow_rows, wide_rows
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -61,6 +62,9 @@ def generate(edk_roots: list[Path], native_pairs: list[tuple[str, str]] | None =
     fallback, ambiguous_sources = load_source_translations(tables, native_pairs)
     OUT.mkdir(parents=True, exist_ok=True)
     write_header(rows, OUT / "RuntimeStrings.h", fallback, native_pairs, scoped_pairs)
+    contextual_path = ROOT / "i18n/oem/contextual-help.json"
+    native_help_path = ROOT / "i18n/native-context-help.json"
+    (OUT / "RuntimeOptionHelp.h").write_text(render_header(contextual_path, native_help_path), encoding="ascii", newline="\n")
     chars = set(range(0x20, 0x7F)) | UI
     for table in (ROOT / "i18n").rglob("*.csv"):
         with table.open(encoding="utf-8-sig", newline="") as handle:
@@ -69,6 +73,11 @@ def generate(edk_roots: list[Path], native_pairs: list[tuple[str, str]] | None =
     for catalog in (ROOT / "i18n").glob("native-*.json"):
         for text in strings(json.loads(read_text(catalog))):
             chars.update(ord(ch) for ch in text if ord(ch) >= 0x80)
+    _, contextual_help = load_entries(contextual_path, native_help_path)
+    for entry in contextual_help:
+        chars.update(ord(ch) for ch in entry["translation"] if ord(ch) >= 0x80)
+    for text in FALLBACK_HELP.values():
+        chars.update(ord(ch) for ch in text if ord(ch) >= 0x80)
     for source in (ROOT / "src").rglob("*"):
         if source.suffix.lower() in (".c", ".h", ".nsh", ".txt", ".rs") and source.is_file():
             chars.update(ord(ch) for ch in read_text(source) if ord(ch) >= 0x80)
@@ -149,6 +158,7 @@ def generate(edk_roots: list[Path], native_pairs: list[tuple[str, str]] | None =
         handle.write("};\nCONST UINT32 g_simple_font_pkg_len = %d;\n" % len(data))
     print(f"runtime: {len(rows)} ID/source mappings; {len(fallback)} source fallbacks; "
           f"{len(ambiguous)} ambiguous IDs and {len(ambiguous_sources)} sources excluded")
+    print(f"contextual option help: {len(contextual_help)} IFR question mappings")
     print(f"font: {narrow_count} narrow, {wide_count} wide; {len(guids)} owned GUID candidates")
     print(f"native packages: {len(directories)} translated module directories, {len(registrations)} resolved HiiAddPackages calls")
 

@@ -5,9 +5,12 @@
 #include "RuntimeHii.c"
 
 static CONST EFI_GUID secure = {0x5daf50a5,0xea81,0x4de2,{0x8f,0x9b,0xca,0xbd,0xa9,0xcf,0x5c,0x14}};
+static CONST EFI_GUID pbs = {0xb863b959,0x0ec6,0x4033,{0x99,0xc1,0x8f,0xd8,0x9f,0x04,0x02,0x22}};
 static BOOLEAN failExport, failAllocation, malformed, securePackage = TRUE;
 static UINTN exportCalls, allocations;
+static UINT16 currentId = 50000;
 static CONST CHAR16 *current = L"Disabled";
+static CONST CHAR16 *fontValue;
 
 static UINTN TextBytes(CONST CHAR16 *text)
 {
@@ -47,6 +50,7 @@ static EFI_STATUS EFIAPI Export(CONST EFI_HII_DATABASE_PROTOCOL *self, EFI_HII_H
     if (*size < sizeof(*list)) { *size = sizeof(*list); return EFI_BUFFER_TOO_SMALL; }
     memset(list, 0, sizeof(*list));
     if (handle == (EFI_HII_HANDLE)2 && securePackage) list->PackageListGuid = secure;
+    if (handle == (EFI_HII_HANDLE)3) list->PackageListGuid = pbs;
     list->PackageLength = malformed ? 1 : sizeof(*list);
     *size = sizeof(*list);
     return EFI_SUCCESS;
@@ -57,6 +61,7 @@ static EFI_STATUS EFIAPI Read(CONST EFI_HII_STRING_PROTOCOL *self, CONST CHAR8 *
                               UINTN *size, EFI_FONT_INFO **font)
 {
     (VOID)self; (VOID)language; (VOID)handle; (VOID)id;
+    if (font && fontValue) current = fontValue;
     UINTN required = TextBytes(current);
     if (*size < required) { *size = required; return EFI_BUFFER_TOO_SMALL; }
     if (font) {
@@ -72,7 +77,8 @@ static VOID Check(EFI_HII_HANDLE handle, CONST CHAR16 *expected)
 {
     CHAR16 output[64];
     UINTN size = sizeof(output);
-    assert(gRuntimeString->GetString(gRuntimeString, "en-US", handle, 50000, output, &size, NULL) == EFI_SUCCESS);
+    assert(gRuntimeString->GetString(gRuntimeString, "en-US", handle, currentId, output, &size, NULL) == EFI_SUCCESS);
+    assert(size == TextBytes(expected));
     assert(RuntimeTextEqual(output, expected));
 }
 
@@ -136,7 +142,61 @@ int main(VOID)
     current = L"English"; Check((EFI_HII_HANDLE)2, current);
     current = L"Standard English"; Check((EFI_HII_HANDLE)2, current);
     current = L"UNMATCHED OEM VALUE"; Check((EFI_HII_HANDLE)1, current);
-    current = L"Disabled";
+    CONST CHAR16 *ff4 = L"\x00ff\x00ff\x00ff\x00ff";
+    CONST CHAR16 *ff8 = L"\x00ff\x00ff\x00ff\x00ff\x00ff\x00ff\x00ff\x00ff";
+    for (UINTN index = 0; index < 4; index++) {
+        CONST UINT16 ids[] = {384, 386, 394, 396};
+        currentId = ids[index];
+        current = index % 2 ? ff8 : ff4;
+        Check((EFI_HII_HANDLE)3, index % 2 ? L"FF.FF.FF.FF.FF.FF.FF.FF" : L"FF.FF.FF.FF");
+        Check((EFI_HII_HANDLE)1, current);
+    }
+    currentId = 384;
+    current = L"ABCD"; Check((EFI_HII_HANDLE)3, current);
+    current = L"\x4e2d\x6587\x7c7b\x578b"; Check((EFI_HII_HANDLE)3, current);
+    current = L"\x0001\x007f\x0080\x00ff"; Check((EFI_HII_HANDLE)3, L"01.7F.80.FF");
+    current = ff8; Check((EFI_HII_HANDLE)3, current);
+    current = L"\x00ff\x00ff\x00ff"; Check((EFI_HII_HANDLE)3, current);
+    currentId = 386;
+    current = L"RETIMER1"; Check((EFI_HII_HANDLE)3, current);
+    current = ff4; Check((EFI_HII_HANDLE)3, current);
+    currentId = 382;
+    Check((EFI_HII_HANDLE)3, current);
+    currentId = 384;
+    RuntimeInvalidateOwned((EFI_HII_HANDLE)3);
+    failExport = TRUE; Check((EFI_HII_HANDLE)3, current);
+    failExport = FALSE;
+    failAllocation = TRUE; Check((EFI_HII_HANDLE)3, current);
+    failAllocation = FALSE;
+    malformed = TRUE; Check((EFI_HII_HANDLE)3, current);
+    malformed = FALSE;
+    Check((EFI_HII_HANDLE)3, L"FF.FF.FF.FF");
+    currentId = 386;
+    current = ff8;
+    size = 0; font = (EFI_FONT_INFO *)0xAABB;
+    assert(strings.GetString(&strings, "en-US", (EFI_HII_HANDLE)3, currentId, NULL, &size, &font) == EFI_BUFFER_TOO_SMALL);
+    assert(size == sizeof(L"FF.FF.FF.FF.FF.FF.FF.FF") && font == (EFI_FONT_INFO *)0xAABB);
+    memset(shortBuffer, 0x44, sizeof(shortBuffer));
+    size--;
+    assert(strings.GetString(&strings, "en-US", (EFI_HII_HANDLE)3, currentId, shortBuffer, &size, &font) == EFI_BUFFER_TOO_SMALL);
+    assert(size == sizeof(L"FF.FF.FF.FF.FF.FF.FF.FF") && shortBuffer[0] == 0x4444 && font == (EFI_FONT_INFO *)0xAABB);
+    assert(Allocate(EfiBootServicesData, size, (VOID **)&exact) == EFI_SUCCESS);
+    assert(strings.GetString(&strings, "en-US", (EFI_HII_HANDLE)3, currentId, exact, &size, &font) == EFI_SUCCESS);
+    assert(size == sizeof(L"FF.FF.FF.FF.FF.FF.FF.FF") && RuntimeTextEqual(exact, L"FF.FF.FF.FF.FF.FF.FF.FF"));
+    assert(font && font != (EFI_FONT_INFO *)0xAABB);
+    Free(font); Free(exact);
+    fontValue = L"RETIMER1";
+    size = sizeof(shortBuffer);
+    assert(strings.GetString(&strings, "en-US", (EFI_HII_HANDLE)3, currentId, shortBuffer, &size, &font) == EFI_SUCCESS);
+    assert(RuntimeTextEqual(shortBuffer, fontValue));
+    Free(font);
+    current = ff8;
+    fontValue = L"\x0001\x0002\x0003\x0004\x0005\x0006\x0007\x0008";
+    size = sizeof(shortBuffer);
+    assert(strings.GetString(&strings, "en-US", (EFI_HII_HANDLE)3, currentId, shortBuffer, &size, &font) == EFI_SUCCESS);
+    assert(RuntimeTextEqual(shortBuffer, fontValue));
+    Free(font);
+    fontValue = NULL;
     assert(!gRuntimeChanges);
     assert(RuntimeHiiStop() == EFI_SUCCESS && allocations == 0 && strings.GetString == Read);
     assert(!gRuntimeOwned && !gRuntimePending && !gRuntimeReadText && !gRuntimeOriginalGetString);

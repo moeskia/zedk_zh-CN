@@ -1,6 +1,7 @@
-﻿module,source_package,target_package,string_id,source_text,translation,note
+module,source_package,target_package,string_id,source_text,translation,note
 CbsSetupDxeRMB,0x9210,0x9210,421,Trcpage,Trcpage,
-CbsSetupDxeRMB,0x9210,0x9210,422,"SDRAM Optional Features (tMAW, MAC). Valid value 3FFh - 0h",SDRAM 可选功能（tMAW、MAC）。有效值为 3FFh 至 0h。,
+CbsSetupDxeRMB,0x9210,0x9210,422,"SDRAM Optional Features (tMAW, MAC). Valid value 3FFh - 0h","SDRAM 可选功能（tMAW、MAC）。有效值为 3FFh 至 0h。
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,423,Tcwl,Tcwl,
 CbsSetupDxeRMB,0x9210,0x9210,424,Specifies the CAS Write Latency,指定 CAS 写入延迟。,
 CbsSetupDxeRMB,0x9210,0x9210,425,9 Clk,9 Clk,
@@ -33,7 +34,8 @@ CbsSetupDxeRMB,0x9210,0x9210,451,21h Clk,21h Clk,
 CbsSetupDxeRMB,0x9210,0x9210,452,Trcdrd,Trcdrd,
 CbsSetupDxeRMB,0x9210,0x9210,453,Specifies the RAS# Active to CAS# Read Delay Time.,指定 RAS# 激活至 CAS# 读取延迟时间。,
 CbsSetupDxeRMB,0x9210,0x9210,454,Trcdwr,Trcdwr,
-CbsSetupDxeRMB,0x9210,0x9210,455,Specifies the RAS# Active to CAS# Write Delay Time.,指定 RAS# 激活至 CAS# 写入延迟时间。,
+CbsSetupDxeRMB,0x9210,0x9210,455,Specifies the RAS# Active to CAS# Write Delay Time.,"指定 RAS# 激活至 CAS# 写入延迟时间。
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,456,0A Clk,0A Clk,
 CbsSetupDxeRMB,0x9210,0x9210,457,0B Clk,0B Clk,
 CbsSetupDxeRMB,0x9210,0x9210,458,0C Clk,0C Clk,
@@ -44,7 +46,8 @@ CbsSetupDxeRMB,0x9210,0x9210,462,Trp,Trp,
 CbsSetupDxeRMB,0x9210,0x9210,463,Trfc Ctrl,Trfc 控制,
 CbsSetupDxeRMB,0x9210,0x9210,464,Specify Trfc,指定 Trfc,
 CbsSetupDxeRMB,0x9210,0x9210,465,Trfc,Trfc,
-CbsSetupDxeRMB,0x9210,0x9210,466,Specifies the Refresh Recovery Delay Time (tRFC1). Valid values 3DEh-3Ch,指定刷新恢复延迟时间（tRFC1）。有效值为 3DEh 至 3Ch。,
+CbsSetupDxeRMB,0x9210,0x9210,466,Specifies the Refresh Recovery Delay Time (tRFC1). Valid values 3DEh-3Ch,"指定刷新恢复延迟时间（tRFC1）。有效值为 3DEh 至 3Ch。
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,467,Tras,Tras,
 CbsSetupDxeRMB,0x9210,0x9210,468,22h Clk,22h Clk,
 CbsSetupDxeRMB,0x9210,0x9210,469,23h Clk,23h Clk,
@@ -93,7 +96,8 @@ CbsSetupDxeRMB,0x9210,0x9210,511,TwrwrScL Ctrl,TwrwrScL 控制,
 CbsSetupDxeRMB,0x9210,0x9210,512,TwrwrScL,TwrwrScL,
 CbsSetupDxeRMB,0x9210,0x9210,513,Trtp,Trtp,
 CbsSetupDxeRMB,0x9210,0x9210,514,Tcke,Tcke,
-CbsSetupDxeRMB,0x9210,0x9210,515,Specifies the CKE minimum high and low pulse width in memory clock cycles.,指定内存时钟周期中 CKE 的最小高、低脉冲宽度。,
+CbsSetupDxeRMB,0x9210,0x9210,515,Specifies the CKE minimum high and low pulse width in memory clock cycles.,"指定内存时钟周期中 CKE 的最小高、低脉冲宽度。
+这是处理器或主板相关的固件参数，适用范围由平台实现决定；不确定时保持自动或默认值。",
 CbsSetupDxeRMB,0x9210,0x9210,516,1 Clk,1 Clk,
 CbsSetupDxeRMB,0x9210,0x9210,517,TrdrdSc,TrdrdSc,
 CbsSetupDxeRMB,0x9210,0x9210,518,TrdrdDd,TrdrdDd,
@@ -105,17 +109,20 @@ CbsSetupDxeRMB,0x9210,0x9210,523,Twrrd,Twrrd,
 CbsSetupDxeRMB,0x9210,0x9210,524,Trdwr,Trdwr,
 CbsSetupDxeRMB,0x9210,0x9210,525,LPDDR Power Options,LPDDR 电源选项,
 CbsSetupDxeRMB,0x9210,0x9210,526,LPDDR Refresh Mode,LPDDR 刷新模式,
-CbsSetupDxeRMB,0x9210,0x9210,527,Auto will result in all banks being enabled. Per bank enables refreshes to be sent on a per bank basis.,选择“自动”时将启用所有存储体。选择“按存储体刷新”时，将逐个存储体发送刷新命令。,
+CbsSetupDxeRMB,0x9210,0x9210,527,Auto will result in all banks being enabled. Per bank enables refreshes to be sent on a per bank basis.,"选择“自动”时将启用所有存储体。选择“按存储体刷新”时，将逐个存储体发送刷新命令。
+这是处理器或主板相关的固件参数，适用范围由平台实现决定；不确定时保持自动或默认值。",
 CbsSetupDxeRMB,0x9210,0x9210,528,All Banks,所有存储体,
 CbsSetupDxeRMB,0x9210,0x9210,529,Per Bank,每个存储体,
 CbsSetupDxeRMB,0x9210,0x9210,530,LPDDR RFM,LPDDR RFM,
-CbsSetupDxeRMB,0x9210,0x9210,531,Use this option to enable / disable LPDDR refresh management feature.,使用此选项启用或禁用 LPDDR 刷新管理功能。,
+CbsSetupDxeRMB,0x9210,0x9210,531,Use this option to enable / disable LPDDR refresh management feature.,"使用此选项启用或禁用 LPDDR 刷新管理功能。
+这是处理器或主板相关的固件参数，适用范围由平台实现决定；不确定时保持自动或默认值。",
 CbsSetupDxeRMB,0x9210,0x9210,532,WCK Always On,WCK 始终开启,
 CbsSetupDxeRMB,0x9210,0x9210,533,Use this option to enable / disable WCK Always On.,使用此选项启用或禁用 WCK 始终开启。,
 CbsSetupDxeRMB,0x9210,0x9210,534,RRW Memory Test Control,RRW 内存测试控制,
 CbsSetupDxeRMB,0x9210,0x9210,535,"Reliable Read Write (RRW)
 Auto is disabled by default.","可靠读写（RRW）
-默认禁用自动模式。",
+默认禁用自动模式。
+这是处理器或主板相关的固件参数，适用范围由平台实现决定；不确定时保持自动或默认值。",
 CbsSetupDxeRMB,0x9210,0x9210,536,Power Down Enable,启用省电模式,
 CbsSetupDxeRMB,0x9210,0x9210,537,Phy Low Power Disable,禁用 PHY 低功耗模式,
 CbsSetupDxeRMB,0x9210,0x9210,538,"When LpDis = 1 : Disable putting phy in low power mode.
@@ -124,13 +131,16 @@ When LpDis = 0 : Enable putting phy in low power mode and stop clocks to DRAM wh
 Auto should be 0.","LpDis = 1：禁止 PHY 进入低功耗模式。
 LpDis = 0：允许 PHY 进入低功耗模式，并在所有 Rank 均处于省电状态时停止 DRAM 时钟。
 
-自动值应为 0。",
+自动值应为 0。
+这是处理器或主板相关的固件参数，适用范围由平台实现决定；不确定时保持自动或默认值。",
 CbsSetupDxeRMB,0x9210,0x9210,539,CAD Bus Timing User Controls,CAD 总线时序用户控制,
 CbsSetupDxeRMB,0x9210,0x9210,540,Setup time on CAD bus signals to Auto or Manual,设置 CAD 总线信号的建立时间：自动或手动。,
 CbsSetupDxeRMB,0x9210,0x9210,541,AddrCmdSetup,AddrCmdSetup,
-CbsSetupDxeRMB,0x9210,0x9210,542,Setup time on CAD bus signals. Valid values 3Fh-0h.,设置 CAD 总线信号建立时间。有效值为 3Fh 至 0h。,
+CbsSetupDxeRMB,0x9210,0x9210,542,Setup time on CAD bus signals. Valid values 3Fh-0h.,"设置 CAD 总线信号建立时间。有效值为 3Fh 至 0h。
+这是处理器或主板相关的固件参数，适用范围由平台实现决定；不确定时保持自动或默认值。",
 CbsSetupDxeRMB,0x9210,0x9210,543,CsOdtSetup,CsOdtSetup,
-CbsSetupDxeRMB,0x9210,0x9210,544,Setup time on CAD bus signals. Valid values 3Fh-0h.,设置 CAD 总线信号建立时间。有效值为 3Fh 至 0h。,
+CbsSetupDxeRMB,0x9210,0x9210,544,Setup time on CAD bus signals. Valid values 3Fh-0h.,"设置 CAD 总线信号建立时间。有效值为 3Fh 至 0h。
+此项用于匹配内存信号特性；除非有平台/内存厂商给出的参数，否则保持默认。",
 CbsSetupDxeRMB,0x9210,0x9210,545,CA drive strengths,CA 驱动强度,
 CbsSetupDxeRMB,0x9210,0x9210,546,Select the drive strength for all CA0-7 IOs,选择所有 CA0–7 IO 的驱动强度。,
 CbsSetupDxeRMB,0x9210,0x9210,547,CS drive strengths,CS 驱动强度,
@@ -169,16 +179,20 @@ CbsSetupDxeRMB,0x9210,0x9210,579,Select the ODT impedance for Dram WCK Bus Recei
 CbsSetupDxeRMB,0x9210,0x9210,580,Dram Non-Target ODT impedance,DRAM 非目标 ODT 阻抗,
 CbsSetupDxeRMB,0x9210,0x9210,581,Select the ODT impedance for Dram Non-Target Rank,选择 DRAM 非目标 Rank 的 ODT 阻抗。,
 CbsSetupDxeRMB,0x9210,0x9210,582,Dram Pull-Down drive strengths,DRAM 下拉驱动强度,
-CbsSetupDxeRMB,0x9210,0x9210,583,Select the drive strength for Dram Pull-Down resistance,选择 DRAM 下拉电阻的驱动强度。,
+CbsSetupDxeRMB,0x9210,0x9210,583,Select the drive strength for Dram Pull-Down resistance,"选择 DRAM 下拉电阻的驱动强度。
+此项用于匹配内存信号特性；除非有平台/内存厂商给出的参数，否则保持默认。",
 CbsSetupDxeRMB,0x9210,0x9210,584,DRAM Read Link ECC Enable,启用 DRAM 读取链路 ECC,
-CbsSetupDxeRMB,0x9210,0x9210,585,Use this option to enable / disable Link ECC on DRAM Read. Auto will set ECC to enable.,使用此选项启用或禁用 DRAM 读取链路 ECC。选择自动时将启用 ECC。,
+CbsSetupDxeRMB,0x9210,0x9210,585,Use this option to enable / disable Link ECC on DRAM Read. Auto will set ECC to enable.,"使用此选项启用或禁用 DRAM 读取链路 ECC。选择自动时将启用 ECC。
+仅在内存与平台支持该功能时调整；禁用后可能失去相应的错误检测/纠正能力。",
 CbsSetupDxeRMB,0x9210,0x9210,586,DRAM Write Link ECC Enable,启用 DRAM 写入链路 ECC,
-CbsSetupDxeRMB,0x9210,0x9210,587,Use this option to enable / disable Link ECC on DRAM Write. Auto will set ECC to enable.,使用此选项启用或禁用 DRAM 写入链路 ECC。选择自动时将启用 ECC。,
+CbsSetupDxeRMB,0x9210,0x9210,587,Use this option to enable / disable Link ECC on DRAM Write. Auto will set ECC to enable.,"使用此选项启用或禁用 DRAM 写入链路 ECC。选择自动时将启用 ECC。
+仅在内存与平台支持该功能时调整；禁用后可能失去相应的错误检测/纠正能力。",
 CbsSetupDxeRMB,0x9210,0x9210,588,Disable Memory Error Injection,禁用内存错误注入,
 CbsSetupDxeRMB,0x9210,0x9210,589,TSME,TSME,
 CbsSetupDxeRMB,0x9210,0x9210,590,Data Scramble,数据扰码,
 CbsSetupDxeRMB,0x9210,0x9210,591,Chip Select Interleaving,芯片选择交错,
-CbsSetupDxeRMB,0x9210,0x9210,592,Interleave memory blocks across the DRAM chip selects for node 0.,在节点 0 的 DRAM 芯片选择信号之间交错分布内存块。,
+CbsSetupDxeRMB,0x9210,0x9210,592,Interleave memory blocks across the DRAM chip selects for node 0.,"在节点 0 的 DRAM 芯片选择信号之间交错分布内存块。
+此项改变固件的内存地址布局；操作系统和平台对映射的支持需匹配，普通使用保持默认。",
 CbsSetupDxeRMB,0x9210,0x9210,593,Bank Swap,存储体交换,
 CbsSetupDxeRMB,0x9210,0x9210,594,Swapping BankGroup/Bank bits with ColumnHigh bits.,交换存储体组/存储体位与 ColumnHigh 位。,
 CbsSetupDxeRMB,0x9210,0x9210,595,BankGroup Swap,BankGroup 位交换,
@@ -194,13 +208,17 @@ CbsSetupDxeRMB,0x9210,0x9210,604,Pattern Select,图样选择,
 CbsSetupDxeRMB,0x9210,0x9210,605,Pattern Length,图样长度,
 CbsSetupDxeRMB,0x9210,0x9210,606,Aggressor Channel,干扰通道,
 CbsSetupDxeRMB,0x9210,0x9210,607,Read Voltage Sweep Step Size,读取电压扫描步长,
-CbsSetupDxeRMB,0x9210,0x9210,608,"This option determines the step size for Read Data Eye voltage sweep, Supported options are 1,2 and 4",此选项用于设置读取数据眼图电压扫描的步进，可选值为 1、2 或 4。,
+CbsSetupDxeRMB,0x9210,0x9210,608,"This option determines the step size for Read Data Eye voltage sweep, Supported options are 1,2 and 4","此选项用于设置读取数据眼图电压扫描的步进，可选值为 1、2 或 4。
+这是处理器或主板相关的固件参数，适用范围由平台实现决定；不确定时保持自动或默认值。",
 CbsSetupDxeRMB,0x9210,0x9210,609,Read Timing Sweep Step Size,读取时序扫描步长,
-CbsSetupDxeRMB,0x9210,0x9210,610,"This options supports step size for Read Data Eye. Supported options are 1, 2 and 4",读取数据眼图扫描支持的步进值为 1、2 或 4。,
+CbsSetupDxeRMB,0x9210,0x9210,610,"This options supports step size for Read Data Eye. Supported options are 1, 2 and 4","读取数据眼图扫描支持的步进值为 1、2 或 4。
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,611,Write Voltage Sweep Step Size,写入电压扫描步长,
-CbsSetupDxeRMB,0x9210,0x9210,612,"This option determines the step size for write Data Eye voltage sweep, Supported options are 1,2 and 4",此选项用于设置写入数据眼图电压扫描的步进，可选值为 1、2 或 4。,
+CbsSetupDxeRMB,0x9210,0x9210,612,"This option determines the step size for write Data Eye voltage sweep, Supported options are 1,2 and 4","此选项用于设置写入数据眼图电压扫描的步进，可选值为 1、2 或 4。
+这是处理器或主板相关的固件参数，适用范围由平台实现决定；不确定时保持自动或默认值。",
 CbsSetupDxeRMB,0x9210,0x9210,613,Write Timing Sweep Step Size,写入时序扫描步长,
-CbsSetupDxeRMB,0x9210,0x9210,614,"This options supports step size for write Data Eye. Supported options are 1, 2 and 4",写入数据眼图扫描支持的步进值为 1、2 或 4。,
+CbsSetupDxeRMB,0x9210,0x9210,614,"This options supports step size for write Data Eye. Supported options are 1, 2 and 4","写入数据眼图扫描支持的步进值为 1、2 或 4。
+手动值应与内存规格匹配；不确定时保持自动，错误参数可能导致训练失败或运行不稳定。",
 CbsSetupDxeRMB,0x9210,0x9210,615,IOMMU,IOMMU,
 CbsSetupDxeRMB,0x9210,0x9210,616,Enable/Disable IOMMU,启用/禁用 IOMMU,
 CbsSetupDxeRMB,0x9210,0x9210,617,DMAr Support,DMAr 支持,
@@ -208,7 +226,8 @@ CbsSetupDxeRMB,0x9210,0x9210,618,Enable DMAr system protection during POST.,POST
 CbsSetupDxeRMB,0x9210,0x9210,619,DMA Protection,DMA 保护,
 CbsSetupDxeRMB,0x9210,0x9210,620,Enable DMA remap support in IVRS IVinfo Field.,在 IVRS IVinfo 字段中启用 DMA 地址重映射支持。,
 CbsSetupDxeRMB,0x9210,0x9210,621,SCPC attribute control,SCPC 属性控制,
-CbsSetupDxeRMB,0x9210,0x9210,622,Used to control the active behavior of IOMMU and DMAr support and DMA protection options,用于控制 IOMMU、DMAr 支持和 DMA 保护选项的启用状态。,
+CbsSetupDxeRMB,0x9210,0x9210,622,Used to control the active behavior of IOMMU and DMAr support and DMA protection options,"用于控制 IOMMU、DMAr 支持和 DMA 保护选项的启用状态。
+这是处理器或主板相关的固件参数，适用范围由平台实现决定；不确定时保持自动或默认值。",
 CbsSetupDxeRMB,0x9210,0x9210,623,3,3,
 CbsSetupDxeRMB,0x9210,0x9210,624,PCIe ARI Support,PCIe ARI 支持,
 CbsSetupDxeRMB,0x9210,0x9210,625,Enable/Disable ARI,启用/禁用 ARI,
@@ -230,7 +249,8 @@ CbsSetupDxeRMB,0x9210,0x9210,640,"UMA Legacy Version
 UMA Non Legacy Version
 Hybrid Secure","UMA 传统版本
 UMA 非传统版本
-混合安全模式",
+混合安全模式
+这是处理器或主板相关的固件参数，适用范围由平台实现决定；不确定时保持自动或默认值。",
 CbsSetupDxeRMB,0x9210,0x9210,641,Legacy,传统模式,
 CbsSetupDxeRMB,0x9210,0x9210,642,Non-Legacy,非传统模式,
 CbsSetupDxeRMB,0x9210,0x9210,643,UMA Frame buffer Size,UMA 帧缓冲区大小,
@@ -298,24 +318,29 @@ CbsSetupDxeRMB,0x9210,0x9210,704,No help string,无帮助说明,
 CbsSetupDxeRMB,0x9210,0x9210,705,SATA Controller,SATA 控制器,
 CbsSetupDxeRMB,0x9210,0x9210,706,Disable or enable OnChip SATA controller,禁用或启用片上 SATA 控制器。,
 CbsSetupDxeRMB,0x9210,0x9210,707,SATA Auto Shutdown,SATA 自动关闭,
-CbsSetupDxeRMB,0x9210,0x9210,708,Disable SATA controller if there is no port connection.,未连接任何端口时禁用 SATA 控制器。,
+CbsSetupDxeRMB,0x9210,0x9210,708,Disable SATA controller if there is no port connection.,"未连接任何端口时禁用 SATA 控制器。
+更改会影响 SATA 控制器或端口的枚举与访问；若系统磁盘依赖此控制器，设置不匹配可能无法启动。",
 CbsSetupDxeRMB,0x9210,0x9210,709,SATA Mode,SATA 模式,
-CbsSetupDxeRMB,0x9210,0x9210,710,Select OnChip SATA Type. Don't select RAID for Raven FP5 platform. Raven FP5 doesn't support RAID.,选择片上 SATA 类型。Raven FP5 平台不支持 RAID，请勿为该平台选择 RAID。,
+CbsSetupDxeRMB,0x9210,0x9210,710,Select OnChip SATA Type. Don't select RAID for Raven FP5 platform. Raven FP5 doesn't support RAID.,"选择片上 SATA 类型。Raven FP5 平台不支持 RAID，请勿为该平台选择 RAID。
+更改会影响 SATA 控制器或端口的枚举与访问；若系统磁盘依赖此控制器，设置不匹配可能无法启动。",
 CbsSetupDxeRMB,0x9210,0x9210,711,AHCI,AHCI,
 CbsSetupDxeRMB,0x9210,0x9210,712,AHCI as ID 0x7904,AHCI ID 0x7904,
 CbsSetupDxeRMB,0x9210,0x9210,713,RAID,RAID,
 CbsSetupDxeRMB,0x9210,0x9210,714,Sata RAS Support,SATA RAS 支持,
 CbsSetupDxeRMB,0x9210,0x9210,715,Disable or enable Sata RAS Support,禁用或启用 SATA RAS 支持。,
 CbsSetupDxeRMB,0x9210,0x9210,716,Sata Disabled AHCI Prefetch Function,SATA 禁用时的 AHCI 预取功能。,
-CbsSetupDxeRMB,0x9210,0x9210,717,Disable or enable Sata Disabled AHCI Prefetch Function,禁用或启用 SATA 禁用状态下的 AHCI 预取功能。,
+CbsSetupDxeRMB,0x9210,0x9210,717,Disable or enable Sata Disabled AHCI Prefetch Function,"禁用或启用 SATA 禁用状态下的 AHCI 预取功能。
+更改会影响 SATA 控制器或端口的枚举与访问；若系统磁盘依赖此控制器，设置不匹配可能无法启动。",
 CbsSetupDxeRMB,0x9210,0x9210,718,Aggresive SATA Device Sleep Port 0,SATA 设备深度睡眠端口 0,
 CbsSetupDxeRMB,0x9210,0x9210,719,No help string,无帮助说明,
 CbsSetupDxeRMB,0x9210,0x9210,720,DevSleep0 Port Number,DevSleep0 端口 编号,
-CbsSetupDxeRMB,0x9210,0x9210,721,SATA port number map to DEVSLP pad 0: 0-7: SATA 0; 8-15: SATA 1,SATA 端口号与 DEVSLP 焊盘 0 的映射：0–7 对应 SATA 0；8–15 对应 SATA 1。,
+CbsSetupDxeRMB,0x9210,0x9210,721,SATA port number map to DEVSLP pad 0: 0-7: SATA 0; 8-15: SATA 1,"SATA 端口号与 DEVSLP 焊盘 0 的映射：0–7 对应 SATA 0；8–15 对应 SATA 1。
+这是处理器或主板相关的固件参数，适用范围由平台实现决定；不确定时保持自动或默认值。",
 CbsSetupDxeRMB,0x9210,0x9210,722,Aggresive SATA Device Sleep Port 1,SATA 设备深度睡眠端口 1,
 CbsSetupDxeRMB,0x9210,0x9210,723,No help string,无帮助说明,
 CbsSetupDxeRMB,0x9210,0x9210,724,DevSleep1 Port Number,DevSleep1 端口 编号,
-CbsSetupDxeRMB,0x9210,0x9210,725,SATA port number map to DEVSLP pad 1: 0-7: SATA 0 ports; 8-15: SATA 1 ports,SATA 端口号与 DEVSLP 焊盘 1 的映射：0–7 对应 SATA 0 端口；8–15 对应 SATA 1 端口。,
+CbsSetupDxeRMB,0x9210,0x9210,725,SATA port number map to DEVSLP pad 1: 0-7: SATA 0 ports; 8-15: SATA 1 ports,"SATA 端口号与 DEVSLP 焊盘 1 的映射：0–7 对应 SATA 0 端口；8–15 对应 SATA 1 端口。
+这是处理器或主板相关的固件参数，适用范围由平台实现决定；不确定时保持自动或默认值。",
 CbsSetupDxeRMB,0x9210,0x9210,726,USB0 controller enable,启用 USB0 控制器,
 CbsSetupDxeRMB,0x9210,0x9210,727,Enable or disable USB3 controller.,启用或禁用 USB3 控制器。,
 CbsSetupDxeRMB,0x9210,0x9210,728,USB1 controller enable,启用 USB1 控制器,

@@ -1,0 +1,3367 @@
+{
+  "firmware": {
+    "image_version": "M6501RM.313",
+    "uefi_firmware_version": "1.17",
+    "bios_sha256": "e0e2c51da5b47b19809867339d331a341de84e5443b39870c4936ea0cab0454e",
+    "formsets": {
+      "CBS": {
+        "guid": "b04535e3-3004-4946-9eb7-149428983053",
+        "forms_sha256": "4946b1c2250d4ef29035283a9975e2dc4631036c294d45e73be59e0c14d707de"
+      },
+      "PBS": {
+        "guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+        "forms_sha256": "f524f144f2254889bad1839813bb65229090cb70233c1c9b33c6848e1928a0b3"
+      }
+    }
+  },
+  "entries": [
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 9,
+      "prompt": "组合 CBS",
+      "source_help": "No help string",
+      "translation": "进入 Combo CBS 子菜单，其中列出当前平台提供的处理器、内存及设备配置项。各项是否适用由处理器与固件版本决定；不熟悉的项目请保持默认。",
+      "source_prompt": "Combo CBS",
+      "prompt_id": 15
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 18,
+      "prompt": "SEV-ES ASID 空间上限控制",
+      "source_help": "No help string",
+      "translation": "设置划给 SEV-ES 虚拟机使用的 ASID 范围，影响可分配给不同 SEV/SEV-ES 虚拟机的标识数量。仅在配置 AMD SEV 虚拟化时调整；其他情况保持默认。",
+      "source_prompt": "SEV-ES ASID Space Limit Control",
+      "prompt_id": 42
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 21,
+      "prompt": "本地 APIC 模式",
+      "source_help": "No help string",
+      "translation": "选择处理器本地中断控制器模式。该模式需与操作系统和平台支持相匹配；不确定时使用固件默认值。",
+      "source_prompt": "Local APIC Mode",
+      "prompt_id": 49
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 27,
+      "prompt": "快速短 REP MOVSB",
+      "source_help": "No help string",
+      "translation": "控制处理器字符串复制/填充指令的硬件优化。通常保留默认值；仅在诊断特定兼容性或性能问题时调整。",
+      "source_prompt": "Fast Short REP MOVSB",
+      "prompt_id": 66
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 28,
+      "prompt": "增强 REP MOVSB/STOSB",
+      "source_help": "No help string",
+      "translation": "控制处理器字符串复制/填充指令的硬件优化。通常保留默认值；仅在诊断特定兼容性或性能问题时调整。",
+      "source_prompt": "Enhanced REP MOVSB/STOSB",
+      "prompt_id": 68
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 36,
+      "prompt": "核心看门狗定时器间隔",
+      "source_help": "No help string",
+      "translation": "设置 CPU 看门狗的计时区间，影响系统何时判定无响应并触发看门狗处理。该参数与平台实现相关；保持默认，除非在排查超时问题。",
+      "source_prompt": "Core Watchdog Timer Interval",
+      "prompt_id": 101
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 64,
+      "prompt": "当前内存时序设置",
+      "source_prompt": "Active Memory Timing Settings",
+      "prompt_id": 189,
+      "source_help": "Active Memory Timing Settings",
+      "translation": "打开当前活动内存时序配置。切换配置会改变正在使用的时序组；仅选择与内存相匹配且已验证的设置。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 145,
+      "prompt": "图样选择",
+      "source_help": "No help string",
+      "translation": "选择内存 MBIST 的测试数据模式。该模式会影响固件内存自检所执行的测试；仅在运行指定诊断时选择对应模式，日常使用保持默认。",
+      "source_prompt": "Pattern Select",
+      "prompt_id": 389
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 158,
+      "prompt": "当前内存时序设置",
+      "source_prompt": "Active Memory Timing Settings",
+      "prompt_id": 410,
+      "source_help": "Active Memory Timing Settings",
+      "translation": "打开当前活动内存时序配置。切换配置会改变正在使用的时序组；仅选择与内存相匹配且已验证的设置。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 234,
+      "prompt": "图样选择",
+      "source_help": "No help string",
+      "translation": "选择内存 MBIST 的测试数据模式。该模式会影响固件内存自检所执行的测试；仅在运行指定诊断时选择对应模式，日常使用保持默认。",
+      "source_prompt": "Pattern Select",
+      "prompt_id": 604
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 260,
+      "prompt": "I3C/I2C 0 启用",
+      "source_help": "No help string",
+      "translation": "启用或禁用对应的 I3C/I²C 控制器。禁用会使连接到该总线的设备无法使用；确认主板接线和设备需求后再修改。",
+      "source_prompt": "I3C/I2C 0 Enable",
+      "prompt_id": 684
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 261,
+      "prompt": "I3C 0 模式",
+      "source_help": "No help string",
+      "translation": "选择对应 I3C 控制器的工作模式。可用模式和连接设备的兼容性由平台定义；不确定时保持默认。",
+      "source_prompt": "I3C 0 Mode",
+      "prompt_id": 689
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 262,
+      "prompt": "I3C/I2C 1 启用",
+      "source_help": "No help string",
+      "translation": "启用或禁用对应的 I3C/I²C 控制器。禁用会使连接到该总线的设备无法使用；确认主板接线和设备需求后再修改。",
+      "source_prompt": "I3C/I2C 1 Enable",
+      "prompt_id": 693
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 263,
+      "prompt": "I3C 1 模式",
+      "source_help": "No help string",
+      "translation": "选择对应 I3C 控制器的工作模式。可用模式和连接设备的兼容性由平台定义；不确定时保持默认。",
+      "source_prompt": "I3C 1 Mode",
+      "prompt_id": 695
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 264,
+      "prompt": "I3C/I2C 2 启用",
+      "source_help": "No help string",
+      "translation": "启用或禁用对应的 I3C/I²C 控制器。禁用会使连接到该总线的设备无法使用；确认主板接线和设备需求后再修改。",
+      "source_prompt": "I3C/I2C 2 Enable",
+      "prompt_id": 697
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 265,
+      "prompt": "I3C 2 模式",
+      "source_help": "No help string",
+      "translation": "选择对应 I3C 控制器的工作模式。可用模式和连接设备的兼容性由平台定义；不确定时保持默认。",
+      "source_prompt": "I3C 2 Mode",
+      "prompt_id": 699
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 266,
+      "prompt": "I3C/I2C 3 启用",
+      "source_help": "No help string",
+      "translation": "启用或禁用对应的 I3C/I²C 控制器。禁用会使连接到该总线的设备无法使用；确认主板接线和设备需求后再修改。",
+      "source_prompt": "I3C/I2C 3 Enable",
+      "prompt_id": 701
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 267,
+      "prompt": "I3C 3 模式",
+      "source_help": "No help string",
+      "translation": "选择对应 I3C 控制器的工作模式。可用模式和连接设备的兼容性由平台定义；不确定时保持默认。",
+      "source_prompt": "I3C 3 Mode",
+      "prompt_id": 703
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 270,
+      "prompt": "SATA 设备深度睡眠端口 0",
+      "source_help": "No help string",
+      "translation": "控制该 SATA 端口的设备休眠行为。此项可能影响连接设备的低功耗与唤醒兼容性；不确定时保持默认。",
+      "source_prompt": "Aggresive SATA Device Sleep Port 0",
+      "prompt_id": 718
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 272,
+      "prompt": "SATA 设备深度睡眠端口 1",
+      "source_help": "No help string",
+      "translation": "控制该 SATA 端口的设备休眠行为。此项可能影响连接设备的低功耗与唤醒兼容性；不确定时保持默认。",
+      "source_prompt": "Aggresive SATA Device Sleep Port 1",
+      "prompt_id": 722
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 304,
+      "prompt": "UART 0 传统选项",
+      "source_help": "No help string",
+      "translation": "设置对应 UART 的传统接口选项，供固件或操作系统的串口功能使用。选项效果依平台而异；改动可能改变串口访问方式。",
+      "source_prompt": "Uart 0 Legacy Options",
+      "prompt_id": 781
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 305,
+      "prompt": "启用 UART 1（不支持硬件流量控制）",
+      "source_help": "No help string",
+      "translation": "启用对应 UART 串口；该项标明不提供硬件流控。只有连接设备不依赖硬件流控时才启用。",
+      "source_prompt": "Uart 1 Enable (no HW FC)",
+      "prompt_id": 787
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 306,
+      "prompt": "UART 1 传统选项",
+      "source_help": "No help string",
+      "translation": "设置对应 UART 的传统接口选项，供固件或操作系统的串口功能使用。选项效果依平台而异；改动可能改变串口访问方式。",
+      "source_prompt": "Uart 1 Legacy Options",
+      "prompt_id": 789
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 308,
+      "prompt": "UART 2 传统选项",
+      "source_help": "No help string",
+      "translation": "设置对应 UART 的传统接口选项，供固件或操作系统的串口功能使用。选项效果依平台而异；改动可能改变串口访问方式。",
+      "source_prompt": "Uart 2 Legacy Options",
+      "prompt_id": 793
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 309,
+      "prompt": "启用 UART 3（不支持硬件流量控制）",
+      "source_help": "No help string",
+      "translation": "启用对应 UART 串口；该项标明不提供硬件流控。只有连接设备不依赖硬件流控时才启用。",
+      "source_prompt": "Uart 3 Enable (no HW FC)",
+      "prompt_id": 795
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 310,
+      "prompt": "UART 3 传统选项",
+      "source_help": "No help string",
+      "translation": "设置对应 UART 的传统接口选项，供固件或操作系统的串口功能使用。选项效果依平台而异；改动可能改变串口访问方式。",
+      "source_prompt": "Uart 3 Legacy Options",
+      "prompt_id": 797
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 311,
+      "prompt": "启用 UART 4",
+      "source_help": "No help string",
+      "translation": "启用对应 UART 串口；该项标明不提供硬件流控。只有连接设备不依赖硬件流控时才启用。",
+      "source_prompt": "Uart 4 Enable",
+      "prompt_id": 799
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 312,
+      "prompt": "启用 eSPI",
+      "source_help": "No help string",
+      "translation": "启用或禁用 eSPI 控制器。它用于平台内部设备通信；禁用可能影响依赖该总线的设备，通常保持默认。",
+      "source_prompt": "ESPI Enable",
+      "prompt_id": 801
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 313,
+      "prompt": "启用 USB4 pre-CM",
+      "source_help": "No help string",
+      "translation": "控制 USB4 Connection Manager 驱动加载前的固件支持状态。安装或配置 USB4 驱动时按平台说明设置；不确定时保持默认。",
+      "source_prompt": "USB4 pre-CM Enable",
+      "prompt_id": 803
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 320,
+      "prompt": "启用 HFP",
+      "source_help": "No help string",
+      "translation": "启用或禁用“HFP Enable”所示的平台功能。禁用可能使相应设备或功能不可用；适用性由当前主板和固件决定，不确定时保持默认。",
+      "source_prompt": "HFP Enable",
+      "prompt_id": 815
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 321,
+      "prompt": "启用 HID",
+      "source_help": "No help string",
+      "translation": "启用或禁用固件中的对应 HID 设备接口。确切设备由平台实现决定；禁用可能使该设备不可用，请保持默认，除非有明确诊断需求。",
+      "source_prompt": "HID Enable",
+      "prompt_id": 817
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 322,
+      "prompt": "HID SPI 读取模式",
+      "source_help": "No help string",
+      "translation": "选择对应 HID 设备的 SPI 读取方式。此参数与平台控制器和连接设备有关；无设备厂商参数时保持默认。",
+      "source_prompt": "HID Spi Read Mode",
+      "prompt_id": 819
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 323,
+      "prompt": "HID SPI 速度",
+      "source_help": "No help string",
+      "translation": "设置对应 HID 设备的 SPI 通信速度。速度须与平台和设备兼容；不匹配可能导致通信失败，保持默认。",
+      "source_prompt": "HID Spi Speed",
+      "prompt_id": 824
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 326,
+      "prompt": "启用 HID2",
+      "source_help": "No help string",
+      "translation": "启用或禁用固件中的对应 HID 设备接口。确切设备由平台实现决定；禁用可能使该设备不可用，请保持默认，除非有明确诊断需求。",
+      "source_prompt": "HID2 Enable",
+      "prompt_id": 836
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 327,
+      "prompt": "HID2 SPI 读取模式",
+      "source_help": "No help string",
+      "translation": "选择对应 HID 设备的 SPI 读取方式。此参数与平台控制器和连接设备有关；无设备厂商参数时保持默认。",
+      "source_prompt": "HID2 Spi Read Mode",
+      "prompt_id": 838
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 328,
+      "prompt": "HID2 SPI 速度",
+      "source_help": "No help string",
+      "translation": "设置对应 HID 设备的 SPI 通信速度。速度须与平台和设备兼容；不匹配可能导致通信失败，保持默认。",
+      "source_prompt": "HID2 Spi Speed",
+      "prompt_id": 840
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 331,
+      "prompt": "持续功耗限制",
+      "source_prompt": "Sustained Power Limit",
+      "prompt_id": 855,
+      "source_help": "Sustained Power Limit",
+      "translation": "设置 APU 的持续功耗上限。提高上限可能增加功耗和热量；请按设备厂商规格设置，普通使用保持默认。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 358,
+      "prompt": "STT_PCB_SENSOR_COUNT",
+      "source_help": "No help string",
+      "translation": "指定 STT 热管理使用的主板温度传感器数量。此值须与板载传感器及固件配置一致；错误设置会影响温度策略，普通用户保持默认。",
+      "source_prompt": "STT_PCB_SENSOR_COUNT",
+      "prompt_id": 909
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 368,
+      "prompt": "STT_ALPHA_APU",
+      "source_help": "No help string",
+      "translation": "STT 温度/功耗控制算法的系数参数，影响固件对传感器数据的调节。精确含义和有效范围取决于平台实现；保持默认。",
+      "source_prompt": "STT_ALPHA_APU",
+      "prompt_id": 929
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 369,
+      "prompt": "STT_ALPHA_HS2",
+      "source_help": "No help string",
+      "translation": "STT 温度/功耗控制算法的系数参数，影响固件对传感器数据的调节。精确含义和有效范围取决于平台实现；保持默认。",
+      "source_prompt": "STT_ALPHA_HS2",
+      "prompt_id": 931
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 370,
+      "prompt": "STT_SKIN_TEMPERATURE_LIMIT_APU",
+      "source_help": "No help string",
+      "translation": "设置 STT 热管理使用的表面温度阈值。固件可据此调整平台功耗策略；阈值应由设备厂商校准，保持默认。",
+      "source_prompt": "STT_SKIN_TEMPERATURE_LIMIT_APU",
+      "prompt_id": 933
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 371,
+      "prompt": "STT_SKIN_TEMPERATURE_LIMIT_HS2",
+      "source_help": "No help string",
+      "translation": "设置 STT 热管理使用的表面温度阈值。固件可据此调整平台功耗策略；阈值应由设备厂商校准，保持默认。",
+      "source_prompt": "STT_SKIN_TEMPERATURE_LIMIT_HS2",
+      "prompt_id": 935
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 372,
+      "prompt": "STT_ERROR_COEFF",
+      "source_help": "No help string",
+      "translation": "STT 热管理算法的误差修正参数。具体单位和算法由平台固件定义；错误值可能改变温控策略，请保持默认。",
+      "source_prompt": "STT_ERROR_COEFF",
+      "prompt_id": 937
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 373,
+      "prompt": "STT_ERROR_RATE_COEFF",
+      "source_help": "No help string",
+      "translation": "STT 热管理算法的误差修正参数。具体单位和算法由平台固件定义；错误值可能改变温控策略，请保持默认。",
+      "source_prompt": "STT_ERROR_RATE_COEFF",
+      "prompt_id": 939
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 394,
+      "prompt": "SmartShift 控制",
+      "source_help": "No help string",
+      "translation": "控制 AMD SmartShift 平台功耗协调功能。该功能是否生效取决于处理器、显卡和系统固件；非故障排查场景保持默认。",
+      "source_prompt": "SmartShift Control",
+      "prompt_id": 982
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 404,
+      "prompt": "ABL 控制台输出启动模式选择",
+      "source_help": "No help string",
+      "translation": "选择 ABL 固件阶段的控制台输出模式。更改可能影响启动阶段调试信息输出到哪里；不需要串口调试时保持默认。",
+      "source_prompt": "ABL Console Out Boot Mode Select",
+      "prompt_id": 1004
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 469,
+      "prompt": "USB2 端口 0",
+      "source_prompt": "USB2 Port 0",
+      "prompt_id": 1153,
+      "source_help": "USB2 Port 0",
+      "translation": "启用或禁用对应的 USB2 端口 0。禁用后连接到此控制器的该 USB 2.0 端口/设备将不可用；仅在确认该端口不使用时关闭。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 470,
+      "prompt": "USB2 端口 1",
+      "source_prompt": "USB2 Port 1",
+      "prompt_id": 1155,
+      "source_help": "USB2 Port 1",
+      "translation": "启用或禁用对应的 USB2 端口 1。禁用后连接到此控制器的该 USB 2.0 端口/设备将不可用；仅在确认该端口不使用时关闭。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 471,
+      "prompt": "USB2 端口 2",
+      "source_prompt": "USB2 Port 2",
+      "prompt_id": 1157,
+      "source_help": "USB2 Port 2",
+      "translation": "启用或禁用对应的 USB2 端口 2。禁用后连接到此控制器的该 USB 2.0 端口/设备将不可用；仅在确认该端口不使用时关闭。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 472,
+      "prompt": "USB2 端口 3",
+      "source_prompt": "USB2 Port 3",
+      "prompt_id": 1159,
+      "source_help": "USB2 Port 3",
+      "translation": "启用或禁用对应的 USB2 端口 3。禁用后连接到此控制器的该 USB 2.0 端口/设备将不可用；仅在确认该端口不使用时关闭。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 473,
+      "prompt": "USB2 端口 4",
+      "source_prompt": "USB2 Port 4",
+      "prompt_id": 1161,
+      "source_help": "USB2 Port 4",
+      "translation": "启用或禁用对应的 USB2 端口 4。禁用后连接到此控制器的该 USB 2.0 端口/设备将不可用；仅在确认该端口不使用时关闭。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 474,
+      "prompt": "USB2 端口 5",
+      "source_prompt": "USB2 Port 5",
+      "prompt_id": 1163,
+      "source_help": "USB2 Port 5",
+      "translation": "启用或禁用对应的 USB2 端口 5。禁用后连接到此控制器的该 USB 2.0 端口/设备将不可用；仅在确认该端口不使用时关闭。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 475,
+      "prompt": "USB2 端口 6",
+      "source_prompt": "USB2 Port 6",
+      "prompt_id": 1165,
+      "source_help": "USB2 Port 6",
+      "translation": "启用或禁用对应的 USB2 端口 6。禁用后连接到此控制器的该 USB 2.0 端口/设备将不可用；仅在确认该端口不使用时关闭。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 476,
+      "prompt": "USB2 端口 7",
+      "source_prompt": "USB2 Port 7",
+      "prompt_id": 1167,
+      "source_help": "USB2 Port 7",
+      "translation": "启用或禁用对应的 USB2 端口 7。禁用后连接到此控制器的该 USB 2.0 端口/设备将不可用；仅在确认该端口不使用时关闭。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 477,
+      "prompt": "USB2 端口 8",
+      "source_prompt": "USB2 Port 8",
+      "prompt_id": 1169,
+      "source_help": "USB2 Port 8",
+      "translation": "启用或禁用对应的 USB2 端口 8。禁用后连接到此控制器的该 USB 2.0 端口/设备将不可用；仅在确认该端口不使用时关闭。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 478,
+      "prompt": "USB2 端口 9",
+      "source_prompt": "USB2 Port 9",
+      "prompt_id": 1171,
+      "source_help": "USB2 Port 9",
+      "translation": "启用或禁用对应的 USB2 端口 9。禁用后连接到此控制器的该 USB 2.0 端口/设备将不可用；仅在确认该端口不使用时关闭。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 479,
+      "prompt": "USB2 端口 10",
+      "source_prompt": "USB2 Port 10",
+      "prompt_id": 1173,
+      "source_help": "USB2 Port 10",
+      "translation": "设置“USB2 端口 10”这一固件选项。右侧原帮助仅重复了选项名称，当前 BIOS 未说明其具体作用；请保持默认值，除非设备厂商提供明确配置要求。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 480,
+      "prompt": "USB2 端口 11",
+      "source_prompt": "USB2 Port 11",
+      "prompt_id": 1175,
+      "source_help": "USB2 Port 11",
+      "translation": "设置“USB2 端口 11”这一固件选项。右侧原帮助仅重复了选项名称，当前 BIOS 未说明其具体作用；请保持默认值，除非设备厂商提供明确配置要求。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 485,
+      "prompt": "USB2 端口 0",
+      "source_prompt": "USB2 Port 0",
+      "prompt_id": 1181,
+      "source_help": "USB2 Port 0",
+      "translation": "启用或禁用对应的 USB2 端口 0。禁用后连接到此控制器的该 USB 2.0 端口/设备将不可用；仅在确认该端口不使用时关闭。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 486,
+      "prompt": "USB2 端口 1",
+      "source_prompt": "USB2 Port 1",
+      "prompt_id": 1182,
+      "source_help": "USB2 Port 1",
+      "translation": "启用或禁用对应的 USB2 端口 1。禁用后连接到此控制器的该 USB 2.0 端口/设备将不可用；仅在确认该端口不使用时关闭。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 487,
+      "prompt": "USB2 端口 2",
+      "source_prompt": "USB2 Port 2",
+      "prompt_id": 1183,
+      "source_help": "USB2 Port 2",
+      "translation": "启用或禁用对应的 USB2 端口 2。禁用后连接到此控制器的该 USB 2.0 端口/设备将不可用；仅在确认该端口不使用时关闭。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 488,
+      "prompt": "USB2 端口 3",
+      "source_prompt": "USB2 Port 3",
+      "prompt_id": 1184,
+      "source_help": "USB2 Port 3",
+      "translation": "启用或禁用对应的 USB2 端口 3。禁用后连接到此控制器的该 USB 2.0 端口/设备将不可用；仅在确认该端口不使用时关闭。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 489,
+      "prompt": "USB2 端口 4",
+      "source_prompt": "USB2 Port 4",
+      "prompt_id": 1185,
+      "source_help": "USB2 Port 4",
+      "translation": "启用或禁用对应的 USB2 端口 4。禁用后连接到此控制器的该 USB 2.0 端口/设备将不可用；仅在确认该端口不使用时关闭。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 490,
+      "prompt": "USB2 端口 5",
+      "source_prompt": "USB2 Port 5",
+      "prompt_id": 1186,
+      "source_help": "USB2 Port 5",
+      "translation": "启用或禁用对应的 USB2 端口 5。禁用后连接到此控制器的该 USB 2.0 端口/设备将不可用；仅在确认该端口不使用时关闭。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 491,
+      "prompt": "USB2 端口 6",
+      "source_prompt": "USB2 Port 6",
+      "prompt_id": 1187,
+      "source_help": "USB2 Port 6",
+      "translation": "启用或禁用对应的 USB2 端口 6。禁用后连接到此控制器的该 USB 2.0 端口/设备将不可用；仅在确认该端口不使用时关闭。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 492,
+      "prompt": "USB2 端口 7",
+      "source_prompt": "USB2 Port 7",
+      "prompt_id": 1188,
+      "source_help": "USB2 Port 7",
+      "translation": "启用或禁用对应的 USB2 端口 7。禁用后连接到此控制器的该 USB 2.0 端口/设备将不可用；仅在确认该端口不使用时关闭。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 493,
+      "prompt": "USB2 端口 8",
+      "source_prompt": "USB2 Port 8",
+      "prompt_id": 1189,
+      "source_help": "USB2 Port 8",
+      "translation": "启用或禁用对应的 USB2 端口 8。禁用后连接到此控制器的该 USB 2.0 端口/设备将不可用；仅在确认该端口不使用时关闭。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 494,
+      "prompt": "USB2 端口 9",
+      "source_prompt": "USB2 Port 9",
+      "prompt_id": 1190,
+      "source_help": "USB2 Port 9",
+      "translation": "启用或禁用对应的 USB2 端口 9。禁用后连接到此控制器的该 USB 2.0 端口/设备将不可用；仅在确认该端口不使用时关闭。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 530,
+      "prompt": "USB2 端口 0",
+      "source_prompt": "USB2 Port 0",
+      "prompt_id": 1226,
+      "source_help": "USB2 Port 0",
+      "translation": "启用或禁用对应的 USB2 端口 0。禁用后连接到此控制器的该 USB 2.0 端口/设备将不可用；仅在确认该端口不使用时关闭。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 531,
+      "prompt": "USB2 端口 1",
+      "source_prompt": "USB2 Port 1",
+      "prompt_id": 1227,
+      "source_help": "USB2 Port 1",
+      "translation": "启用或禁用对应的 USB2 端口 1。禁用后连接到此控制器的该 USB 2.0 端口/设备将不可用；仅在确认该端口不使用时关闭。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 532,
+      "prompt": "USB2 端口 2",
+      "source_prompt": "USB2 Port 2",
+      "prompt_id": 1228,
+      "source_help": "USB2 Port 2",
+      "translation": "启用或禁用对应的 USB2 端口 2。禁用后连接到此控制器的该 USB 2.0 端口/设备将不可用；仅在确认该端口不使用时关闭。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 533,
+      "prompt": "USB2 端口 3",
+      "source_prompt": "USB2 Port 3",
+      "prompt_id": 1229,
+      "source_help": "USB2 Port 3",
+      "translation": "启用或禁用对应的 USB2 端口 3。禁用后连接到此控制器的该 USB 2.0 端口/设备将不可用；仅在确认该端口不使用时关闭。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 534,
+      "prompt": "USB2 端口 4",
+      "source_prompt": "USB2 Port 4",
+      "prompt_id": 1230,
+      "source_help": "USB2 Port 4",
+      "translation": "启用或禁用对应的 USB2 端口 4。禁用后连接到此控制器的该 USB 2.0 端口/设备将不可用；仅在确认该端口不使用时关闭。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 535,
+      "prompt": "USB2 端口 5",
+      "source_prompt": "USB2 Port 5",
+      "prompt_id": 1231,
+      "source_help": "USB2 Port 5",
+      "translation": "启用或禁用对应的 USB2 端口 5。禁用后连接到此控制器的该 USB 2.0 端口/设备将不可用；仅在确认该端口不使用时关闭。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 536,
+      "prompt": "USB2 端口 6",
+      "source_prompt": "USB2 Port 6",
+      "prompt_id": 1232,
+      "source_help": "USB2 Port 6",
+      "translation": "启用或禁用对应的 USB2 端口 6。禁用后连接到此控制器的该 USB 2.0 端口/设备将不可用；仅在确认该端口不使用时关闭。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 537,
+      "prompt": "USB2 端口 7",
+      "source_prompt": "USB2 Port 7",
+      "prompt_id": 1233,
+      "source_help": "USB2 Port 7",
+      "translation": "启用或禁用对应的 USB2 端口 7。禁用后连接到此控制器的该 USB 2.0 端口/设备将不可用；仅在确认该端口不使用时关闭。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 538,
+      "prompt": "USB2 端口 8",
+      "source_prompt": "USB2 Port 8",
+      "prompt_id": 1234,
+      "source_help": "USB2 Port 8",
+      "translation": "启用或禁用对应的 USB2 端口 8。禁用后连接到此控制器的该 USB 2.0 端口/设备将不可用；仅在确认该端口不使用时关闭。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 539,
+      "prompt": "USB2 端口 9",
+      "source_prompt": "USB2 Port 9",
+      "prompt_id": 1235,
+      "source_help": "USB2 Port 9",
+      "translation": "启用或禁用对应的 USB2 端口 9。禁用后连接到此控制器的该 USB 2.0 端口/设备将不可用；仅在确认该端口不使用时关闭。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 540,
+      "prompt": "USB2 端口 10",
+      "source_prompt": "USB2 Port 10",
+      "prompt_id": 1236,
+      "source_help": "USB2 Port 10",
+      "translation": "启用或禁用对应的 USB2 端口 10。禁用后连接到此控制器的该 USB 2.0 端口/设备将不可用；仅在确认该端口不使用时关闭。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 541,
+      "prompt": "USB2 端口 11",
+      "source_prompt": "USB2 Port 11",
+      "prompt_id": 1237,
+      "source_help": "USB2 Port 11",
+      "translation": "启用或禁用对应的 USB2 端口 11。禁用后连接到此控制器的该 USB 2.0 端口/设备将不可用；仅在确认该端口不使用时关闭。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 546,
+      "prompt": "USB2 端口 0",
+      "source_prompt": "USB2 Port 0",
+      "prompt_id": 1242,
+      "source_help": "USB2 Port 0",
+      "translation": "启用或禁用对应的 USB2 端口 0。禁用后连接到此控制器的该 USB 2.0 端口/设备将不可用；仅在确认该端口不使用时关闭。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 547,
+      "prompt": "USB2 端口 1",
+      "source_prompt": "USB2 Port 1",
+      "prompt_id": 1243,
+      "source_help": "USB2 Port 1",
+      "translation": "启用或禁用对应的 USB2 端口 1。禁用后连接到此控制器的该 USB 2.0 端口/设备将不可用；仅在确认该端口不使用时关闭。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 548,
+      "prompt": "USB2 端口 2",
+      "source_prompt": "USB2 Port 2",
+      "prompt_id": 1244,
+      "source_help": "USB2 Port 2",
+      "translation": "启用或禁用对应的 USB2 端口 2。禁用后连接到此控制器的该 USB 2.0 端口/设备将不可用；仅在确认该端口不使用时关闭。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 549,
+      "prompt": "USB2 端口 3",
+      "source_prompt": "USB2 Port 3",
+      "prompt_id": 1245,
+      "source_help": "USB2 Port 3",
+      "translation": "启用或禁用对应的 USB2 端口 3。禁用后连接到此控制器的该 USB 2.0 端口/设备将不可用；仅在确认该端口不使用时关闭。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 550,
+      "prompt": "USB2 端口 4",
+      "source_prompt": "USB2 Port 4",
+      "prompt_id": 1246,
+      "source_help": "USB2 Port 4",
+      "translation": "启用或禁用对应的 USB2 端口 4。禁用后连接到此控制器的该 USB 2.0 端口/设备将不可用；仅在确认该端口不使用时关闭。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 551,
+      "prompt": "USB2 端口 5",
+      "source_prompt": "USB2 Port 5",
+      "prompt_id": 1247,
+      "source_help": "USB2 Port 5",
+      "translation": "启用或禁用对应的 USB2 端口 5。禁用后连接到此控制器的该 USB 2.0 端口/设备将不可用；仅在确认该端口不使用时关闭。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 552,
+      "prompt": "USB2 端口 6",
+      "source_prompt": "USB2 Port 6",
+      "prompt_id": 1248,
+      "source_help": "USB2 Port 6",
+      "translation": "启用或禁用对应的 USB2 端口 6。禁用后连接到此控制器的该 USB 2.0 端口/设备将不可用；仅在确认该端口不使用时关闭。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 553,
+      "prompt": "USB2 端口 7",
+      "source_prompt": "USB2 Port 7",
+      "prompt_id": 1249,
+      "source_help": "USB2 Port 7",
+      "translation": "启用或禁用对应的 USB2 端口 7。禁用后连接到此控制器的该 USB 2.0 端口/设备将不可用；仅在确认该端口不使用时关闭。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 554,
+      "prompt": "USB2 端口 8",
+      "source_prompt": "USB2 Port 8",
+      "prompt_id": 1250,
+      "source_help": "USB2 Port 8",
+      "translation": "启用或禁用对应的 USB2 端口 8。禁用后连接到此控制器的该 USB 2.0 端口/设备将不可用；仅在确认该端口不使用时关闭。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 555,
+      "prompt": "USB2 端口 9",
+      "source_prompt": "USB2 Port 9",
+      "prompt_id": 1251,
+      "source_help": "USB2 Port 9",
+      "translation": "启用或禁用对应的 USB2 端口 9。禁用后连接到此控制器的该 USB 2.0 端口/设备将不可用；仅在确认该端口不使用时关闭。"
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 556,
+      "prompt": "",
+      "source_help": "",
+      "translation": "该固件项目没有可读名称或帮助文本。其用途无法从当前固件描述确认；请保持默认值。",
+      "source_prompt": "",
+      "prompt_id": 0
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 557,
+      "prompt": "",
+      "source_help": "",
+      "translation": "该固件项目没有可读名称或帮助文本。其用途无法从当前固件描述确认；请保持默认值。",
+      "source_prompt": "",
+      "prompt_id": 0
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 28684,
+      "prompt": "Opcache 灰显标志",
+      "source_help": "No help string",
+      "translation": "此项是 Opcache 选项的固件显示/灰显控制标志。其具体行为由当前处理器和 BIOS 实现决定；普通使用请保持默认。",
+      "source_prompt": "Opcache grayout flag",
+      "prompt_id": 33
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 28686,
+      "prompt": "超频模式",
+      "source_help": "No help string",
+      "translation": "选择处理器超频控制模式。手动调校可能超出 AMD 规格，造成损坏或不稳定，并可能影响保修；一般使用默认设置。",
+      "source_prompt": "OC Mode",
+      "prompt_id": 72
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 28711,
+      "prompt": "TSME",
+      "source_help": "No help string",
+      "translation": "控制透明系统内存加密（TSME）相关功能。是否支持及其具体行为取决于处理器和固件；仅按平台安全配置要求调整。",
+      "source_prompt": "TSME",
+      "prompt_id": 358
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 28727,
+      "prompt": "TSME",
+      "source_help": "No help string",
+      "translation": "控制透明系统内存加密（TSME）相关功能。是否支持及其具体行为取决于处理器和固件；仅按平台安全配置要求调整。",
+      "source_prompt": "TSME",
+      "prompt_id": 589
+    },
+    {
+      "formset_guid": "b04535e3-3004-4946-9eb7-149428983053",
+      "question_id": 28732,
+      "prompt": "PSPP 策略",
+      "source_prompt": "PSPP Policy",
+      "prompt_id": 628,
+      "source_help": "PSPP Policy",
+      "translation": "设置 PCIe 设备的 PSPP（PCIe 速度/省电策略）。不同策略会影响链路性能与功耗；不确定时保持默认。"
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 14,
+      "prompt": "启用 SLT 检查",
+      "source_prompt": "Enable SLT check",
+      "prompt_id": 475,
+      "source_help": "Enable SLT check",
+      "translation": "SLT 检查开关。固件未提供该缩写对应的检查范围；通常属于平台验证/服务配置，普通使用保持默认。"
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 29,
+      "prompt": "WWAN 设备支持",
+      "source_prompt": "WWAN device support",
+      "prompt_id": 780,
+      "source_help": "WWAN device support",
+      "translation": "启用或禁用 WWAN 无线广域网设备支持。若本机未配 WWAN 模块，保持默认；禁用可能使内置蜂窝网络设备不可用。"
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 61,
+      "prompt": "时钟电源管理：CLK_REQ0",
+      "source_prompt": "Clock PM: CLK_REQ0",
+      "prompt_id": 186,
+      "source_help": "Clock PM: CLK_REQ0",
+      "translation": "设置“时钟电源管理：CLK_REQ0”这一固件选项。右侧原帮助仅重复了选项名称，当前 BIOS 未说明其具体作用；请保持默认值，除非设备厂商提供明确配置要求。"
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 62,
+      "prompt": "时钟电源管理：CLK_REQ1",
+      "source_prompt": "Clock PM: CLK_REQ1",
+      "prompt_id": 187,
+      "source_help": "Clock PM: CLK_REQ1",
+      "translation": "设置“时钟电源管理：CLK_REQ1”这一固件选项。右侧原帮助仅重复了选项名称，当前 BIOS 未说明其具体作用；请保持默认值，除非设备厂商提供明确配置要求。"
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 63,
+      "prompt": "时钟电源管理：CLK_REQ2",
+      "source_prompt": "Clock PM: CLK_REQ2",
+      "prompt_id": 188,
+      "source_help": "Clock PM: CLK_REQ2",
+      "translation": "设置“时钟电源管理：CLK_REQ2”这一固件选项。右侧原帮助仅重复了选项名称，当前 BIOS 未说明其具体作用；请保持默认值，除非设备厂商提供明确配置要求。"
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 64,
+      "prompt": "时钟电源管理：CLK_REQ3",
+      "source_prompt": "Clock PM: CLK_REQ3",
+      "prompt_id": 189,
+      "source_help": "Clock PM: CLK_REQ3",
+      "translation": "设置“时钟电源管理：CLK_REQ3”这一固件选项。右侧原帮助仅重复了选项名称，当前 BIOS 未说明其具体作用；请保持默认值，除非设备厂商提供明确配置要求。"
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 65,
+      "prompt": "时钟电源管理：CLK_REQ4",
+      "source_prompt": "Clock PM: CLK_REQ4",
+      "prompt_id": 190,
+      "source_help": "Clock PM: CLK_REQ4",
+      "translation": "设置“时钟电源管理：CLK_REQ4”这一固件选项。右侧原帮助仅重复了选项名称，当前 BIOS 未说明其具体作用；请保持默认值，除非设备厂商提供明确配置要求。"
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 66,
+      "prompt": "时钟电源管理：CLK_REQ5",
+      "source_prompt": "Clock PM: CLK_REQ5",
+      "prompt_id": 191,
+      "source_help": "Clock PM: CLK_REQ5",
+      "translation": "设置“时钟电源管理：CLK_REQ5”这一固件选项。右侧原帮助仅重复了选项名称，当前 BIOS 未说明其具体作用；请保持默认值，除非设备厂商提供明确配置要求。"
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 67,
+      "prompt": "时钟电源管理：CLK_REQ6",
+      "source_prompt": "Clock PM: CLK_REQ6",
+      "prompt_id": 192,
+      "source_help": "Clock PM: CLK_REQ6",
+      "translation": "设置“时钟电源管理：CLK_REQ6”这一固件选项。右侧原帮助仅重复了选项名称，当前 BIOS 未说明其具体作用；请保持默认值，除非设备厂商提供明确配置要求。"
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 72,
+      "prompt": "USB4 不可预取 MMIO 对齐（0–65534 MB）",
+      "source_prompt": "USB4 non-Prefetch MMIO align (0 ~ 65534 MB)",
+      "prompt_id": 528,
+      "source_help": "USB4 non-Prefetch MMIO align (0 ~ 65534 MB)",
+      "translation": "设置 USB4 不可预取 MMIO 的对齐参数。此项参与设备资源分配；错误值可能使 USB4/扩展坞资源配置失败，普通使用保持默认。"
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 74,
+      "prompt": "USB4 可预取 MMIO 对齐（0–65534 MB）",
+      "source_prompt": "USB4 Prefetch MMIO align (0 ~ 65534 MB)",
+      "prompt_id": 529,
+      "source_help": "USB4 Prefetch MMIO align (0 ~ 65534 MB)",
+      "translation": "设置 USB4 可预取 MMIO 的对齐参数。此项参与设备资源分配；错误值可能使 USB4/扩展坞资源配置失败，普通使用保持默认。"
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 136,
+      "prompt": "触摸板从设备地址",
+      "source_prompt": "Touchpad Slave address",
+      "prompt_id": 261,
+      "source_help": "Touchpad Slave address",
+      "translation": "设置触摸板 I²C 从设备地址。仅在替换触摸板/控制器或按设备厂商要求排障时修改；地址不匹配会导致触摸板无法识别。"
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 137,
+      "prompt": "触摸板 HID 描述符地址",
+      "source_prompt": "Touchpad HID Descriptor address",
+      "prompt_id": 263,
+      "source_help": "Touchpad HID Descriptor address",
+      "translation": "设置触摸板 HID 描述符地址。仅在替换触摸板/控制器或按设备厂商要求排障时修改；地址不匹配会导致触摸板无法识别。"
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 138,
+      "prompt": "MITT/WITT 选择",
+      "source_prompt": "MITT/WITT Selection",
+      "prompt_id": 198,
+      "source_help": "MITT/WITT Selection",
+      "translation": "选择 MITT/WITT 接口模式。此名称和行为由平台固件定义，当前固件未给出说明；不确定时保持默认。"
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 177,
+      "prompt": "AC 最佳性能限制",
+      "source_help": " ",
+      "translation": "设置使用AC供电、处于“Best Performance”场景时的 PMF 性能/功耗限制参数。该固件未说明此字段的具体单位和限值，关系到平台调校，请保持默认。",
+      "source_prompt": "AC_Best_Performance_Limit",
+      "prompt_id": 544
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 178,
+      "prompt": "风扇 ID AC 最佳性能限制",
+      "source_help": " ",
+      "translation": "选择“AC Best Performance Limit”电源/性能场景使用的风扇策略编号。编号须匹配平台内置风扇表；不匹配可能导致风扇响应不合适，请保持默认。",
+      "source_prompt": "Fan_ID_AC_Best_Performance_Limit",
+      "prompt_id": 545
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 179,
+      "prompt": "AC 较佳性能限制",
+      "source_help": " ",
+      "translation": "设置使用AC供电、处于“Better Performance”场景时的 PMF 性能/功耗限制参数。该固件未说明此字段的具体单位和限值，关系到平台调校，请保持默认。",
+      "source_prompt": "AC_Better_Performance_Limit",
+      "prompt_id": 546
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 180,
+      "prompt": "风扇 ID AC 较佳性能限制",
+      "source_help": " ",
+      "translation": "选择“AC Better Performance Limit”电源/性能场景使用的风扇策略编号。编号须匹配平台内置风扇表；不匹配可能导致风扇响应不合适，请保持默认。",
+      "source_prompt": "Fan_ID_AC_Better_Performance_Limit",
+      "prompt_id": 547
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 181,
+      "prompt": "交流电池限值",
+      "source_help": " ",
+      "translation": "设置使用AC供电、处于“Better Battery”场景时的 PMF 性能/功耗限制参数。该固件未说明此字段的具体单位和限值，关系到平台调校，请保持默认。",
+      "source_prompt": "AC_Better_Battery_Limit",
+      "prompt_id": 548
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 182,
+      "prompt": "交流风扇电池限值",
+      "source_help": " ",
+      "translation": "选择“AC Better Battery Limit”电源/性能场景使用的风扇策略编号。编号须匹配平台内置风扇表；不匹配可能导致风扇响应不合适，请保持默认。",
+      "source_prompt": "Fan_ID_AC_Better_Battery_Limit",
+      "prompt_id": 549
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 183,
+      "prompt": "DC 最佳性能限制",
+      "source_help": " ",
+      "translation": "设置使用DC供电、处于“Best Performance”场景时的 PMF 性能/功耗限制参数。该固件未说明此字段的具体单位和限值，关系到平台调校，请保持默认。",
+      "source_prompt": "DC_Best_Performance_Limit",
+      "prompt_id": 550
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 184,
+      "prompt": "风扇 ID DC 最佳性能限制",
+      "source_help": " ",
+      "translation": "选择“DC Best Performance Limit”电源/性能场景使用的风扇策略编号。编号须匹配平台内置风扇表；不匹配可能导致风扇响应不合适，请保持默认。",
+      "source_prompt": "Fan_ID_DC_Best_Performance_Limit",
+      "prompt_id": 551
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 185,
+      "prompt": "DC 较佳性能限制",
+      "source_help": " ",
+      "translation": "设置使用DC供电、处于“Better Performance”场景时的 PMF 性能/功耗限制参数。该固件未说明此字段的具体单位和限值，关系到平台调校，请保持默认。",
+      "source_prompt": "DC_Better_Performance_Limit",
+      "prompt_id": 552
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 186,
+      "prompt": "风扇 ID DC 较佳性能限制",
+      "source_help": " ",
+      "translation": "选择“DC Better Performance Limit”电源/性能场景使用的风扇策略编号。编号须匹配平台内置风扇表；不匹配可能导致风扇响应不合适，请保持默认。",
+      "source_prompt": "Fan_ID_DC_Better_Performance_Limit",
+      "prompt_id": 553
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 187,
+      "prompt": "直流电池限值",
+      "source_help": " ",
+      "translation": "设置使用DC供电、处于“Better Battery”场景时的 PMF 性能/功耗限制参数。该固件未说明此字段的具体单位和限值，关系到平台调校，请保持默认。",
+      "source_prompt": "DC_Better_Battery_Limit",
+      "prompt_id": 554
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 188,
+      "prompt": "直流风扇电池限值",
+      "source_help": " ",
+      "translation": "选择“DC Better Battery Limit”电源/性能场景使用的风扇策略编号。编号须匹配平台内置风扇表；不匹配可能导致风扇响应不合适，请保持默认。",
+      "source_prompt": "Fan_ID_DC_Better_Battery_Limit",
+      "prompt_id": 555
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 189,
+      "prompt": "直流省电限值",
+      "source_help": " ",
+      "translation": "设置使用DC供电、处于“Battery Saver”场景时的 PMF 性能/功耗限制参数。该固件未说明此字段的具体单位和限值，关系到平台调校，请保持默认。",
+      "source_prompt": "DC_Battery_Saver_Limit",
+      "prompt_id": 556
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 190,
+      "prompt": "直流风扇省电限值",
+      "source_help": " ",
+      "translation": "选择“DC Battery Saver Limit”电源/性能场景使用的风扇策略编号。编号须匹配平台内置风扇表；不匹配可能导致风扇响应不合适，请保持默认。",
+      "source_prompt": "Fan_ID_DC_Battery_Saver_Limit",
+      "prompt_id": 557
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 193,
+      "prompt": "温度阈值 平衡模式 转为 性能模式",
+      "source_help": " ",
+      "translation": "设置从“Balanced”切换到“Perf”模式时的温度阈值。更改会影响模式切换时机；单位与范围由平台定义，建议保持默认。",
+      "source_prompt": "T_Balanced_to_Perf",
+      "prompt_id": 566
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 194,
+      "prompt": "温度阈值 性能模式 转为 平衡模式",
+      "source_help": " ",
+      "translation": "设置从“Perf”切换到“Balanced”模式时的温度阈值。更改会影响模式切换时机；单位与范围由平台定义，建议保持默认。",
+      "source_prompt": "T_Perf_to_Balanced",
+      "prompt_id": 567
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 195,
+      "prompt": "温度阈值 静音模式 转为 平衡模式",
+      "source_help": " ",
+      "translation": "设置从“Quiet”切换到“Balanced”模式时的温度阈值。更改会影响模式切换时机；单位与范围由平台定义，建议保持默认。",
+      "source_prompt": "T_Quiet_to_Balanced",
+      "prompt_id": 568
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 196,
+      "prompt": "温度阈值 平衡模式 转为 静音模式",
+      "source_help": " ",
+      "translation": "设置从“Balanced”切换到“Quiet”模式时的温度阈值。更改会影响模式切换时机；单位与范围由平台定义，建议保持默认。",
+      "source_prompt": "T_Balanced_to_Quiet",
+      "prompt_id": 569
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 197,
+      "prompt": "功率下限 性能模式",
+      "source_help": " ",
+      "translation": "设置“Perf”模式的功率下限参数。它参与 PMF 功耗策略；具体单位和有效范围由平台定义，请保持默认。",
+      "source_prompt": "Pfloor_Perf",
+      "prompt_id": 570
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 198,
+      "prompt": "功率下限 平衡模式",
+      "source_help": " ",
+      "translation": "设置“Balanced”模式的功率下限参数。它参与 PMF 功耗策略；具体单位和有效范围由平台定义，请保持默认。",
+      "source_prompt": "Pfloor_Balanced",
+      "prompt_id": 571
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 199,
+      "prompt": "功率下限 静音模式",
+      "source_help": " ",
+      "translation": "设置“Quiet”模式的功率下限参数。它参与 PMF 功耗策略；具体单位和有效范围由平台定义，请保持默认。",
+      "source_prompt": "Pfloor_Quiet",
+      "prompt_id": 572
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 200,
+      "prompt": "功率差值 平衡模式 转为 性能模式",
+      "source_help": " ",
+      "translation": "设置从“Balanced”切换到“Perf”模式时的功率差阈值。该值会影响模式切换条件；请保持平台默认值。",
+      "source_prompt": "P_delta_Balanced_to_Perf",
+      "prompt_id": 573
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 201,
+      "prompt": "功率差值 性能模式 转为 平衡模式",
+      "source_help": " ",
+      "translation": "设置从“Perf”切换到“Balanced”模式时的功率差阈值。该值会影响模式切换条件；请保持平台默认值。",
+      "source_prompt": "P_delta_Perf_to_Balanced",
+      "prompt_id": 574
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 202,
+      "prompt": "功率差值 静音模式 转为 平衡模式",
+      "source_help": " ",
+      "translation": "设置从“Quiet”切换到“Balanced”模式时的功率差阈值。该值会影响模式切换条件；请保持平台默认值。",
+      "source_prompt": "P_delta_Quiet_to_Balanced",
+      "prompt_id": 575
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 203,
+      "prompt": "功率差值 平衡模式 转为 静音模式",
+      "source_help": " ",
+      "translation": "设置从“Balanced”切换到“Quiet”模式时的功率差阈值。该值会影响模式切换条件；请保持平台默认值。",
+      "source_prompt": "P_delta_Balanced_to_Quiet",
+      "prompt_id": 576
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 204,
+      "prompt": "STT 皮肤温度上限 APU 性能模式 处于 膝上模式",
+      "source_help": " ",
+      "translation": "设置“APU Perf on Lap”场景的 STT 表面温度上限。固件可据此调整平台功耗策略；这是设备厂商校准值，建议保持默认。",
+      "source_prompt": "STT_SkinTempLimit_APU_Perf_on_Lap",
+      "prompt_id": 577
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 205,
+      "prompt": "STT 皮肤温度上限 HS2 性能模式 处于 膝上模式",
+      "source_help": " ",
+      "translation": "设置“HS2 Perf on Lap”场景的 STT 表面温度上限。固件可据此调整平台功耗策略；这是设备厂商校准值，建议保持默认。",
+      "source_prompt": "STT_SkinTempLimit_HS2_Perf_on_Lap",
+      "prompt_id": 578
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 206,
+      "prompt": "STT 皮肤温度上限 APU 性能模式",
+      "source_help": " ",
+      "translation": "设置“APU Perf”场景的 STT 表面温度上限。固件可据此调整平台功耗策略；这是设备厂商校准值，建议保持默认。",
+      "source_prompt": "STT_SkinTempLimit_APU_Perf",
+      "prompt_id": 579
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 207,
+      "prompt": "STT 皮肤温度上限 HS2 性能模式",
+      "source_help": " ",
+      "translation": "设置“HS2 Perf”场景的 STT 表面温度上限。固件可据此调整平台功耗策略；这是设备厂商校准值，建议保持默认。",
+      "source_prompt": "STT_SkinTempLimit_HS2_Perf",
+      "prompt_id": 580
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 208,
+      "prompt": "STT 皮肤温度上限 APU 平衡模式",
+      "source_help": " ",
+      "translation": "设置“APU Balanced”场景的 STT 表面温度上限。固件可据此调整平台功耗策略；这是设备厂商校准值，建议保持默认。",
+      "source_prompt": "STT_SkinTempLimit_APU_Balanced",
+      "prompt_id": 581
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 209,
+      "prompt": "STT 皮肤温度上限 HS2 平衡模式",
+      "source_help": " ",
+      "translation": "设置“HS2 Balanced”场景的 STT 表面温度上限。固件可据此调整平台功耗策略；这是设备厂商校准值，建议保持默认。",
+      "source_prompt": "STT_SkinTempLimit_HS2_Balanced",
+      "prompt_id": 582
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 210,
+      "prompt": "STT 皮肤温度上限 APU 静音模式",
+      "source_help": " ",
+      "translation": "设置“APU Quiet”场景的 STT 表面温度上限。固件可据此调整平台功耗策略；这是设备厂商校准值，建议保持默认。",
+      "source_prompt": "STT_SkinTempLimit_APU_Quiet",
+      "prompt_id": 583
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 211,
+      "prompt": "STT 皮肤温度上限 HS2",
+      "source_help": " ",
+      "translation": "设置“HS2”场景的 STT 表面温度上限。固件可据此调整平台功耗策略；这是设备厂商校准值，建议保持默认。",
+      "source_prompt": "STT_SkinTempLimit_HS2",
+      "prompt_id": 584
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 212,
+      "prompt": "STTMinLimit 性能模式（膝上使用）",
+      "source_help": " ",
+      "translation": "设置“Perf on lap”场景下 STT 的最低持续功耗参数。它会影响温度管理时的功耗下限；具体值由平台设计决定，请保持默认。",
+      "source_prompt": "STTMinLimit_Perf_on_lap",
+      "prompt_id": 585
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 213,
+      "prompt": "STTMinLimit 性能模式",
+      "source_help": " ",
+      "translation": "设置“Perf”场景下 STT 的最低持续功耗参数。它会影响温度管理时的功耗下限；具体值由平台设计决定，请保持默认。",
+      "source_prompt": "STTMinLimit_Perf",
+      "prompt_id": 586
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 214,
+      "prompt": "STTMinLimit 平衡模式",
+      "source_help": " ",
+      "translation": "设置“Balanced”场景下 STT 的最低持续功耗参数。它会影响温度管理时的功耗下限；具体值由平台设计决定，请保持默认。",
+      "source_prompt": "STTMinLimit_Balanced",
+      "prompt_id": 587
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 215,
+      "prompt": "STTMinLimit 静音模式",
+      "source_help": " ",
+      "translation": "设置“Quiet”场景下 STT 的最低持续功耗参数。它会影响温度管理时的功耗下限；具体值由平台设计决定，请保持默认。",
+      "source_prompt": "STTMinLimit_Quiet",
+      "prompt_id": 588
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 216,
+      "prompt": "FPPT 性能模式（膝上使用）",
+      "source_help": " ",
+      "translation": "设置“Perf on lap”场景的快速功耗限制（FPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "FPPT_Perf_on_lap",
+      "prompt_id": 589
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 217,
+      "prompt": "SPPT 性能模式（膝上使用）",
+      "source_help": " ",
+      "translation": "设置“Perf on lap”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPPT_Perf_on_lap",
+      "prompt_id": 590
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 218,
+      "prompt": "SPL 性能模式（膝上使用）",
+      "source_help": " ",
+      "translation": "设置“Perf on lap”场景的持续功耗限制（SPL）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPL_Perf_on_lap",
+      "prompt_id": 591
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 219,
+      "prompt": "SPPT APU 单独 性能模式 处于 膝上模式",
+      "source_help": " ",
+      "translation": "设置“APUOnly Perf on Lap”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPPT_APUOnly_Perf_on_Lap",
+      "prompt_id": 592
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 220,
+      "prompt": "FPPT 性能模式",
+      "source_help": " ",
+      "translation": "设置“Perf”场景的快速功耗限制（FPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "FPPT_Perf",
+      "prompt_id": 593
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 221,
+      "prompt": "SPPT 性能模式",
+      "source_help": " ",
+      "translation": "设置“Perf”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPPT_Perf",
+      "prompt_id": 594
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 222,
+      "prompt": "SPL 性能模式",
+      "source_help": " ",
+      "translation": "设置“Perf”场景的持续功耗限制（SPL）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPL_Perf",
+      "prompt_id": 595
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 223,
+      "prompt": "SPPT APU 单独 性能模式",
+      "source_help": " ",
+      "translation": "设置“APUOnly Perf”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPPT_APUOnly_Perf",
+      "prompt_id": 596
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 224,
+      "prompt": "FPPT 平衡模式",
+      "source_help": " ",
+      "translation": "设置“Balanced”场景的快速功耗限制（FPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "FPPT_Balanced",
+      "prompt_id": 597
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 225,
+      "prompt": "SPPT 平衡模式",
+      "source_help": " ",
+      "translation": "设置“Balanced”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPPT_Balanced",
+      "prompt_id": 598
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 226,
+      "prompt": "SPL 平衡模式",
+      "source_help": " ",
+      "translation": "设置“Balanced”场景的持续功耗限制（SPL）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPL_Balanced",
+      "prompt_id": 599
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 227,
+      "prompt": "SPPT APU 单独 平衡模式",
+      "source_help": " ",
+      "translation": "设置“APUOnly Balanced”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPPT_APUOnly_Balanced",
+      "prompt_id": 600
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 228,
+      "prompt": "FPPT 静音模式",
+      "source_help": " ",
+      "translation": "设置“Quiet”场景的快速功耗限制（FPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "FPPT_Quiet",
+      "prompt_id": 601
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 229,
+      "prompt": "SPPT 静音模式",
+      "source_help": " ",
+      "translation": "设置“Quiet”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPPT_Quiet",
+      "prompt_id": 602
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 230,
+      "prompt": "SPL 静音模式",
+      "source_help": " ",
+      "translation": "设置“Quiet”场景的持续功耗限制（SPL）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPL_Quiet",
+      "prompt_id": 603
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 231,
+      "prompt": "SPPT APU 单独 静音模式",
+      "source_help": " ",
+      "translation": "设置“APUOnly Quiet”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPPT_APUOnly_Quiet",
+      "prompt_id": 604
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 232,
+      "prompt": "风扇 编号 性能模式",
+      "source_help": " ",
+      "translation": "选择“Perf”电源/性能场景使用的风扇策略编号。编号须匹配平台内置风扇表；不匹配可能导致风扇响应不合适，请保持默认。",
+      "source_prompt": "Fan_ID_Perf",
+      "prompt_id": 605
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 233,
+      "prompt": "风扇 编号 平衡模式",
+      "source_help": " ",
+      "translation": "选择“Balanced”电源/性能场景使用的风扇策略编号。编号须匹配平台内置风扇表；不匹配可能导致风扇响应不合适，请保持默认。",
+      "source_prompt": "Fan_ID_Balanced",
+      "prompt_id": 606
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 234,
+      "prompt": "风扇 编号 静音模式",
+      "source_help": " ",
+      "translation": "选择“Quiet”电源/性能场景使用的风扇策略编号。编号须匹配平台内置风扇表；不匹配可能导致风扇响应不合适，请保持默认。",
+      "source_prompt": "Fan_ID_Quiet",
+      "prompt_id": 607
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 236,
+      "prompt": "条件温度 收纳期间 策略",
+      "source_help": " ",
+      "translation": "设置设备处于“收纳状态”时 ConditionTemp 参数的策略。其具体行为由平台固件定义，可能影响该状态下的功耗或温控；保持默认。",
+      "source_prompt": "ConditionTemp_In_Bag_Policy",
+      "prompt_id": 612
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 237,
+      "prompt": "条件温度 收纳期间 S4 策略",
+      "source_help": " ",
+      "translation": "设置设备处于“\u0001”状态时，电源/热管理使用的温度条件参数。固件未说明确切判定逻辑；不确定时保持默认。",
+      "source_prompt": "ConditionTemp_In_Bag_S4_Policy",
+      "prompt_id": 613
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 238,
+      "prompt": "FPPT 收纳期间 策略",
+      "source_help": " ",
+      "translation": "设置“In Bag Policy”场景的快速功耗限制（FPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "FPPT_In_Bag_Policy",
+      "prompt_id": 614
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 239,
+      "prompt": "SPPT 收纳期间 策略",
+      "source_help": " ",
+      "translation": "设置“In Bag Policy”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPPT_In_Bag_Policy",
+      "prompt_id": 615
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 240,
+      "prompt": "SPPT ApuOnly 收纳期间 策略",
+      "source_help": " ",
+      "translation": "设置“ApuOnly In Bag Policy”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPPT_ApuOnly_In_Bag_Policy",
+      "prompt_id": 616
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 241,
+      "prompt": "SPL 收纳期间 策略",
+      "source_help": " ",
+      "translation": "设置“In Bag Policy”场景的持续功耗限制（SPL）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPL_In_Bag_Policy",
+      "prompt_id": 617
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 242,
+      "prompt": "STTMinLimit 收纳期间 策略",
+      "source_help": " ",
+      "translation": "设置“In Bag Policy”场景下 STT 的最低持续功耗参数。它会影响温度管理时的功耗下限；具体值由平台设计决定，请保持默认。",
+      "source_prompt": "STTMinLimit_In_Bag_Policy",
+      "prompt_id": 618
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 243,
+      "prompt": "STT 皮肤温度上限 APU 收纳期间 策略",
+      "source_help": " ",
+      "translation": "设置“APU In Bag Policy”场景的 STT 表面温度上限。固件可据此调整平台功耗策略；这是设备厂商校准值，建议保持默认。",
+      "source_prompt": "STT_SkinTempLimit_APU_In_Bag_Policy",
+      "prompt_id": 619
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 244,
+      "prompt": "STT 皮肤温度上限 HS2 收纳期间 策略",
+      "source_help": " ",
+      "translation": "设置“HS2 In Bag Policy”场景的 STT 表面温度上限。固件可据此调整平台功耗策略；这是设备厂商校准值，建议保持默认。",
+      "source_prompt": "STT_SkinTempLimit_HS2_In_Bag_Policy",
+      "prompt_id": 620
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 245,
+      "prompt": "风扇 编号 收纳期间 策略",
+      "source_help": " ",
+      "translation": "选择“In Bag Policy”电源/性能场景使用的风扇策略编号。编号须匹配平台内置风扇表；不匹配可能导致风扇响应不合适，请保持默认。",
+      "source_prompt": "Fan_ID_In_Bag_Policy",
+      "prompt_id": 621
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 246,
+      "prompt": "FPPT 收纳退出时 策略",
+      "source_help": " ",
+      "translation": "设置“In Bag Exit Policy”场景的快速功耗限制（FPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "FPPT_In_Bag_Exit_Policy",
+      "prompt_id": 622
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 247,
+      "prompt": "SPPT 收纳退出时 策略",
+      "source_help": " ",
+      "translation": "设置“In Bag Exit Policy”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPPT_In_Bag_Exit_Policy",
+      "prompt_id": 623
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 248,
+      "prompt": "SPPT ApuOnly 收纳退出时 策略",
+      "source_help": " ",
+      "translation": "设置“ApuOnly In Bag Exit Policy”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPPT_ApuOnly_In_Bag_Exit_Policy",
+      "prompt_id": 624
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 249,
+      "prompt": "SPL 收纳退出时 策略",
+      "source_help": " ",
+      "translation": "设置“In Bag Exit Policy”场景的持续功耗限制（SPL）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPL_In_Bag_Exit_Policy",
+      "prompt_id": 625
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 250,
+      "prompt": "STTMinLimit 收纳退出时 策略",
+      "source_help": " ",
+      "translation": "设置“In Bag Exit Policy”场景下 STT 的最低持续功耗参数。它会影响温度管理时的功耗下限；具体值由平台设计决定，请保持默认。",
+      "source_prompt": "STTMinLimit_In_Bag_Exit_Policy",
+      "prompt_id": 626
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 251,
+      "prompt": "STT 皮肤温度上限 APU 收纳退出时 策略",
+      "source_help": " ",
+      "translation": "设置“APU In Bag Exit Policy”场景的 STT 表面温度上限。固件可据此调整平台功耗策略；这是设备厂商校准值，建议保持默认。",
+      "source_prompt": "STT_SkinTempLimit_APU_In_Bag_Exit_Policy",
+      "prompt_id": 627
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 252,
+      "prompt": "STT 皮肤温度上限 HS2 收纳退出时 策略",
+      "source_help": " ",
+      "translation": "设置“HS2 In Bag Exit Policy”场景的 STT 表面温度上限。固件可据此调整平台功耗策略；这是设备厂商校准值，建议保持默认。",
+      "source_prompt": "STT_SkinTempLimit_HS2_In_Bag_Exit_Policy",
+      "prompt_id": 628
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 254,
+      "prompt": "fPPT BestPerfAC",
+      "source_help": " ",
+      "translation": "设置“BestPerfAC”场景的快速功耗限制（FPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "fPPT_BestPerfAC",
+      "prompt_id": 633
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 255,
+      "prompt": "sPPT BestPerfAC",
+      "source_help": " ",
+      "translation": "设置“BestPerfAC”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "sPPT_BestPerfAC",
+      "prompt_id": 634
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 256,
+      "prompt": "sPPT APUOnlyBestPerfAC",
+      "source_help": " ",
+      "translation": "设置“APUOnlyBestPerfAC”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "sPPT_APUOnlyBestPerfAC",
+      "prompt_id": 635
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 257,
+      "prompt": "SPL BestPerfAC",
+      "source_help": " ",
+      "translation": "设置“BestPerfAC”场景的持续功耗限制（SPL）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPL_BestPerfAC",
+      "prompt_id": 636
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 258,
+      "prompt": "STTMinLimit BestPerfAC",
+      "source_help": " ",
+      "translation": "设置“BestPerfAC”场景下 STT 的最低持续功耗参数。它会影响温度管理时的功耗下限；具体值由平台设计决定，请保持默认。",
+      "source_prompt": "STTMinLimit_BestPerfAC",
+      "prompt_id": 637
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 259,
+      "prompt": "STT 皮肤温度上限 APU BestPerfAC",
+      "source_help": " ",
+      "translation": "设置“APU BestPerfAC”场景的 STT 表面温度上限。固件可据此调整平台功耗策略；这是设备厂商校准值，建议保持默认。",
+      "source_prompt": "STT_SkinTempLimit_APU_BestPerfAC",
+      "prompt_id": 638
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 260,
+      "prompt": "STT 皮肤温度上限 HS2 BestPerfAC",
+      "source_help": " ",
+      "translation": "设置“HS2 BestPerfAC”场景的 STT 表面温度上限。固件可据此调整平台功耗策略；这是设备厂商校准值，建议保持默认。",
+      "source_prompt": "STT_SkinTempLimit_HS2_BestPerfAC",
+      "prompt_id": 639
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 261,
+      "prompt": "风扇 编号 BestPerfAC",
+      "source_help": " ",
+      "translation": "选择“BestPerfAC”电源/性能场景使用的风扇策略编号。编号须匹配平台内置风扇表；不匹配可能导致风扇响应不合适，请保持默认。",
+      "source_prompt": "Fan_ID_BestPerfAC",
+      "prompt_id": 640
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 262,
+      "prompt": "fPPT BetterPerfAC",
+      "source_help": " ",
+      "translation": "设置“BetterPerfAC”场景的快速功耗限制（FPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "fPPT_BetterPerfAC",
+      "prompt_id": 641
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 263,
+      "prompt": "sPPT BetterPerfAC",
+      "source_help": " ",
+      "translation": "设置“BetterPerfAC”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "sPPT_BetterPerfAC",
+      "prompt_id": 642
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 264,
+      "prompt": "sPPT APUOnlyBetterPerfAC",
+      "source_help": " ",
+      "translation": "设置“APUOnlyBetterPerfAC”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "sPPT_APUOnlyBetterPerfAC",
+      "prompt_id": 643
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 265,
+      "prompt": "SPL BetterPerfAC",
+      "source_help": " ",
+      "translation": "设置“BetterPerfAC”场景的持续功耗限制（SPL）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPL_BetterPerfAC",
+      "prompt_id": 644
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 266,
+      "prompt": "STTMinLimit BetterPerfAC",
+      "source_help": " ",
+      "translation": "设置“BetterPerfAC”场景下 STT 的最低持续功耗参数。它会影响温度管理时的功耗下限；具体值由平台设计决定，请保持默认。",
+      "source_prompt": "STTMinLimit_BetterPerfAC",
+      "prompt_id": 645
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 267,
+      "prompt": "STT 皮肤温度上限 APU BetterPerfAC",
+      "source_help": " ",
+      "translation": "设置“APU BetterPerfAC”场景的 STT 表面温度上限。固件可据此调整平台功耗策略；这是设备厂商校准值，建议保持默认。",
+      "source_prompt": "STT_SkinTempLimit_APU_BetterPerfAC",
+      "prompt_id": 646
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 268,
+      "prompt": "STT 皮肤温度上限 HS2 BetterPerfAC",
+      "source_help": " ",
+      "translation": "设置“HS2 BetterPerfAC”场景的 STT 表面温度上限。固件可据此调整平台功耗策略；这是设备厂商校准值，建议保持默认。",
+      "source_prompt": "STT_SkinTempLimit_HS2_BetterPerfAC",
+      "prompt_id": 647
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 269,
+      "prompt": "风扇 编号 BetterPerfAC",
+      "source_help": " ",
+      "translation": "选择“BetterPerfAC”电源/性能场景使用的风扇策略编号。编号须匹配平台内置风扇表；不匹配可能导致风扇响应不合适，请保持默认。",
+      "source_prompt": "Fan_ID_BetterPerfAC",
+      "prompt_id": 648
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 270,
+      "prompt": "fPPT BetterBatteryAC",
+      "source_help": " ",
+      "translation": "设置“BetterBatteryAC”场景的快速功耗限制（FPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "fPPT_BetterBatteryAC",
+      "prompt_id": 649
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 271,
+      "prompt": "sPPT BetterBatteryAC",
+      "source_help": " ",
+      "translation": "设置“BetterBatteryAC”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "sPPT_BetterBatteryAC",
+      "prompt_id": 650
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 272,
+      "prompt": "sPPT APUOnlyBetterBatteryAC",
+      "source_help": " ",
+      "translation": "设置“APUOnlyBetterBatteryAC”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "sPPT_APUOnlyBetterBatteryAC",
+      "prompt_id": 651
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 273,
+      "prompt": "SPL BetterBatteryAC",
+      "source_help": " ",
+      "translation": "设置“BetterBatteryAC”场景的持续功耗限制（SPL）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPL_BetterBatteryAC",
+      "prompt_id": 652
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 274,
+      "prompt": "STTMinLimit BetterBatteryAC",
+      "source_help": " ",
+      "translation": "设置“BetterBatteryAC”场景下 STT 的最低持续功耗参数。它会影响温度管理时的功耗下限；具体值由平台设计决定，请保持默认。",
+      "source_prompt": "STTMinLimit_BetterBatteryAC",
+      "prompt_id": 653
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 275,
+      "prompt": "STT 皮肤温度上限 APU BetterBatteryAC",
+      "source_help": " ",
+      "translation": "设置“APU BetterBatteryAC”场景的 STT 表面温度上限。固件可据此调整平台功耗策略；这是设备厂商校准值，建议保持默认。",
+      "source_prompt": "STT_SkinTempLimit_APU_BetterBatteryAC",
+      "prompt_id": 654
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 276,
+      "prompt": "STT 皮肤温度上限 HS2 BetterBatteryAC",
+      "source_help": " ",
+      "translation": "设置“HS2 BetterBatteryAC”场景的 STT 表面温度上限。固件可据此调整平台功耗策略；这是设备厂商校准值，建议保持默认。",
+      "source_prompt": "STT_SkinTempLimit_HS2_BetterBatteryAC",
+      "prompt_id": 655
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 277,
+      "prompt": "风扇 编号 BetterBatteryAC",
+      "source_help": " ",
+      "translation": "选择“BetterBatteryAC”电源/性能场景使用的风扇策略编号。编号须匹配平台内置风扇表；不匹配可能导致风扇响应不合适，请保持默认。",
+      "source_prompt": "Fan_ID_BetterBatteryAC",
+      "prompt_id": 656
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 278,
+      "prompt": "fPPT BestPerfDC",
+      "source_help": " ",
+      "translation": "设置“BestPerfDC”场景的快速功耗限制（FPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "fPPT_BestPerfDC",
+      "prompt_id": 657
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 279,
+      "prompt": "sPPT BestPerfDC",
+      "source_help": " ",
+      "translation": "设置“BestPerfDC”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "sPPT_BestPerfDC",
+      "prompt_id": 658
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 280,
+      "prompt": "sPPT APUOnlyBestPerfDC",
+      "source_help": " ",
+      "translation": "设置“APUOnlyBestPerfDC”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "sPPT_APUOnlyBestPerfDC",
+      "prompt_id": 659
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 281,
+      "prompt": "SPL BestPerfDC",
+      "source_help": " ",
+      "translation": "设置“BestPerfDC”场景的持续功耗限制（SPL）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPL_BestPerfDC",
+      "prompt_id": 660
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 282,
+      "prompt": "STTMinLimit BestPerfDC",
+      "source_help": " ",
+      "translation": "设置“BestPerfDC”场景下 STT 的最低持续功耗参数。它会影响温度管理时的功耗下限；具体值由平台设计决定，请保持默认。",
+      "source_prompt": "STTMinLimit_BestPerfDC",
+      "prompt_id": 661
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 283,
+      "prompt": "STT 皮肤温度上限 APU BestPerfDC",
+      "source_help": " ",
+      "translation": "设置“APU BestPerfDC”场景的 STT 表面温度上限。固件可据此调整平台功耗策略；这是设备厂商校准值，建议保持默认。",
+      "source_prompt": "STT_SkinTempLimit_APU_BestPerfDC",
+      "prompt_id": 662
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 284,
+      "prompt": "STT 皮肤温度上限 HS2 BestPerfDC",
+      "source_help": " ",
+      "translation": "设置“HS2 BestPerfDC”场景的 STT 表面温度上限。固件可据此调整平台功耗策略；这是设备厂商校准值，建议保持默认。",
+      "source_prompt": "STT_SkinTempLimit_HS2_BestPerfDC",
+      "prompt_id": 663
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 285,
+      "prompt": "风扇 编号 BestPerfDC",
+      "source_help": " ",
+      "translation": "选择“BestPerfDC”电源/性能场景使用的风扇策略编号。编号须匹配平台内置风扇表；不匹配可能导致风扇响应不合适，请保持默认。",
+      "source_prompt": "Fan_ID_BestPerfDC",
+      "prompt_id": 664
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 286,
+      "prompt": "fPPT BetterPerfDC",
+      "source_help": " ",
+      "translation": "设置“BetterPerfDC”场景的快速功耗限制（FPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "fPPT_BetterPerfDC",
+      "prompt_id": 665
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 287,
+      "prompt": "sPPT BetterPerfDC",
+      "source_help": " ",
+      "translation": "设置“BetterPerfDC”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "sPPT_BetterPerfDC",
+      "prompt_id": 666
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 288,
+      "prompt": "sPPT APUOnlyBetterPerfDC",
+      "source_help": " ",
+      "translation": "设置“APUOnlyBetterPerfDC”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "sPPT_APUOnlyBetterPerfDC",
+      "prompt_id": 667
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 289,
+      "prompt": "SPL BetterPerfDC",
+      "source_help": " ",
+      "translation": "设置“BetterPerfDC”场景的持续功耗限制（SPL）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPL_BetterPerfDC",
+      "prompt_id": 668
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 290,
+      "prompt": "STTMinLimit BetterPerfDC",
+      "source_help": " ",
+      "translation": "设置“BetterPerfDC”场景下 STT 的最低持续功耗参数。它会影响温度管理时的功耗下限；具体值由平台设计决定，请保持默认。",
+      "source_prompt": "STTMinLimit_BetterPerfDC",
+      "prompt_id": 669
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 291,
+      "prompt": "STT 皮肤温度上限 APU BetterPerfDC",
+      "source_help": " ",
+      "translation": "设置“APU BetterPerfDC”场景的 STT 表面温度上限。固件可据此调整平台功耗策略；这是设备厂商校准值，建议保持默认。",
+      "source_prompt": "STT_SkinTempLimit_APU_BetterPerfDC",
+      "prompt_id": 670
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 292,
+      "prompt": "STT 皮肤温度上限 HS2 BetterPerfDC",
+      "source_help": " ",
+      "translation": "设置“HS2 BetterPerfDC”场景的 STT 表面温度上限。固件可据此调整平台功耗策略；这是设备厂商校准值，建议保持默认。",
+      "source_prompt": "STT_SkinTempLimit_HS2_BetterPerfDC",
+      "prompt_id": 671
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 293,
+      "prompt": "风扇 编号 BetterPerfDC",
+      "source_help": " ",
+      "translation": "选择“BetterPerfDC”电源/性能场景使用的风扇策略编号。编号须匹配平台内置风扇表；不匹配可能导致风扇响应不合适，请保持默认。",
+      "source_prompt": "Fan_ID_BetterPerfDC",
+      "prompt_id": 672
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 294,
+      "prompt": "fPPT BetterBatteryDC",
+      "source_help": " ",
+      "translation": "设置“BetterBatteryDC”场景的快速功耗限制（FPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "fPPT_BetterBatteryDC",
+      "prompt_id": 673
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 295,
+      "prompt": "sPPT BetterBatteryDC",
+      "source_help": " ",
+      "translation": "设置“BetterBatteryDC”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "sPPT_BetterBatteryDC",
+      "prompt_id": 674
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 296,
+      "prompt": "sPPT APUOnlyBetterBatteryDC",
+      "source_help": " ",
+      "translation": "设置“APUOnlyBetterBatteryDC”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "sPPT_APUOnlyBetterBatteryDC",
+      "prompt_id": 675
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 297,
+      "prompt": "SPL BetterBatteryDC",
+      "source_help": " ",
+      "translation": "设置“BetterBatteryDC”场景的持续功耗限制（SPL）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPL_BetterBatteryDC",
+      "prompt_id": 676
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 298,
+      "prompt": "STTMinLimit BetterBatteryDC",
+      "source_help": " ",
+      "translation": "设置“BetterBatteryDC”场景下 STT 的最低持续功耗参数。它会影响温度管理时的功耗下限；具体值由平台设计决定，请保持默认。",
+      "source_prompt": "STTMinLimit_BetterBatteryDC",
+      "prompt_id": 677
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 299,
+      "prompt": "STT 皮肤温度上限 APU BetterBatteryDC",
+      "source_help": " ",
+      "translation": "设置“APU BetterBatteryDC”场景的 STT 表面温度上限。固件可据此调整平台功耗策略；这是设备厂商校准值，建议保持默认。",
+      "source_prompt": "STT_SkinTempLimit_APU_BetterBatteryDC",
+      "prompt_id": 678
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 300,
+      "prompt": "STT 皮肤温度上限 HS2 BetterBatteryDC",
+      "source_help": " ",
+      "translation": "设置“HS2 BetterBatteryDC”场景的 STT 表面温度上限。固件可据此调整平台功耗策略；这是设备厂商校准值，建议保持默认。",
+      "source_prompt": "STT_SkinTempLimit_HS2_BetterBatteryDC",
+      "prompt_id": 679
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 301,
+      "prompt": "风扇 编号 BetterBatteryDC",
+      "source_help": " ",
+      "translation": "选择“BetterBatteryDC”电源/性能场景使用的风扇策略编号。编号须匹配平台内置风扇表；不匹配可能导致风扇响应不合适，请保持默认。",
+      "source_prompt": "Fan_ID_BetterBatteryDC",
+      "prompt_id": 680
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 302,
+      "prompt": "fPPT BatterySaverDC",
+      "source_help": " ",
+      "translation": "设置“BatterySaverDC”场景的快速功耗限制（FPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "fPPT_BatterySaverDC",
+      "prompt_id": 681
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 303,
+      "prompt": "sPPT BatterySaverDC",
+      "source_help": " ",
+      "translation": "设置“BatterySaverDC”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "sPPT_BatterySaverDC",
+      "prompt_id": 682
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 304,
+      "prompt": "sPPT APUOnlyBetterBatteryDC",
+      "source_help": " ",
+      "translation": "设置“APUOnlyBetterBatteryDC”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "sPPT_APUOnlyBetterBatteryDC",
+      "prompt_id": 683
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 305,
+      "prompt": "SPL BatterySaverDC",
+      "source_help": " ",
+      "translation": "设置“BatterySaverDC”场景的持续功耗限制（SPL）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPL_BatterySaverDC",
+      "prompt_id": 684
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 306,
+      "prompt": "STTMinLimit BatterySaverDC",
+      "source_help": " ",
+      "translation": "设置“BatterySaverDC”场景下 STT 的最低持续功耗参数。它会影响温度管理时的功耗下限；具体值由平台设计决定，请保持默认。",
+      "source_prompt": "STTMinLimit_BatterySaverDC",
+      "prompt_id": 685
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 307,
+      "prompt": "STT 皮肤温度上限 APU BatterySaverDC",
+      "source_help": " ",
+      "translation": "设置“APU BatterySaverDC”场景的 STT 表面温度上限。固件可据此调整平台功耗策略；这是设备厂商校准值，建议保持默认。",
+      "source_prompt": "STT_SkinTempLimit_APU_BatterySaverDC",
+      "prompt_id": 686
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 308,
+      "prompt": "STT 皮肤温度上限 HS2 BatterySaverDC",
+      "source_help": " ",
+      "translation": "设置“HS2 BatterySaverDC”场景的 STT 表面温度上限。固件可据此调整平台功耗策略；这是设备厂商校准值，建议保持默认。",
+      "source_prompt": "STT_SkinTempLimit_HS2_BatterySaverDC",
+      "prompt_id": 687
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 309,
+      "prompt": "风扇 编号 BatterySaverDC",
+      "source_help": " ",
+      "translation": "选择“BatterySaverDC”电源/性能场景使用的风扇策略编号。编号须匹配平台内置风扇表；不匹配可能导致风扇响应不合适，请保持默认。",
+      "source_prompt": "Fan_ID_BatterySaverDC",
+      "prompt_id": 688
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 311,
+      "prompt": "标志",
+      "source_help": " ",
+      "translation": "此项是 AMD PMF 配置标志。固件未说明各位含义；其功能由平台固件定义，错误设置可能改变功耗/热管理策略，请保持默认。",
+      "source_prompt": "Flags",
+      "prompt_id": 701
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 312,
+      "prompt": "温度降频阈值",
+      "source_help": " ",
+      "translation": "设置从“Perf”切换到“Turbo”模式时的温度阈值。更改会影响模式切换时机；单位与范围由平台定义，建议保持默认。",
+      "source_prompt": "T_Perf_to_Turbo",
+      "prompt_id": 702
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 313,
+      "prompt": "温度阈值 平衡模式 转为 性能模式",
+      "source_help": " ",
+      "translation": "设置从“Balanced”切换到“Perf”模式时的温度阈值。更改会影响模式切换时机；单位与范围由平台定义，建议保持默认。",
+      "source_prompt": "T_Balanced_to_Perf",
+      "prompt_id": 703
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 314,
+      "prompt": "温度阈值 静音模式 转为 平衡模式",
+      "source_help": " ",
+      "translation": "设置从“Quiet”切换到“Balanced”模式时的温度阈值。更改会影响模式切换时机；单位与范围由平台定义，建议保持默认。",
+      "source_prompt": "T_Quiet_to_Balanced",
+      "prompt_id": 704
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 315,
+      "prompt": "温度阈值 平衡模式 转为 静音模式",
+      "source_help": " ",
+      "translation": "设置从“Balanced”切换到“Quiet”模式时的温度阈值。更改会影响模式切换时机；单位与范围由平台定义，建议保持默认。",
+      "source_prompt": "T_Balanced_to_Quiet",
+      "prompt_id": 705
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 316,
+      "prompt": "温度阈值 性能模式 转为 平衡模式",
+      "source_help": " ",
+      "translation": "设置从“Perf”切换到“Balanced”模式时的温度阈值。更改会影响模式切换时机；单位与范围由平台定义，建议保持默认。",
+      "source_prompt": "T_Perf_to_Balanced",
+      "prompt_id": 706
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 317,
+      "prompt": "温度升频阈值",
+      "source_help": " ",
+      "translation": "设置从“Turbo”切换到“Perf”模式时的温度阈值。更改会影响模式切换时机；单位与范围由平台定义，建议保持默认。",
+      "source_prompt": "T_Turbo_to_Perf",
+      "prompt_id": 707
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 318,
+      "prompt": "功率下限 加速模式",
+      "source_help": " ",
+      "translation": "设置“Turbo”模式的功率下限参数。它参与 PMF 功耗策略；具体单位和有效范围由平台定义，请保持默认。",
+      "source_prompt": "Pfloor_Turbo",
+      "prompt_id": 708
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 319,
+      "prompt": "FPPT 加速模式",
+      "source_help": " ",
+      "translation": "设置“Turbo”场景的快速功耗限制（FPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "FPPT_Turbo",
+      "prompt_id": 709
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 320,
+      "prompt": "SPPT 加速模式",
+      "source_help": " ",
+      "translation": "设置“Turbo”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPPT_Turbo",
+      "prompt_id": 710
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 321,
+      "prompt": "SPPT APU 单独 加速模式",
+      "source_help": " ",
+      "translation": "设置“APUOnly Turbo”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPPT_APUOnly_Turbo",
+      "prompt_id": 711
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 322,
+      "prompt": "SPL 加速模式",
+      "source_help": " ",
+      "translation": "设置“Turbo”场景的持续功耗限制（SPL）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPL_Turbo",
+      "prompt_id": 712
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 323,
+      "prompt": "STT 最低限制 加速模式",
+      "source_help": " ",
+      "translation": "设置“Turbo”场景下 STT 的最低持续功耗参数。它会影响温度管理时的功耗下限；具体值由平台设计决定，请保持默认。",
+      "source_prompt": "STT_MinLimit_Turbo",
+      "prompt_id": 713
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 324,
+      "prompt": "STT SkinTempAPU 加速模式",
+      "source_help": " ",
+      "translation": "设置“Turbo”场景的 APU 温度策略参数。该值参与 STT 热管理；单位与范围由平台定义，建议保持默认。",
+      "source_prompt": "STT_SkinTempAPU_Turbo",
+      "prompt_id": 714
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 325,
+      "prompt": "STT SkinTempHS2 加速模式",
+      "source_help": " ",
+      "translation": "设置“Turbo”场景的 HS2 温度策略参数。该值参与 STT 热管理；单位与范围由平台定义，建议保持默认。",
+      "source_prompt": "STT_SkinTempHS2_Turbo",
+      "prompt_id": 715
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 326,
+      "prompt": "风扇 编号 加速模式",
+      "source_help": " ",
+      "translation": "选择“Turbo”电源/性能场景使用的风扇策略编号。编号须匹配平台内置风扇表；不匹配可能导致风扇响应不合适，请保持默认。",
+      "source_prompt": "Fan_ID_Turbo",
+      "prompt_id": 716
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 327,
+      "prompt": "功率下限 性能模式",
+      "source_help": " ",
+      "translation": "设置“Performance”模式的功率下限参数。它参与 PMF 功耗策略；具体单位和有效范围由平台定义，请保持默认。",
+      "source_prompt": "Pfloor_Performance",
+      "prompt_id": 717
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 328,
+      "prompt": "FPPT 性能模式",
+      "source_help": " ",
+      "translation": "设置“Performance”场景的快速功耗限制（FPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "FPPT_Performance",
+      "prompt_id": 718
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 329,
+      "prompt": "SPPT 性能模式",
+      "source_help": " ",
+      "translation": "设置“Performance”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPPT_Performance",
+      "prompt_id": 719
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 330,
+      "prompt": "SPPT APU 单独 性能模式",
+      "source_help": " ",
+      "translation": "设置“APUOnly Performance”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPPT_APUOnly_Performance",
+      "prompt_id": 720
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 331,
+      "prompt": "SPL 性能模式",
+      "source_help": " ",
+      "translation": "设置“Performance”场景的持续功耗限制（SPL）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPL_Performance",
+      "prompt_id": 721
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 332,
+      "prompt": "STT 最低限制 性能模式",
+      "source_help": " ",
+      "translation": "设置“Performance”场景下 STT 的最低持续功耗参数。它会影响温度管理时的功耗下限；具体值由平台设计决定，请保持默认。",
+      "source_prompt": "STT_MinLimit_Performance",
+      "prompt_id": 722
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 333,
+      "prompt": "STT SkinTempAPU 性能模式",
+      "source_help": " ",
+      "translation": "设置“Performance”场景的 APU 温度策略参数。该值参与 STT 热管理；单位与范围由平台定义，建议保持默认。",
+      "source_prompt": "STT_SkinTempAPU_Performance",
+      "prompt_id": 723
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 334,
+      "prompt": "STT SkinTempHS2 性能模式",
+      "source_help": " ",
+      "translation": "设置“Performance”场景的 HS2 温度策略参数。该值参与 STT 热管理；单位与范围由平台定义，建议保持默认。",
+      "source_prompt": "STT_SkinTempHS2_Performance",
+      "prompt_id": 724
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 335,
+      "prompt": "风扇 编号 性能模式",
+      "source_help": " ",
+      "translation": "选择“Performance”电源/性能场景使用的风扇策略编号。编号须匹配平台内置风扇表；不匹配可能导致风扇响应不合适，请保持默认。",
+      "source_prompt": "Fan_ID_Performance",
+      "prompt_id": 725
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 336,
+      "prompt": "功率下限 平衡模式",
+      "source_help": " ",
+      "translation": "设置“Balanced”模式的功率下限参数。它参与 PMF 功耗策略；具体单位和有效范围由平台定义，请保持默认。",
+      "source_prompt": "Pfloor_Balanced",
+      "prompt_id": 726
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 337,
+      "prompt": "FPPT 平衡模式",
+      "source_help": " ",
+      "translation": "设置“Balanced”场景的快速功耗限制（FPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "FPPT_Balanced",
+      "prompt_id": 727
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 338,
+      "prompt": "SPPT 平衡模式",
+      "source_help": " ",
+      "translation": "设置“Balanced”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPPT_Balanced",
+      "prompt_id": 728
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 339,
+      "prompt": "SPPT APU 单独 平衡模式",
+      "source_help": " ",
+      "translation": "设置“APUOnly Balanced”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPPT_APUOnly_Balanced",
+      "prompt_id": 729
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 340,
+      "prompt": "SPL 平衡模式",
+      "source_help": " ",
+      "translation": "设置“Balanced”场景的持续功耗限制（SPL）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPL_Balanced",
+      "prompt_id": 730
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 341,
+      "prompt": "STT 最低限制 平衡模式",
+      "source_help": " ",
+      "translation": "设置“Balanced”场景下 STT 的最低持续功耗参数。它会影响温度管理时的功耗下限；具体值由平台设计决定，请保持默认。",
+      "source_prompt": "STT_MinLimit_Balanced",
+      "prompt_id": 731
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 342,
+      "prompt": "STT SkinTempAPU 平衡模式",
+      "source_help": " ",
+      "translation": "设置“Balanced”场景的 APU 温度策略参数。该值参与 STT 热管理；单位与范围由平台定义，建议保持默认。",
+      "source_prompt": "STT_SkinTempAPU_Balanced",
+      "prompt_id": 732
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 343,
+      "prompt": "STT SkinTempHS2 平衡模式",
+      "source_help": " ",
+      "translation": "设置“Balanced”场景的 HS2 温度策略参数。该值参与 STT 热管理；单位与范围由平台定义，建议保持默认。",
+      "source_prompt": "STT_SkinTempHS2_Balanced",
+      "prompt_id": 733
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 344,
+      "prompt": "风扇 编号 平衡模式",
+      "source_help": " ",
+      "translation": "选择“Balanced”电源/性能场景使用的风扇策略编号。编号须匹配平台内置风扇表；不匹配可能导致风扇响应不合适，请保持默认。",
+      "source_prompt": "Fan_ID_Balanced",
+      "prompt_id": 734
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 345,
+      "prompt": "功率下限 静音模式",
+      "source_help": " ",
+      "translation": "设置“Quiet”模式的功率下限参数。它参与 PMF 功耗策略；具体单位和有效范围由平台定义，请保持默认。",
+      "source_prompt": "Pfloor_Quiet",
+      "prompt_id": 735
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 346,
+      "prompt": "FPPT 静音模式",
+      "source_help": " ",
+      "translation": "设置“Quiet”场景的快速功耗限制（FPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "FPPT_Quiet",
+      "prompt_id": 736
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 347,
+      "prompt": "SPPT 静音模式",
+      "source_help": " ",
+      "translation": "设置“Quiet”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPPT_Quiet",
+      "prompt_id": 737
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 348,
+      "prompt": "SPPT APU 单独 静音模式",
+      "source_help": " ",
+      "translation": "设置“APUOnly Quiet”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPPT_APUOnly_Quiet",
+      "prompt_id": 738
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 349,
+      "prompt": "SPL 静音模式",
+      "source_help": " ",
+      "translation": "设置“Quiet”场景的持续功耗限制（SPL）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPL_Quiet",
+      "prompt_id": 739
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 350,
+      "prompt": "STT 最低限制 静音模式",
+      "source_help": " ",
+      "translation": "设置“Quiet”场景下 STT 的最低持续功耗参数。它会影响温度管理时的功耗下限；具体值由平台设计决定，请保持默认。",
+      "source_prompt": "STT_MinLimit_Quiet",
+      "prompt_id": 740
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 351,
+      "prompt": "STT SkinTempAPU 静音模式",
+      "source_help": " ",
+      "translation": "设置“Quiet”场景的 APU 温度策略参数。该值参与 STT 热管理；单位与范围由平台定义，建议保持默认。",
+      "source_prompt": "STT_SkinTempAPU_Quiet",
+      "prompt_id": 741
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 352,
+      "prompt": "STT SkinTempHS2 静音模式",
+      "source_help": " ",
+      "translation": "设置“Quiet”场景的 HS2 温度策略参数。该值参与 STT 热管理；单位与范围由平台定义，建议保持默认。",
+      "source_prompt": "STT_SkinTempHS2_Quiet",
+      "prompt_id": 742
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 353,
+      "prompt": "风扇 编号 静音模式",
+      "source_help": " ",
+      "translation": "选择“Quiet”电源/性能场景使用的风扇策略编号。编号须匹配平台内置风扇表；不匹配可能导致风扇响应不合适，请保持默认。",
+      "source_prompt": "Fan_ID_Quiet",
+      "prompt_id": 743
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 355,
+      "prompt": "标志",
+      "source_help": " ",
+      "translation": "此项是 AMD PMF 配置标志。固件未说明各位含义；其功能由平台固件定义，错误设置可能改变功耗/热管理策略，请保持默认。",
+      "source_prompt": "Flags",
+      "prompt_id": 701
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 356,
+      "prompt": "温度降频阈值",
+      "source_help": " ",
+      "translation": "设置从“Perf”切换到“Turbo”模式时的温度阈值。更改会影响模式切换时机；单位与范围由平台定义，建议保持默认。",
+      "source_prompt": "T_Perf_to_Turbo",
+      "prompt_id": 702
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 357,
+      "prompt": "温度阈值 平衡模式 转为 性能模式",
+      "source_help": " ",
+      "translation": "设置从“Balanced”切换到“Perf”模式时的温度阈值。更改会影响模式切换时机；单位与范围由平台定义，建议保持默认。",
+      "source_prompt": "T_Balanced_to_Perf",
+      "prompt_id": 703
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 358,
+      "prompt": "温度阈值 静音模式 转为 平衡模式",
+      "source_help": " ",
+      "translation": "设置从“Quiet”切换到“Balanced”模式时的温度阈值。更改会影响模式切换时机；单位与范围由平台定义，建议保持默认。",
+      "source_prompt": "T_Quiet_to_Balanced",
+      "prompt_id": 704
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 359,
+      "prompt": "温度阈值 平衡模式 转为 静音模式",
+      "source_help": " ",
+      "translation": "设置从“Balanced”切换到“Quiet”模式时的温度阈值。更改会影响模式切换时机；单位与范围由平台定义，建议保持默认。",
+      "source_prompt": "T_Balanced_to_Quiet",
+      "prompt_id": 705
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 360,
+      "prompt": "温度阈值 性能模式 转为 平衡模式",
+      "source_help": " ",
+      "translation": "设置从“Perf”切换到“Balanced”模式时的温度阈值。更改会影响模式切换时机；单位与范围由平台定义，建议保持默认。",
+      "source_prompt": "T_Perf_to_Balanced",
+      "prompt_id": 706
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 361,
+      "prompt": "温度升频阈值",
+      "source_help": " ",
+      "translation": "设置从“Turbo”切换到“Perf”模式时的温度阈值。更改会影响模式切换时机；单位与范围由平台定义，建议保持默认。",
+      "source_prompt": "T_Turbo_to_Perf",
+      "prompt_id": 707
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 362,
+      "prompt": "功率下限 加速模式",
+      "source_help": " ",
+      "translation": "设置“Turbo”模式的功率下限参数。它参与 PMF 功耗策略；具体单位和有效范围由平台定义，请保持默认。",
+      "source_prompt": "Pfloor_Turbo",
+      "prompt_id": 708
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 363,
+      "prompt": "FPPT 加速模式",
+      "source_help": " ",
+      "translation": "设置“Turbo”场景的快速功耗限制（FPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "FPPT_Turbo",
+      "prompt_id": 709
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 364,
+      "prompt": "SPPT 加速模式",
+      "source_help": " ",
+      "translation": "设置“Turbo”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPPT_Turbo",
+      "prompt_id": 710
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 365,
+      "prompt": "SPPT APU 单独 加速模式",
+      "source_help": " ",
+      "translation": "设置“APUOnly Turbo”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPPT_APUOnly_Turbo",
+      "prompt_id": 711
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 366,
+      "prompt": "SPL 加速模式",
+      "source_help": " ",
+      "translation": "设置“Turbo”场景的持续功耗限制（SPL）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPL_Turbo",
+      "prompt_id": 712
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 367,
+      "prompt": "STT 最低限制 加速模式",
+      "source_help": " ",
+      "translation": "设置“Turbo”场景下 STT 的最低持续功耗参数。它会影响温度管理时的功耗下限；具体值由平台设计决定，请保持默认。",
+      "source_prompt": "STT_MinLimit_Turbo",
+      "prompt_id": 713
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 368,
+      "prompt": "STT SkinTempAPU 加速模式",
+      "source_help": " ",
+      "translation": "设置“Turbo”场景的 APU 温度策略参数。该值参与 STT 热管理；单位与范围由平台定义，建议保持默认。",
+      "source_prompt": "STT_SkinTempAPU_Turbo",
+      "prompt_id": 714
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 369,
+      "prompt": "STT SkinTempHS2 加速模式",
+      "source_help": " ",
+      "translation": "设置“Turbo”场景的 HS2 温度策略参数。该值参与 STT 热管理；单位与范围由平台定义，建议保持默认。",
+      "source_prompt": "STT_SkinTempHS2_Turbo",
+      "prompt_id": 715
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 370,
+      "prompt": "风扇 编号 加速模式",
+      "source_help": " ",
+      "translation": "选择“Turbo”电源/性能场景使用的风扇策略编号。编号须匹配平台内置风扇表；不匹配可能导致风扇响应不合适，请保持默认。",
+      "source_prompt": "Fan_ID_Turbo",
+      "prompt_id": 716
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 371,
+      "prompt": "功率下限 性能模式",
+      "source_help": " ",
+      "translation": "设置“Performance”模式的功率下限参数。它参与 PMF 功耗策略；具体单位和有效范围由平台定义，请保持默认。",
+      "source_prompt": "Pfloor_Performance",
+      "prompt_id": 717
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 372,
+      "prompt": "FPPT 性能模式",
+      "source_help": " ",
+      "translation": "设置“Performance”场景的快速功耗限制（FPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "FPPT_Performance",
+      "prompt_id": 718
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 373,
+      "prompt": "SPPT 性能模式",
+      "source_help": " ",
+      "translation": "设置“Performance”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPPT_Performance",
+      "prompt_id": 719
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 374,
+      "prompt": "SPPT APU 单独 性能模式",
+      "source_help": " ",
+      "translation": "设置“APUOnly Performance”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPPT_APUOnly_Performance",
+      "prompt_id": 720
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 375,
+      "prompt": "SPL 性能模式",
+      "source_help": " ",
+      "translation": "设置“Performance”场景的持续功耗限制（SPL）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPL_Performance",
+      "prompt_id": 721
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 376,
+      "prompt": "STT 最低限制 性能模式",
+      "source_help": " ",
+      "translation": "设置“Performance”场景下 STT 的最低持续功耗参数。它会影响温度管理时的功耗下限；具体值由平台设计决定，请保持默认。",
+      "source_prompt": "STT_MinLimit_Performance",
+      "prompt_id": 722
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 377,
+      "prompt": "STT SkinTempAPU 性能模式",
+      "source_help": " ",
+      "translation": "设置“Performance”场景的 APU 温度策略参数。该值参与 STT 热管理；单位与范围由平台定义，建议保持默认。",
+      "source_prompt": "STT_SkinTempAPU_Performance",
+      "prompt_id": 723
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 378,
+      "prompt": "STT SkinTempHS2 性能模式",
+      "source_help": " ",
+      "translation": "设置“Performance”场景的 HS2 温度策略参数。该值参与 STT 热管理；单位与范围由平台定义，建议保持默认。",
+      "source_prompt": "STT_SkinTempHS2_Performance",
+      "prompt_id": 724
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 379,
+      "prompt": "风扇 编号 性能模式",
+      "source_help": " ",
+      "translation": "选择“Performance”电源/性能场景使用的风扇策略编号。编号须匹配平台内置风扇表；不匹配可能导致风扇响应不合适，请保持默认。",
+      "source_prompt": "Fan_ID_Performance",
+      "prompt_id": 725
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 380,
+      "prompt": "功率下限 平衡模式",
+      "source_help": " ",
+      "translation": "设置“Balanced”模式的功率下限参数。它参与 PMF 功耗策略；具体单位和有效范围由平台定义，请保持默认。",
+      "source_prompt": "Pfloor_Balanced",
+      "prompt_id": 726
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 381,
+      "prompt": "FPPT 平衡模式",
+      "source_help": " ",
+      "translation": "设置“Balanced”场景的快速功耗限制（FPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "FPPT_Balanced",
+      "prompt_id": 727
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 382,
+      "prompt": "SPPT 平衡模式",
+      "source_help": " ",
+      "translation": "设置“Balanced”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPPT_Balanced",
+      "prompt_id": 728
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 383,
+      "prompt": "SPPT APU 单独 平衡模式",
+      "source_help": " ",
+      "translation": "设置“APUOnly Balanced”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPPT_APUOnly_Balanced",
+      "prompt_id": 729
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 384,
+      "prompt": "SPL 平衡模式",
+      "source_help": " ",
+      "translation": "设置“Balanced”场景的持续功耗限制（SPL）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPL_Balanced",
+      "prompt_id": 730
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 385,
+      "prompt": "STT 最低限制 平衡模式",
+      "source_help": " ",
+      "translation": "设置“Balanced”场景下 STT 的最低持续功耗参数。它会影响温度管理时的功耗下限；具体值由平台设计决定，请保持默认。",
+      "source_prompt": "STT_MinLimit_Balanced",
+      "prompt_id": 731
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 386,
+      "prompt": "STT SkinTempAPU 平衡模式",
+      "source_help": " ",
+      "translation": "设置“Balanced”场景的 APU 温度策略参数。该值参与 STT 热管理；单位与范围由平台定义，建议保持默认。",
+      "source_prompt": "STT_SkinTempAPU_Balanced",
+      "prompt_id": 732
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 387,
+      "prompt": "STT SkinTempHS2 平衡模式",
+      "source_help": " ",
+      "translation": "设置“Balanced”场景的 HS2 温度策略参数。该值参与 STT 热管理；单位与范围由平台定义，建议保持默认。",
+      "source_prompt": "STT_SkinTempHS2_Balanced",
+      "prompt_id": 733
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 388,
+      "prompt": "风扇 编号 平衡模式",
+      "source_help": " ",
+      "translation": "选择“Balanced”电源/性能场景使用的风扇策略编号。编号须匹配平台内置风扇表；不匹配可能导致风扇响应不合适，请保持默认。",
+      "source_prompt": "Fan_ID_Balanced",
+      "prompt_id": 734
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 389,
+      "prompt": "功率下限 静音模式",
+      "source_help": " ",
+      "translation": "设置“Quiet”模式的功率下限参数。它参与 PMF 功耗策略；具体单位和有效范围由平台定义，请保持默认。",
+      "source_prompt": "Pfloor_Quiet",
+      "prompt_id": 735
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 390,
+      "prompt": "FPPT 静音模式",
+      "source_help": " ",
+      "translation": "设置“Quiet”场景的快速功耗限制（FPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "FPPT_Quiet",
+      "prompt_id": 736
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 391,
+      "prompt": "SPPT 静音模式",
+      "source_help": " ",
+      "translation": "设置“Quiet”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPPT_Quiet",
+      "prompt_id": 737
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 392,
+      "prompt": "SPPT APU 单独 静音模式",
+      "source_help": " ",
+      "translation": "设置“APUOnly Quiet”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPPT_APUOnly_Quiet",
+      "prompt_id": 738
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 393,
+      "prompt": "SPL 静音模式",
+      "source_help": " ",
+      "translation": "设置“Quiet”场景的持续功耗限制（SPL）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPL_Quiet",
+      "prompt_id": 739
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 394,
+      "prompt": "STT 最低限制 静音模式",
+      "source_help": " ",
+      "translation": "设置“Quiet”场景下 STT 的最低持续功耗参数。它会影响温度管理时的功耗下限；具体值由平台设计决定，请保持默认。",
+      "source_prompt": "STT_MinLimit_Quiet",
+      "prompt_id": 740
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 395,
+      "prompt": "STT SkinTempAPU 静音模式",
+      "source_help": " ",
+      "translation": "设置“Quiet”场景的 APU 温度策略参数。该值参与 STT 热管理；单位与范围由平台定义，建议保持默认。",
+      "source_prompt": "STT_SkinTempAPU_Quiet",
+      "prompt_id": 741
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 396,
+      "prompt": "STT SkinTempHS2 静音模式",
+      "source_help": " ",
+      "translation": "设置“Quiet”场景的 HS2 温度策略参数。该值参与 STT 热管理；单位与范围由平台定义，建议保持默认。",
+      "source_prompt": "STT_SkinTempHS2_Quiet",
+      "prompt_id": 742
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 397,
+      "prompt": "风扇 编号 静音模式",
+      "source_help": " ",
+      "translation": "选择“Quiet”电源/性能场景使用的风扇策略编号。编号须匹配平台内置风扇表；不匹配可能导致风扇响应不合适，请保持默认。",
+      "source_prompt": "Fan_ID_Quiet",
+      "prompt_id": 743
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 399,
+      "prompt": "温度阈值 平衡模式 转为 性能模式",
+      "source_help": " ",
+      "translation": "设置从“Balanced”切换到“Perf”模式时的温度阈值。更改会影响模式切换时机；单位与范围由平台定义，建议保持默认。",
+      "source_prompt": "T_Balanced_to_Perf",
+      "prompt_id": 566
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 400,
+      "prompt": "温度阈值 性能模式 转为 平衡模式",
+      "source_help": " ",
+      "translation": "设置从“Perf”切换到“Balanced”模式时的温度阈值。更改会影响模式切换时机；单位与范围由平台定义，建议保持默认。",
+      "source_prompt": "T_Perf_to_Balanced",
+      "prompt_id": 567
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 401,
+      "prompt": "温度阈值 静音模式 转为 平衡模式",
+      "source_help": " ",
+      "translation": "设置从“Quiet”切换到“Balanced”模式时的温度阈值。更改会影响模式切换时机；单位与范围由平台定义，建议保持默认。",
+      "source_prompt": "T_Quiet_to_Balanced",
+      "prompt_id": 568
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 402,
+      "prompt": "温度阈值 平衡模式 转为 静音模式",
+      "source_help": " ",
+      "translation": "设置从“Balanced”切换到“Quiet”模式时的温度阈值。更改会影响模式切换时机；单位与范围由平台定义，建议保持默认。",
+      "source_prompt": "T_Balanced_to_Quiet",
+      "prompt_id": 569
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 403,
+      "prompt": "功率下限 性能模式",
+      "source_help": " ",
+      "translation": "设置“Perf”模式的功率下限参数。它参与 PMF 功耗策略；具体单位和有效范围由平台定义，请保持默认。",
+      "source_prompt": "Pfloor_Perf",
+      "prompt_id": 570
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 404,
+      "prompt": "功率下限 平衡模式",
+      "source_help": " ",
+      "translation": "设置“Balanced”模式的功率下限参数。它参与 PMF 功耗策略；具体单位和有效范围由平台定义，请保持默认。",
+      "source_prompt": "Pfloor_Balanced",
+      "prompt_id": 571
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 405,
+      "prompt": "功率下限 静音模式",
+      "source_help": " ",
+      "translation": "设置“Quiet”模式的功率下限参数。它参与 PMF 功耗策略；具体单位和有效范围由平台定义，请保持默认。",
+      "source_prompt": "Pfloor_Quiet",
+      "prompt_id": 572
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 406,
+      "prompt": "功率差值 平衡模式 转为 性能模式",
+      "source_help": " ",
+      "translation": "设置从“Balanced”切换到“Perf”模式时的功率差阈值。该值会影响模式切换条件；请保持平台默认值。",
+      "source_prompt": "P_delta_Balanced_to_Perf",
+      "prompt_id": 573
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 407,
+      "prompt": "功率差值 性能模式 转为 平衡模式",
+      "source_help": " ",
+      "translation": "设置从“Perf”切换到“Balanced”模式时的功率差阈值。该值会影响模式切换条件；请保持平台默认值。",
+      "source_prompt": "P_delta_Perf_to_Balanced",
+      "prompt_id": 574
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 408,
+      "prompt": "功率差值 静音模式 转为 平衡模式",
+      "source_help": " ",
+      "translation": "设置从“Quiet”切换到“Balanced”模式时的功率差阈值。该值会影响模式切换条件；请保持平台默认值。",
+      "source_prompt": "P_delta_Quiet_to_Balanced",
+      "prompt_id": 575
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 409,
+      "prompt": "功率差值 平衡模式 转为 静音模式",
+      "source_help": " ",
+      "translation": "设置从“Balanced”切换到“Quiet”模式时的功率差阈值。该值会影响模式切换条件；请保持平台默认值。",
+      "source_prompt": "P_delta_Balanced_to_Quiet",
+      "prompt_id": 576
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 410,
+      "prompt": "STT 皮肤温度上限 APU 性能模式 处于 膝上模式",
+      "source_help": " ",
+      "translation": "设置“APU Perf on Lap”场景的 STT 表面温度上限。固件可据此调整平台功耗策略；这是设备厂商校准值，建议保持默认。",
+      "source_prompt": "STT_SkinTempLimit_APU_Perf_on_Lap",
+      "prompt_id": 577
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 411,
+      "prompt": "STT 皮肤温度上限 HS2 性能模式 处于 膝上模式",
+      "source_help": " ",
+      "translation": "设置“HS2 Perf on Lap”场景的 STT 表面温度上限。固件可据此调整平台功耗策略；这是设备厂商校准值，建议保持默认。",
+      "source_prompt": "STT_SkinTempLimit_HS2_Perf_on_Lap",
+      "prompt_id": 578
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 412,
+      "prompt": "STT 皮肤温度上限 APU 性能模式",
+      "source_help": " ",
+      "translation": "设置“APU Perf”场景的 STT 表面温度上限。固件可据此调整平台功耗策略；这是设备厂商校准值，建议保持默认。",
+      "source_prompt": "STT_SkinTempLimit_APU_Perf",
+      "prompt_id": 579
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 413,
+      "prompt": "STT 皮肤温度上限 HS2 性能模式",
+      "source_help": " ",
+      "translation": "设置“HS2 Perf”场景的 STT 表面温度上限。固件可据此调整平台功耗策略；这是设备厂商校准值，建议保持默认。",
+      "source_prompt": "STT_SkinTempLimit_HS2_Perf",
+      "prompt_id": 580
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 414,
+      "prompt": "STT 皮肤温度上限 APU 平衡模式",
+      "source_help": " ",
+      "translation": "设置“APU Balanced”场景的 STT 表面温度上限。固件可据此调整平台功耗策略；这是设备厂商校准值，建议保持默认。",
+      "source_prompt": "STT_SkinTempLimit_APU_Balanced",
+      "prompt_id": 581
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 415,
+      "prompt": "STT 皮肤温度上限 HS2 平衡模式",
+      "source_help": " ",
+      "translation": "设置“HS2 Balanced”场景的 STT 表面温度上限。固件可据此调整平台功耗策略；这是设备厂商校准值，建议保持默认。",
+      "source_prompt": "STT_SkinTempLimit_HS2_Balanced",
+      "prompt_id": 582
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 416,
+      "prompt": "STT 皮肤温度上限 APU 静音模式",
+      "source_help": " ",
+      "translation": "设置“APU Quiet”场景的 STT 表面温度上限。固件可据此调整平台功耗策略；这是设备厂商校准值，建议保持默认。",
+      "source_prompt": "STT_SkinTempLimit_APU_Quiet",
+      "prompt_id": 583
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 417,
+      "prompt": "STT 皮肤温度上限 HS2",
+      "source_help": " ",
+      "translation": "设置“HS2”场景的 STT 表面温度上限。固件可据此调整平台功耗策略；这是设备厂商校准值，建议保持默认。",
+      "source_prompt": "STT_SkinTempLimit_HS2",
+      "prompt_id": 584
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 418,
+      "prompt": "STTMinLimit 性能模式（膝上使用）",
+      "source_help": " ",
+      "translation": "设置“Perf on lap”场景下 STT 的最低持续功耗参数。它会影响温度管理时的功耗下限；具体值由平台设计决定，请保持默认。",
+      "source_prompt": "STTMinLimit_Perf_on_lap",
+      "prompt_id": 585
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 419,
+      "prompt": "STTMinLimit 性能模式",
+      "source_help": " ",
+      "translation": "设置“Perf”场景下 STT 的最低持续功耗参数。它会影响温度管理时的功耗下限；具体值由平台设计决定，请保持默认。",
+      "source_prompt": "STTMinLimit_Perf",
+      "prompt_id": 586
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 420,
+      "prompt": "STTMinLimit 平衡模式",
+      "source_help": " ",
+      "translation": "设置“Balanced”场景下 STT 的最低持续功耗参数。它会影响温度管理时的功耗下限；具体值由平台设计决定，请保持默认。",
+      "source_prompt": "STTMinLimit_Balanced",
+      "prompt_id": 587
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 421,
+      "prompt": "STTMinLimit 静音模式",
+      "source_help": " ",
+      "translation": "设置“Quiet”场景下 STT 的最低持续功耗参数。它会影响温度管理时的功耗下限；具体值由平台设计决定，请保持默认。",
+      "source_prompt": "STTMinLimit_Quiet",
+      "prompt_id": 588
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 422,
+      "prompt": "FPPT 性能模式（膝上使用）",
+      "source_help": " ",
+      "translation": "设置“Perf on lap”场景的快速功耗限制（FPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "FPPT_Perf_on_lap",
+      "prompt_id": 589
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 423,
+      "prompt": "SPPT 性能模式（膝上使用）",
+      "source_help": " ",
+      "translation": "设置“Perf on lap”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPPT_Perf_on_lap",
+      "prompt_id": 590
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 424,
+      "prompt": "SPL 性能模式（膝上使用）",
+      "source_help": " ",
+      "translation": "设置“Perf on lap”场景的持续功耗限制（SPL）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPL_Perf_on_lap",
+      "prompt_id": 591
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 425,
+      "prompt": "SPPT APU 单独 性能模式 处于 膝上模式",
+      "source_help": " ",
+      "translation": "设置“APUOnly Perf on Lap”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPPT_APUOnly_Perf_on_Lap",
+      "prompt_id": 592
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 426,
+      "prompt": "FPPT 性能模式",
+      "source_help": " ",
+      "translation": "设置“Perf”场景的快速功耗限制（FPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "FPPT_Perf",
+      "prompt_id": 593
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 427,
+      "prompt": "SPPT 性能模式",
+      "source_help": " ",
+      "translation": "设置“Perf”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPPT_Perf",
+      "prompt_id": 594
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 428,
+      "prompt": "SPL 性能模式",
+      "source_help": " ",
+      "translation": "设置“Perf”场景的持续功耗限制（SPL）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPL_Perf",
+      "prompt_id": 595
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 429,
+      "prompt": "SPPT APU 单独 性能模式",
+      "source_help": " ",
+      "translation": "设置“APUOnly Perf”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPPT_APUOnly_Perf",
+      "prompt_id": 596
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 430,
+      "prompt": "FPPT 平衡模式",
+      "source_help": " ",
+      "translation": "设置“Balanced”场景的快速功耗限制（FPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "FPPT_Balanced",
+      "prompt_id": 597
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 431,
+      "prompt": "SPPT 平衡模式",
+      "source_help": " ",
+      "translation": "设置“Balanced”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPPT_Balanced",
+      "prompt_id": 598
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 432,
+      "prompt": "SPL 平衡模式",
+      "source_help": " ",
+      "translation": "设置“Balanced”场景的持续功耗限制（SPL）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPL_Balanced",
+      "prompt_id": 599
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 433,
+      "prompt": "SPPT APU 单独 平衡模式",
+      "source_help": " ",
+      "translation": "设置“APUOnly Balanced”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPPT_APUOnly_Balanced",
+      "prompt_id": 600
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 434,
+      "prompt": "FPPT 静音模式",
+      "source_help": " ",
+      "translation": "设置“Quiet”场景的快速功耗限制（FPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "FPPT_Quiet",
+      "prompt_id": 601
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 435,
+      "prompt": "SPPT 静音模式",
+      "source_help": " ",
+      "translation": "设置“Quiet”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPPT_Quiet",
+      "prompt_id": 602
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 436,
+      "prompt": "SPL 静音模式",
+      "source_help": " ",
+      "translation": "设置“Quiet”场景的持续功耗限制（SPL）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPL_Quiet",
+      "prompt_id": 603
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 437,
+      "prompt": "SPPT APU 单独 静音模式",
+      "source_help": " ",
+      "translation": "设置“APUOnly Quiet”场景的持续功耗限制（SPPT）。提高功耗上限可能增加功耗与温度；准确范围由平台定义，不确定时保持默认。",
+      "source_prompt": "SPPT_APUOnly_Quiet",
+      "prompt_id": 604
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 438,
+      "prompt": "风扇 编号 性能模式",
+      "source_help": " ",
+      "translation": "选择“Perf”电源/性能场景使用的风扇策略编号。编号须匹配平台内置风扇表；不匹配可能导致风扇响应不合适，请保持默认。",
+      "source_prompt": "Fan_ID_Perf",
+      "prompt_id": 605
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 439,
+      "prompt": "风扇 编号 平衡模式",
+      "source_help": " ",
+      "translation": "选择“Balanced”电源/性能场景使用的风扇策略编号。编号须匹配平台内置风扇表；不匹配可能导致风扇响应不合适，请保持默认。",
+      "source_prompt": "Fan_ID_Balanced",
+      "prompt_id": 606
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 440,
+      "prompt": "风扇 编号 静音模式",
+      "source_help": " ",
+      "translation": "选择“Quiet”电源/性能场景使用的风扇策略编号。编号须匹配平台内置风扇表；不匹配可能导致风扇响应不合适，请保持默认。",
+      "source_prompt": "Fan_ID_Quiet",
+      "prompt_id": 607
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 442,
+      "prompt": "",
+      "source_help": "",
+      "translation": "该固件项目没有可读名称或帮助文本。其用途无法从当前固件描述确认；请保持默认值。",
+      "source_prompt": "",
+      "prompt_id": 0
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 443,
+      "prompt": "",
+      "source_help": "",
+      "translation": "该固件项目没有可读名称或帮助文本。其用途无法从当前固件描述确认；请保持默认值。",
+      "source_prompt": "",
+      "prompt_id": 0
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 444,
+      "prompt": "",
+      "source_help": "",
+      "translation": "该固件项目没有可读名称或帮助文本。其用途无法从当前固件描述确认；请保持默认值。",
+      "source_prompt": "",
+      "prompt_id": 0
+    },
+    {
+      "formset_guid": "b863b959-0ec6-4033-99c1-8fd89f040222",
+      "question_id": 445,
+      "prompt": "",
+      "source_help": "",
+      "translation": "该固件项目没有可读名称或帮助文本。其用途无法从当前固件描述确认；请保持默认值。",
+      "source_prompt": "",
+      "prompt_id": 0
+    }
+  ]
+}
